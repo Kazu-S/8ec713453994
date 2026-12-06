@@ -1,0 +1,184 @@
+[
+  {
+    "id": "soc-geo-chubu-0201",
+    "rev": 2,
+    "kind": "why",
+    "type": "choice",
+    "subject": "social",
+    "unit": "geo-chubu",
+    "tags": [
+      "tb:中部"
+    ],
+    "q": "長野県の高原が夏に周辺の低地よりすずしい傾向にあるのはなぜ？ ほかの気象条件は同程度として考えよう。",
+    "choices": [
+      "高原は海岸に接し海風が吹くから",
+      "高原は低地より標高が高いから",
+      "高原は低地より日照が少ないから",
+      "高原は低地より標高が低いから"
+    ],
+    "answer": 1,
+    "why": "一般に標高が高いほど気温は低くなる傾向がある。",
+    "source": [
+      {
+        "title": "気象庁「気象観測ガイドブック」",
+        "edition": "確認日：2026-12-06",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/kansoku_guide/guidebook.pdf#page=41",
+        "supports": "一般に標高が高いほど気温が低く、気象条件により気温差は異なる。"
+      },
+      {
+        "title": "長野県「知ってる？信州農産物」",
+        "edition": "確認日：2026-12-06",
+        "loc": "https://www.pref.nagano.lg.jp/nosei/sangyo/nogyo/shinshu/nosanbutsu.html",
+        "supports": "夏の冷涼な立地条件を生かしてレタスを栽培する。"
+      },
+      {
+        "title": "長野県「県歌信濃の国1」",
+        "edition": "確認日：2026-12-06",
+        "loc": "https://www.pref.nagano.lg.jp/koho/kids/menu01/kenka01.html",
+        "supports": "長野県は海に面していない。"
+      }
+    ],
+    "distractorNotes": [
+      "長野県は海に面していない。",
+      "正解。標高が高いほど気温は低い傾向がある。",
+      "日照を含む他の気象条件は同程度という条件である。",
+      "高原は周辺の低地より標高が高い。"
+    ],
+    "cards": [
+      "card-geo-0001"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-06"
+    }
+  },
+  {
+    "id": "soc-geo-chubu-0202",
+    "rev": 2,
+    "kind": "why",
+    "type": "choice",
+    "subject": "social",
+    "unit": "geo-chubu",
+    "tags": [
+      "tb:中部"
+    ],
+    "q": "冬の季節風が日本海上で雪雲をつくるのはなぜ？",
+    "choices": [
+      "海から冷気を受けて下降するから",
+      "海の水を蒸発させずに冷やすから",
+      "海から水蒸気の補給を受けるから",
+      "海へ水蒸気を放出して乾燥するから"
+    ],
+    "answer": 2,
+    "why": "日本海を渡る冬の季節風は海から水蒸気を補給されて雪雲をつくる。",
+    "source": [
+      {
+        "title": "気象庁「雨・雪について」",
+        "edition": "確認日：2026-12-06",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/faq/faq1.html",
+        "supports": "冬の季節風は日本海で水蒸気を補給され雪雲をつくり、日本海側に雪を降らせる。"
+      }
+    ],
+    "distractorNotes": [
+      "冷たい風は比較的暖かい日本海を渡る。",
+      "海から水蒸気が補給される。",
+      "正解。海から水蒸気を補給される。",
+      "水蒸気は海から風へ補給される。"
+    ],
+    "cards": [
+      "card-geo-0002"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-06"
+    }
+  },
+  {
+    "id": "soc-geo-chubu-0203",
+    "rev": 3,
+    "kind": "why",
+    "type": "choice",
+    "subject": "social",
+    "unit": "geo-chubu",
+    "tags": [
+      "tb:中部"
+    ],
+    "q": "越後平野が形づくられたのは、川が運んだ土砂がどうなったから？",
+    "choices": [
+      "土砂が水に溶け、堆積せずに陸地ができた",
+      "上流へ運ばれて、低地ができた",
+      "川底を削り続けて、低地ができた",
+      "低い場所に堆積し、陸地ができた"
+    ],
+    "answer": 3,
+    "why": "信濃川や阿賀野川が運んだ土砂が長い年月をかけて堆積し、越後平野ができた。",
+    "source": [
+      {
+        "title": "国土交通省「信濃川の成り立ち」",
+        "edition": "確認日：2026-12-06",
+        "loc": "https://www.hrr.mlit.go.jp/shinage/shinanogawa/shinanogawa_naritachi.html",
+        "supports": "越後平野は信濃川と阿賀野川が運んだ土砂の堆積によってできた。"
+      }
+    ],
+    "distractorNotes": [
+      "越後平野は川が運んだ土砂が堆積してできた。",
+      "川が運んだ土砂が低い場所に堆積した。",
+      "川が運んだ土砂の堆積によってできた。",
+      "正解。川が運んだ土砂が堆積した。"
+    ],
+    "cards": [
+      "card-geo-0003"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-06"
+    }
+  },
+  {
+    "id": "soc-geo-chubu-0204",
+    "rev": 3,
+    "kind": "why",
+    "type": "choice",
+    "subject": "social",
+    "unit": "geo-chubu",
+    "tags": [
+      "tb:中部"
+    ],
+    "q": "大雨のとき、ある土地が浸水しやすいのは、どのような地形上の条件のため？",
+    "choices": [
+      "周囲より低く、水が集まりやすい",
+      "周囲より高く、水が集まりやすい",
+      "周囲より低く、水が流れ出しやすい",
+      "周囲より高く、水が流れ出しやすい"
+    ],
+    "answer": 0,
+    "why": "周囲より低い土地には、周りから水が集まりやすい。",
+    "source": [
+      {
+        "title": "内閣府「特集 風水害から身を守る」",
+        "edition": "確認日：2026-12-06",
+        "loc": "https://www.bousai.go.jp/kohou/kouhoubousai/h24/67/special_01.html",
+        "supports": "集中豪雨などで排水能力を超えた雨水は低い場所に集まり、浸水する。"
+      },
+      {
+        "title": "国土交通省「どういうところが洪水の被害にあいやすいの？」",
+        "edition": "確認日：2026-12-06",
+        "loc": "https://www.cgr.mlit.go.jp/ootagawa/chiebukuro/search/kawa/No_035.html",
+        "supports": "川沿いの低平地は洪水の氾濫が起こりやすい。"
+      }
+    ],
+    "distractorNotes": [
+      "正解。低い場所には水が集まりやすい。",
+      "問題の土地は周囲より低い。",
+      "周囲より低い土地には水が集まりやすい。",
+      "問題の土地は周囲より低い。"
+    ],
+    "cards": [
+      "card-geo-0004"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-06"
+    }
+  }
+]

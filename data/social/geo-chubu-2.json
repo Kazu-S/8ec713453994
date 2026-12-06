@@ -1,0 +1,304 @@
+[
+  {
+    "id": "soc-geo-chubu-0101",
+    "rev": 3,
+    "type": "choice",
+    "subject": "social",
+    "unit": "geo-chubu",
+    "tags": [
+      "tb:中部 中央高地の産業の移り変わり"
+    ],
+    "q": "長野県の高原で、夏のすずしい気候を生かし、野菜の出荷時期をふつうの出荷時期より遅らせる作型は？",
+    "choices": [
+      "促成栽培",
+      "抑制栽培",
+      "半促成栽培",
+      "周年栽培"
+    ],
+    "answer": 1,
+    "why": "高原の冷涼な気候を生かした野菜づくりを、抑制栽培に含める説明もある。",
+    "source": [
+      {
+        "title": "学研キッズネット「抑制栽培」",
+        "edition": "確認日：2026-12-06",
+        "loc": "https://kids.gakken.co.jp/jiten/dictionary08500099/",
+        "supports": "出荷を遅らせる栽培法で、長野などの高冷地野菜を含めることもある。"
+      }
+    ],
+    "distractorNotes": [
+      "促成栽培は収穫や出荷を早める。",
+      "正解。高原野菜づくりを含める説明もある。",
+      "半促成栽培は促成栽培ほどではないが、出荷を早める作型。",
+      "周年栽培は一年を通して生産する。"
+    ],
+    "cards": [
+      "card-geo-0001"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-06"
+    }
+  },
+  {
+    "id": "soc-geo-chubu-0102",
+    "rev": 3,
+    "type": "choice",
+    "subject": "social",
+    "unit": "geo-chubu",
+    "tags": [
+      "tb:中部 中京工業地帯と東海の産業"
+    ],
+    "q": "浜松市を代表する産業のうち、2つの組み合わせは？",
+    "choices": [
+      "めがねと漆器",
+      "オートバイと楽器",
+      "製紙と造船",
+      "石油化学と鉄鋼"
+    ],
+    "answer": 1,
+    "why": "浜松市は輸送機器や楽器などの製造業を中心に発展した。",
+    "source": [
+      {
+        "title": "浜松市「音楽のまちづくり」",
+        "edition": "確認日：2026-12-06",
+        "loc": "https://www.city.hamamatsu.shizuoka.jp/bunka/intro/mc/index.html",
+        "supports": "浜松市の主要産業としてオートバイと楽器を挙げている。"
+      }
+    ],
+    "distractorNotes": [
+      "めがねと漆器は鯖江などで知られる。",
+      "正解。浜松市ではオートバイと楽器が発展した。",
+      "製紙と造船は他地域でも発展した。",
+      "石油化学と鉄鋼は臨海部の都市などで発展した。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-06"
+    }
+  },
+  {
+    "id": "soc-geo-chubu-0103",
+    "rev": 1,
+    "type": "choice",
+    "subject": "social",
+    "unit": "geo-chubu",
+    "tags": [
+      "tb:中部 中部地方をながめて"
+    ],
+    "q": "岐阜県南部から愛知県西部に広がり、木曽川などが流れる平野は？",
+    "choices": [
+      "越後平野",
+      "庄内平野",
+      "濃尾平野",
+      "関東平野"
+    ],
+    "answer": 2,
+    "why": "この平野には木曽川・長良川・揖斐川が流れる。",
+    "source": [
+      {
+        "title": "国土交通省「日本の川 木曽川・長良川・揖斐川」",
+        "edition": "確認日：2026-12-06",
+        "loc": "https://www.mlit.go.jp/river/toukei_chousa/kasen/jiten/nihon_kawa/0509_kiso/0509_kiso_00.html",
+        "supports": "木曽川などが濃尾平野を流れる。"
+      }
+    ],
+    "distractorNotes": [
+      "越後平野は新潟県にある河川のつくった平野。",
+      "庄内平野は山形県にある河川のつくった平野。",
+      "正解。岐阜県南部から愛知県西部に広がる。",
+      "関東平野は関東地方に広がる平野。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-06"
+    }
+  },
+  {
+    "id": "soc-geo-chubu-0104",
+    "rev": 1,
+    "type": "choice",
+    "subject": "social",
+    "unit": "geo-chubu",
+    "tags": [
+      "tb:中部 中部地方をながめて"
+    ],
+    "q": "木曽川・長良川・揖斐川が注ぐ湾は？",
+    "choices": [
+      "駿河湾",
+      "富山湾",
+      "三河湾",
+      "伊勢湾"
+    ],
+    "answer": 3,
+    "why": "3河川は並んで流れ、同じ湾に注ぐ。",
+    "source": [
+      {
+        "title": "国土交通省「日本の川 木曽川・長良川・揖斐川」",
+        "edition": "確認日：2026-12-06",
+        "loc": "https://www.mlit.go.jp/river/toukei_chousa/kasen/jiten/nihon_kawa/0509_kiso/0509_kiso_00.html",
+        "supports": "3河川が伊勢湾に注ぐ。"
+      }
+    ],
+    "distractorNotes": [
+      "駿河湾も中部の太平洋側にある湾だが、3河川の河口ではない。",
+      "富山湾も中部の湾だが、日本海側にある。",
+      "三河湾は隣接する湾だが、3河川の河口ではない。",
+      "正解。3河川はこの湾に注ぐ。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-06"
+    }
+  },
+  {
+    "id": "soc-geo-chubu-0105",
+    "rev": 2,
+    "type": "choice",
+    "subject": "social",
+    "unit": "geo-chubu",
+    "tags": [
+      "tb:中部 北陸の米づくりと個性ある地場産業"
+    ],
+    "q": "新潟県で信濃川や阿賀野川の土砂が堆積してできた平野は？",
+    "choices": [
+      "越後平野",
+      "仙台平野",
+      "庄内平野",
+      "富山平野"
+    ],
+    "answer": 0,
+    "why": "両河川が運んだ土砂が長い年月をかけて堆積した。",
+    "source": [
+      {
+        "title": "国土交通省「信濃川の成り立ち」",
+        "edition": "確認日：2026-12-06",
+        "loc": "https://www.hrr.mlit.go.jp/shinage/shinanogawa/shinanogawa_naritachi.html",
+        "supports": "信濃川と阿賀野川の土砂で越後平野ができた。"
+      }
+    ],
+    "distractorNotes": [
+      "正解。信濃川と阿賀野川の土砂でできた。",
+      "仙台平野は宮城県にある。",
+      "庄内平野は山形県にある。",
+      "富山平野は富山県にある。"
+    ],
+    "cards": [
+      "card-geo-0003"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-06"
+    }
+  },
+  {
+    "id": "soc-geo-chubu-0106",
+    "rev": 1,
+    "type": "choice",
+    "subject": "social",
+    "unit": "geo-chubu",
+    "tags": [
+      "tb:中部 中京工業地帯と東海の産業"
+    ],
+    "q": "木曽川の水を知多半島へ送るために整備された用水は？",
+    "choices": [
+      "明治用水",
+      "愛知用水",
+      "豊川用水",
+      "安積疏水"
+    ],
+    "answer": 1,
+    "why": "知多半島では用水の確保が課題だった。",
+    "source": [
+      {
+        "title": "国土交通省「農業の状況」",
+        "edition": "確認日：2026-12-06",
+        "loc": "https://www.mlit.go.jp/policy/shingikai/content/002045693.pdf#page=10",
+        "supports": "木曽川水系からの愛知用水が知多半島に水を供給する。"
+      }
+    ],
+    "distractorNotes": [
+      "明治用水も愛知県にある農業用水だが、問題の用水ではない。",
+      "正解。木曽川水系の水を知多半島へ供給する。",
+      "豊川用水も愛知県にあるが、豊川水系の水を利用する。",
+      "安積疏水も農業用水だが福島県にある。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-06"
+    }
+  },
+  {
+    "id": "soc-geo-chubu-0107",
+    "rev": 3,
+    "type": "choice",
+    "subject": "social",
+    "unit": "geo-chubu",
+    "tags": [
+      "tb:中部 北陸の米づくりと個性ある地場産業"
+    ],
+    "q": "富山県の耕地で、面積の大部分を占めるものは？",
+    "choices": [
+      "水田",
+      "果樹園",
+      "茶畑",
+      "野菜畑"
+    ],
+    "answer": 0,
+    "why": "富山県では稲作を中心とした水田農業が行われる。",
+    "source": [
+      {
+        "title": "農林水産省北陸農政局「富山県の概要」",
+        "edition": "確認日：2026-12-06",
+        "loc": "https://www.maff.go.jp/hokuriku/kokuei/nishihoku/toyama.html",
+        "supports": "富山県の耕地のほとんどは水田である。"
+      }
+    ],
+    "distractorNotes": [
+      "正解。耕地のほとんどが水田である。",
+      "果樹園は一部にあるが大部分ではない。",
+      "茶畑は大部分ではない。",
+      "野菜畑はあるが水田より少ない。 参考：農林水産省「都道府県別の特徴的な農業生産品目」 https://www.maff.go.jp/j/council/seisaku/03/pdf/ref_data1-2.pdf"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-06"
+    }
+  },
+  {
+    "id": "soc-geo-chubu-0108",
+    "rev": 2,
+    "type": "choice",
+    "subject": "social",
+    "unit": "geo-chubu",
+    "tags": [
+      "tb:中部 中部地方をながめて"
+    ],
+    "q": "飛騨・木曽・赤石の3山脈を合わせた呼び名は？",
+    "choices": [
+      "越後山脈",
+      "紀伊山地",
+      "白山山地",
+      "日本アルプス"
+    ],
+    "answer": 3,
+    "why": "3つの山脈は北・中央・南の各アルプスとも呼ばれる。",
+    "source": [
+      {
+        "title": "国土地理院「日本アルプスの隆起運動に関する研究（第14年次）」",
+        "edition": "確認日：2026-12-06",
+        "loc": "https://www.gsi.go.jp/common/000081569.pdf#page=13",
+        "supports": "飛騨・木曽・赤石の山脈を日本アルプスと呼ぶ。"
+      }
+    ],
+    "distractorNotes": [
+      "越後山脈は新潟県と群馬県などの県境にある。",
+      "紀伊山地は紀伊半島にある。",
+      "白山山地は石川県と岐阜県などにある。",
+      "正解。飛騨・木曽・赤石の三山脈の総称。 参考：国土地理院「日本の主な山岳標高」 https://www.gsi.go.jp/kihonjohochousa/kihonjohochousa41139.html"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-06"
+    }
+  }
+]

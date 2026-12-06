@@ -1,0 +1,316 @@
+[
+  {
+    "id": "soc-geo-chubu-0002",
+    "rev": 2,
+    "type": "choice",
+    "subject": "social",
+    "unit": "geo-chubu",
+    "tags": [
+      "tb:中部 中央高地の産業の移り変わり"
+    ],
+    "q": "甲府盆地の扇状地で、盛んな農業は？",
+    "choices": [
+      "水田単作",
+      "果樹栽培",
+      "高原野菜の抑制栽培",
+      "酪農"
+    ],
+    "answer": 1,
+    "why": "峡東地域の扇状地では果物を育ててきた。",
+    "source": [
+      {
+        "title": "農林水産省「中央高地の農業例」",
+        "edition": "確認日：2026-12-06",
+        "loc": "https://www.maff.go.jp/j/nousin/attach/pdf/mitotora-32.pdf",
+        "supports": "甲府盆地の峡東地域ではぶどうやももの果樹栽培が行われてきた。"
+      }
+    ],
+    "distractorNotes": [
+      "水田単作は稲を主とする。",
+      "正解。水はけのよい扇状地で果樹を育てる。",
+      "高原野菜は冷涼な高原を利用する。",
+      "酪農は乳牛を飼育する。 参考：農林水産省「都道府県別の特徴的な農業生産品目」 https://www.maff.go.jp/j/council/seisaku/03/pdf/ref_data1-2.pdf"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-06"
+    }
+  },
+  {
+    "id": "soc-geo-chubu-0003",
+    "rev": 2,
+    "type": "choice",
+    "subject": "social",
+    "unit": "geo-chubu",
+    "tags": [
+      "tb:中部 中京工業地帯と東海の産業"
+    ],
+    "q": "愛知県豊田市の工業の中心となっている製品は？",
+    "choices": [
+      "楽器",
+      "めがね",
+      "自動車",
+      "漆器"
+    ],
+    "answer": 2,
+    "why": "豊田市には完成車や部品をつくる工場がある。",
+    "source": [
+      {
+        "title": "豊田市「クルマのまち」",
+        "edition": "確認日：2026-12-06",
+        "loc": "https://www.city.toyota.aichi.jp/shisei/profile/1029019/1004591.html",
+        "supports": "豊田市は自動車産業を中心とした工業都市である。"
+      }
+    ],
+    "distractorNotes": [
+      "楽器は浜松市などで生産される。",
+      "めがねは鯖江市などで生産される。",
+      "正解。自動車産業が中心である。",
+      "漆器は輪島市などで生産される。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-06"
+    }
+  },
+  {
+    "id": "soc-geo-chubu-0004",
+    "rev": 3,
+    "type": "choice",
+    "subject": "social",
+    "unit": "geo-chubu",
+    "tags": [
+      "tb:中部 中京工業地帯と東海の産業"
+    ],
+    "q": "静岡県の牧之原台地一帯を代表する作物は？",
+    "choices": [
+      "さとうきび",
+      "ぶどう",
+      "りんご",
+      "茶"
+    ],
+    "answer": 3,
+    "why": "牧之原台地は茶の産地として知られる。",
+    "source": [
+      {
+        "title": "農林水産省「おいしい日本茶、見つけに行こう！」",
+        "edition": "確認日：2026-12-06",
+        "loc": "https://www.maff.go.jp/j/seisan/tokusan/cha/dekakeyou.html",
+        "supports": "牧之原台地は茶葉の産地である。"
+      }
+    ],
+    "distractorNotes": [
+      "さとうきびは沖縄県などで栽培される。",
+      "ぶどうは山梨県などで栽培される。",
+      "りんごは青森県などで栽培される。",
+      "正解。牧之原台地は茶の産地である。 参考：農林水産省「都道府県別の特徴的な農業生産品目」 https://www.maff.go.jp/j/council/seisaku/03/pdf/ref_data1-2.pdf"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-06"
+    }
+  },
+  {
+    "id": "soc-geo-chubu-0005",
+    "rev": 2,
+    "type": "choice",
+    "subject": "social",
+    "unit": "geo-chubu",
+    "tags": [
+      "tb:中部 中部地方をながめて"
+    ],
+    "q": "濃尾平野の木曽三川の下流で、洪水から集落や農地を守るため、周囲を堤防で囲んだ場所を何という？",
+    "choices": [
+      "輪中",
+      "扇状地",
+      "三角州",
+      "台地"
+    ],
+    "answer": 0,
+    "why": "濃尾平野の木曽三川の流域に見られる。",
+    "source": [
+      {
+        "title": "国土交通省「ことばの説明（ワ行）」",
+        "edition": "確認日：2026-12-06",
+        "loc": "https://www.hkd.mlit.go.jp/ob/tisui/kds/pamphlet/kurashi/03kotoba_setsumei10wa.html",
+        "supports": "輪中は洪水から守るため集落や農地を堤防で囲った場所。"
+      }
+    ],
+    "distractorNotes": [
+      "正解。周囲を堤防で囲って守った場所である。",
+      "扇状地は川が運んだ土砂でできる扇形の地形。",
+      "三角州は河口付近に土砂がたまってできる地形。",
+      "台地は周囲より高く平らな地形。"
+    ],
+    "cards": [
+      "card-geo-0004"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-06"
+    }
+  },
+  {
+    "id": "soc-geo-chubu-0006",
+    "rev": 2,
+    "type": "choice",
+    "subject": "social",
+    "unit": "geo-chubu",
+    "tags": [
+      "tb:中部 北陸の米づくりと個性ある地場産業"
+    ],
+    "q": "石川県の伝統工芸品で、漆を何度も塗り重ねて仕上げるものは？",
+    "choices": [
+      "九谷焼",
+      "輪島塗",
+      "金沢箔",
+      "加賀友禅"
+    ],
+    "answer": 1,
+    "why": "地の粉を使う下地の上に漆を重ねる漆器である。",
+    "source": [
+      {
+        "title": "石川県「こども向け県庁ガイド 伝統的工芸品」",
+        "edition": "確認日：2026-12-06",
+        "loc": "https://www.pref.ishikawa.lg.jp/kensei/koho/kids/kodomo/dentou/main.html",
+        "supports": "輪島塗は輪島で漆を何度も塗って研ぐ伝統工芸品。"
+      }
+    ],
+    "distractorNotes": [
+      "九谷焼は陶磁器である。",
+      "正解。漆を塗り重ねて仕上げる。",
+      "金沢箔は金を薄く延ばしたもの。",
+      "加賀友禅は染色の技法である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-06"
+    }
+  },
+  {
+    "id": "soc-geo-chubu-0007",
+    "rev": 2,
+    "type": "choice",
+    "subject": "social",
+    "unit": "geo-chubu",
+    "tags": [
+      "tb:中部 北陸の米づくりと個性ある地場産業"
+    ],
+    "q": "福井県で作られる伝統的な和紙は？",
+    "choices": [
+      "土佐和紙",
+      "美濃和紙",
+      "越前和紙",
+      "石州和紙"
+    ],
+    "answer": 2,
+    "why": "福井県には古くからの和紙づくりがある。",
+    "source": [
+      {
+        "title": "福井県「越前和紙の製作用具及び製品」",
+        "edition": "確認日：2026-12-06",
+        "loc": "https://bunkazai.pref.fukui.lg.jp/search_category/content?detail_id=900-0",
+        "supports": "越前市五箇地区を中心に越前和紙が生産され、古代から和紙生産が伝えられる。"
+      }
+    ],
+    "distractorNotes": [
+      "土佐和紙は高知県の和紙。",
+      "美濃和紙は岐阜県の和紙。",
+      "正解。福井県の伝統的工芸品である。",
+      "石州和紙は島根県の和紙。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-06"
+    }
+  },
+  {
+    "id": "soc-geo-chubu-0008",
+    "rev": 3,
+    "type": "choice",
+    "subject": "social",
+    "unit": "geo-chubu",
+    "tags": [
+      "tb:中部 北陸の米づくりと個性ある地場産業"
+    ],
+    "q": "福井県鯖江市で特に盛んな地場産業の製品は？",
+    "choices": [
+      "楽器",
+      "オートバイ",
+      "自動車",
+      "めがね"
+    ],
+    "answer": 3,
+    "why": "同市では明治時代からフレームづくりが始まった。",
+    "source": [
+      {
+        "title": "鯖江市「めがね屋さんに、会いに行く。」",
+        "edition": "確認日：2026-12-06",
+        "loc": "https://www.city.sabae.fukui.jp/kanko/information.files/ainiiku-sabae.pdf#page=2",
+        "supports": "鯖江市は眼鏡フレーム産地の中心地である。"
+      },
+      {
+        "title": "国土交通省「ダイバーシティでイノベーションを育むまちづくり」",
+        "edition": "確認日：2026-12-06",
+        "loc": "https://www.mlit.go.jp/common/001266018.pdf#page=5",
+        "supports": "鯖江の眼鏡産地は明治38年に始まった。"
+      }
+    ],
+    "distractorNotes": [
+      "楽器は浜松市などで生産される。",
+      "オートバイは浜松市などで生産される。",
+      "自動車は豊田市などで生産される。",
+      "正解。鯖江市は眼鏡フレームの産地である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-06"
+    }
+  },
+  {
+    "id": "soc-geo-chubu-0009",
+    "rev": 3,
+    "type": "choice",
+    "subject": "social",
+    "unit": "geo-chubu",
+    "tags": [
+      "tb:中部 北陸の米づくりと個性ある地場産業"
+    ],
+    "q": "北陸の日本海側に冬の雪を降らせる主な風は？",
+    "choices": [
+      "大陸から吹く北西の季節風",
+      "太平洋から吹く南東の季節風",
+      "偏西風",
+      "貿易風"
+    ],
+    "answer": 0,
+    "why": "大陸からの冷たい風が日本海上で水蒸気を受け取る。",
+    "source": [
+      {
+        "title": "国土交通省北陸地方整備局「雪と北陸」",
+        "edition": "確認日：2026-12-06",
+        "loc": "https://www.hrr.mlit.go.jp/road/winter/snow.html",
+        "supports": "大陸からの冬の季節風が日本海で水蒸気を受け雪雲をつくる。"
+      },
+      {
+        "title": "気象庁「北陸地方の天候」",
+        "edition": "確認日：2026-12-06",
+        "loc": "https://www.data.jma.go.jp/cpd/j_climate/hokuriku/main.html#winter",
+        "supports": "冬型の気圧配置で北西の季節風が強く、北陸の山沿いで降雪が多くなった事例を示す。"
+      }
+    ],
+    "distractorNotes": [
+      "正解。冬の季節風が日本海から水蒸気を含む。",
+      "南東の季節風は主に夏に吹く。",
+      "偏西風は中緯度で上空を西から東へ吹く。",
+      "貿易風は低緯度で吹く。"
+    ],
+    "cards": [
+      "card-geo-0002"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-06"
+    }
+  }
+]

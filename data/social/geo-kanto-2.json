@@ -1,0 +1,279 @@
+[
+  {
+    "id": "soc-geo-kanto-0101",
+    "rev": 2,
+    "type": "choice",
+    "subject": "social",
+    "unit": "geo-kanto",
+    "tags": [
+      "tb:関東 世界や日本と結び付く東京"
+    ],
+    "q": "人口や政治・経済などの機能が東京に過度に集まることは？",
+    "choices": [
+      "過疎化",
+      "都心回帰",
+      "一極集中",
+      "ドーナツ化現象"
+    ],
+    "answer": 2,
+    "why": "東京に人口やさまざまな機能が集中している。",
+    "source": [
+      {
+        "title": "国土交通省「転換期を迎えた日本とその21世紀における新しい方向」",
+        "edition": "確認日：2026-12-06",
+        "loc": "https://www.mlit.go.jp/kokudokeikaku/iten/information/basic/zenbun1-1.html",
+        "supports": "東京に人口や政治・経済などの機能が集中する状態を東京一極集中とする。"
+      }
+    ],
+    "distractorNotes": [
+      "過疎化は地域の人口が減り生活機能が低下すること。",
+      "都心回帰は都心に人口などが戻る動き。",
+      "正解。人口や諸機能が一か所に過度に集まる。",
+      "ドーナツ化現象は郊外への人口移動に関係する。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-06"
+    }
+  },
+  {
+    "id": "soc-geo-kanto-0102",
+    "rev": 2,
+    "type": "choice",
+    "subject": "social",
+    "unit": "geo-kanto",
+    "tags": [
+      "tb:関東 通勤・通学で結び付く東京大都市圏"
+    ],
+    "q": "通勤・通学による人の出入りを反映した人口は？",
+    "choices": [
+      "夜間人口",
+      "年少人口",
+      "生産年齢人口",
+      "昼間人口"
+    ],
+    "answer": 3,
+    "why": "通勤・通学による人口の出入りを反映した人口である。",
+    "source": [
+      {
+        "title": "総務省統計局「地域メッシュ統計の用語の解説」",
+        "edition": "確認日：2026-12-06",
+        "loc": "https://www.stat.go.jp/data/mesh/yougo.html",
+        "supports": "昼間人口は従業地・通学地による人口である。"
+      }
+    ],
+    "distractorNotes": [
+      "夜間人口は常住地による人口。",
+      "年少人口は15歳未満の人口。",
+      "生産年齢人口は15歳以上65歳未満の人口。",
+      "正解。通勤・通学の出入りを加減する。 参考：総務省統計局「人口推計 用語の解説」 https://www.stat.go.jp/data/jinsui/7.html"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-06"
+    }
+  },
+  {
+    "id": "soc-geo-kanto-0103",
+    "rev": 3,
+    "type": "choice",
+    "subject": "social",
+    "unit": "geo-kanto",
+    "tags": [
+      "tb:関東 人や物が集まる大消費地の関東地方"
+    ],
+    "q": "川崎市の臨海部が属する工業地帯・工業地域は？",
+    "choices": [
+      "京浜工業地帯",
+      "阪神工業地帯",
+      "中京工業地帯",
+      "瀬戸内工業地域"
+    ],
+    "answer": 0,
+    "why": "東京湾の西側の臨海部に工場が集まった。",
+    "source": [
+      {
+        "title": "川崎市「川崎臨海部」",
+        "edition": "確認日：2026-12-06",
+        "loc": "https://www.city.kawasaki.jp/shisei/category/57-2-0-0-0-0-0-0-0-0.html",
+        "supports": "川崎臨海部は京浜工業地帯の中心に位置する。"
+      },
+      {
+        "title": "川崎市「特集～川崎臨海部の変遷～」",
+        "edition": "確認日：2026-12-06",
+        "loc": "https://www.city.kawasaki.jp/170/cmsfiles/contents/0000054/54365/h22-tokusyu.pdf#page=2",
+        "supports": "川崎市の東京湾に面する地域は京浜工業地帯の一部を成し、川崎区の一部が川崎臨海部である。"
+      }
+    ],
+    "distractorNotes": [
+      "正解。川崎市の臨海部を含む。",
+      "阪神工業地帯は大阪・神戸などに広がる。",
+      "中京工業地帯は愛知県などに広がる。",
+      "瀬戸内工業地域は瀬戸内海沿岸に広がる。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-06"
+    }
+  },
+  {
+    "id": "soc-geo-kanto-0104",
+    "rev": 3,
+    "type": "choice",
+    "subject": "social",
+    "unit": "geo-kanto",
+    "tags": [
+      "tb:関東 人や物が集まる大消費地の関東地方"
+    ],
+    "q": "千葉県市原市の臨海部が属する工業地域は？",
+    "choices": [
+      "北関東工業地域",
+      "京葉工業地域",
+      "東海工業地域",
+      "瀬戸内工業地域"
+    ],
+    "answer": 1,
+    "why": "千葉県の湾岸には石油化学などの産業が集まる。",
+    "source": [
+      {
+        "title": "国土交通省千葉国道事務所「新湾岸道路ポータルサイト」",
+        "edition": "確認日：2026-12-06",
+        "loc": "https://www.ktr.mlit.go.jp/chiba/chiba00538.html",
+        "supports": "千葉県の湾岸地域に京葉臨海工業地帯があり、石油・化学産業が集積する。"
+      },
+      {
+        "title": "市原市「いちはら学」",
+        "edition": "確認日：2026-12-06",
+        "loc": "https://www.city.ichihara.chiba.jp/ichiharagaku/pageindices/index6.html",
+        "supports": "市原市は東京湾に接する京葉工業地域を有する。"
+      }
+    ],
+    "distractorNotes": [
+      "北関東工業地域は北関東の内陸部などに広がる。",
+      "正解。市原市を含む千葉県の東京湾岸に広がる。",
+      "東海工業地域は静岡県などに広がる。",
+      "瀬戸内工業地域は瀬戸内海沿岸に広がる。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-06"
+    }
+  },
+  {
+    "id": "soc-geo-kanto-0105",
+    "rev": 3,
+    "type": "choice",
+    "subject": "social",
+    "unit": "geo-kanto",
+    "tags": [
+      "tb:関東 人や物が集まる大消費地の関東地方"
+    ],
+    "q": "北関東の高速道路の沿線に多くつくられている、工場を集めた区画は？",
+    "choices": [
+      "ニュータウン",
+      "商店街",
+      "工業団地",
+      "観光農園"
+    ],
+    "answer": 2,
+    "why": "北関東自動車道の沿線市町村には工業団地が分布している。",
+    "source": [
+      {
+        "title": "東日本高速道路「北関東自動車道の整備効果」",
+        "edition": "確認日：2026-12-06",
+        "loc": "https://www.e-nexco.co.jp/news/cms_assets/news/2021/03/26a/03.pdf#page=1",
+        "supports": "北関東自動車道沿線市町村の工業団地を地図に示している。"
+      }
+    ],
+    "distractorNotes": [
+      "ニュータウンは計画的に開発された住宅地。",
+      "商店街は商店が集まる場所。",
+      "正解。工場などのために計画的に整備された区画。",
+      "観光農園は農業体験や果物狩りなどを楽しむ農園。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-06"
+    }
+  },
+  {
+    "id": "soc-geo-kanto-0106",
+    "rev": 2,
+    "type": "choice",
+    "subject": "social",
+    "unit": "geo-kanto",
+    "tags": [
+      "tb:関東 通勤・通学で結び付く東京大都市圏"
+    ],
+    "q": "都市の郊外に計画的につくられた大規模な住宅地は？",
+    "choices": [
+      "スプロール現象",
+      "ドーナツ化現象",
+      "インナーシティ",
+      "ニュータウン"
+    ],
+    "answer": 3,
+    "why": "都市への人口集中に対応して、郊外に住宅地が開発された。",
+    "source": [
+      {
+        "title": "国土交通省「宅地供給・ニュータウン」",
+        "edition": "確認日：2026-12-06",
+        "loc": "https://www.mlit.go.jp/totikensangyo/totikensangyo_tk2_000065.html",
+        "supports": "都市への人口集中に対応し郊外に計画的な住宅地が開発された。"
+      }
+    ],
+    "distractorNotes": [
+      "スプロール現象は市街地が無秩序に広がること。",
+      "ドーナツ化現象は郊外への人口移動に関係する。",
+      "インナーシティは都心周辺の古い市街地をいう。",
+      "正解。郊外に計画的に開発された住宅地である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-06"
+    }
+  },
+  {
+    "id": "soc-geo-kanto-0107",
+    "rev": 2,
+    "type": "choice",
+    "subject": "social",
+    "unit": "geo-kanto",
+    "tags": [
+      "tb:関東 世界や日本と結び付く東京"
+    ],
+    "q": "千葉県北部にあり、国際線が数多く発着する空港は？",
+    "choices": [
+      "東京国際空港",
+      "成田国際空港",
+      "中部国際空港",
+      "茨城空港"
+    ],
+    "answer": 1,
+    "why": "千葉県にあり、国際線の発着がある。",
+    "source": [
+      {
+        "title": "成田市「成田市のスポーツツーリズム推進」",
+        "edition": "確認日：2026-12-06",
+        "loc": "https://www.city.narita.chiba.jp/bunka_sports/page002300.html",
+        "supports": "千葉県北部の成田市に成田国際空港があり、国際線が発着する。"
+      },
+      {
+        "title": "成田国際空港「就航都市一覧」",
+        "edition": "確認日：2026-12-06",
+        "loc": "https://www.narita-airport.jp/ja/discover/citylist/",
+        "supports": "多数の国際線就航都市を掲載する。"
+      }
+    ],
+    "distractorNotes": [
+      "東京国際空港は東京都にある。",
+      "正解。千葉県成田市にある。",
+      "中部国際空港は愛知県にある。",
+      "茨城空港は茨城県にある。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-06"
+    }
+  }
+]
