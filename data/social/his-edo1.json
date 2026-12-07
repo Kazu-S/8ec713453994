@@ -47,7 +47,10 @@
     "checked": {
       "by": "Claude・Codex独立2系統＋出典全件照合",
       "date": "2026-12-08"
-    }
+    },
+    "cards": [
+      "card-his-0001"
+    ]
   },
   {
     "id": "soc-his-edo1-0002",
@@ -104,7 +107,10 @@
     "checked": {
       "by": "Claude・Codex独立2系統＋出典全件照合",
       "date": "2026-12-08"
-    }
+    },
+    "cards": [
+      "card-his-0001"
+    ]
   },
   {
     "id": "soc-his-edo1-0003",
@@ -168,7 +174,10 @@
     "checked": {
       "by": "Claude・Codex独立2系統＋出典全件照合",
       "date": "2026-12-08"
-    }
+    },
+    "cards": [
+      "card-his-0001"
+    ]
   },
   {
     "id": "soc-his-edo1-0004",
@@ -382,7 +391,10 @@
     "checked": {
       "by": "Claude・Codex独立2系統＋出典全件照合",
       "date": "2026-12-08"
-    }
+    },
+    "cards": [
+      "card-his-0003"
+    ]
   },
   {
     "id": "soc-his-edo1-0008",
@@ -432,7 +444,10 @@
     "checked": {
       "by": "Claude・Codex独立2系統＋出典全件照合",
       "date": "2026-12-08"
-    }
+    },
+    "cards": [
+      "card-his-0002"
+    ]
   },
   {
     "id": "soc-his-edo1-0009",
@@ -482,7 +497,11 @@
     "checked": {
       "by": "Claude・Codex独立2系統＋出典全件照合",
       "date": "2026-12-08"
-    }
+    },
+    "cards": [
+      "card-his-0002",
+      "card-his-0003"
+    ]
   },
   {
     "id": "soc-his-edo1-0010",
@@ -546,7 +565,10 @@
     "checked": {
       "by": "Claude・Codex独立2系統＋出典全件照合",
       "date": "2026-12-08"
-    }
+    },
+    "cards": [
+      "card-his-0002"
+    ]
   },
   {
     "id": "soc-his-edo1-0011",
@@ -596,7 +618,10 @@
     "checked": {
       "by": "Claude・Codex独立2系統＋出典全件照合",
       "date": "2026-12-08"
-    }
+    },
+    "cards": [
+      "card-his-0002"
+    ]
   },
   {
     "id": "soc-his-edo1-0012",
@@ -653,6 +678,9 @@
     "checked": {
       "by": "Claude・Codex独立2系統＋出典全件照合",
       "date": "2026-12-08"
-    }
+    },
+    "cards": [
+      "card-his-0002"
+    ]
   }
 ]
