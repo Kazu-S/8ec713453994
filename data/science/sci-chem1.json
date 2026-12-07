@@ -1,0 +1,791 @@
+[
+  {
+    "id": "sci-chem1-0001",
+    "unit": "sci-chem1",
+    "type": "choice",
+    "kind": "normal",
+    "q": "物質を加熱することで、もとの物質が2種類以上の物質に分かれる化学変化を何というか。",
+    "answer": 0,
+    "source": [
+      {
+        "title": "78期生 冬休みの宿題パワポ ～化学編～",
+        "edition": "確認日：2026-12-08",
+        "loc": "https://www.sakai.ed.jp/sakai100/download/document/10003575?tm=20251209161736",
+        "supports": "加熱による分解は熱分解、電気による分解は電気分解という。",
+        "quote": "加熱による分解→熱分解、電気による分解→電気分解"
+      },
+      {
+        "title": "78期生 冬休みの宿題パワポ ～化学編～",
+        "edition": "確認日：2026-12-08",
+        "loc": "https://www.sakai.ed.jp/sakai100/download/document/10003575?tm=20251209161736",
+        "supports": "酸化と還元の意味。",
+        "quote": "②酸素と結びつく化学変化 酸化\nＯがくっつく化学変化\n③酸化物から酸素をうばう化学変化 還元"
+      }
+    ],
+    "rev": 1,
+    "subject": "science",
+    "tags": [],
+    "choices": [
+      "熱分解",
+      "電気分解",
+      "酸化反応",
+      "還元反応"
+    ],
+    "why": "熱分解は、加熱によって物質が分かれる化学変化である。",
+    "distractorNotes": [
+      "電気分解は、電気を通して物質を分解する変化である。",
+      "酸化反応は、物質が酸素と結びつく変化である。",
+      "還元反応は、酸化物から酸素を取り去る変化である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "id": "sci-chem1-0002",
+    "unit": "sci-chem1",
+    "type": "choice",
+    "kind": "normal",
+    "q": "炭酸水素ナトリウムを入れた試験管の底の方を加熱するとき、発生した液体が加熱部分に流れて試験管が割れるのを防ぐには、試験管をどう固定するか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "理科 2 化学変化と原子・分子(物質の分解) ＜基本問題②＞",
+        "edition": "確認日：2026-12-08",
+        "loc": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/yaruki/rika/documents/08r02.pdf",
+        "supports": "液体が加熱部分へ流れるのを防ぐため口の方を低く固定する。",
+        "quote": "加熱する試験管は口の方を少し低くして固定する。"
+      },
+      {
+        "title": "78期生 冬休みの宿題パワポ ～化学編～",
+        "edition": "確認日：2026-12-08",
+        "loc": "https://www.sakai.ed.jp/sakai100/download/document/10003575?tm=20251209161736",
+        "supports": "口を下げる理由は水が加熱部分に流れるのを防ぐため。",
+        "quote": "発生した水が加熱部分に流れるのを防ぐため"
+      }
+    ],
+    "rev": 1,
+    "subject": "science",
+    "tags": [],
+    "choices": [
+      "口を少し上げる",
+      "口を少し下げる",
+      "口を真上に向ける",
+      "口を水平にする"
+    ],
+    "why": "試験管の口を少し下げると、発生した水が加熱部分に流れるのを防げる。",
+    "distractorNotes": [
+      "口を上げると、水が加熱部分へ流れるおそれがある。",
+      "口を真上に向けると、水が加熱部分へ流れるおそれがある。",
+      "水平にするのではなく、口を少し下げて水が加熱部分に流れるのを防ぐ。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "id": "sci-chem1-0003",
+    "unit": "sci-chem1",
+    "type": "choice",
+    "kind": "normal",
+    "q": "炭酸水素ナトリウムを加熱したとき、発生する気体は何か。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "理科 2 化学変化と原子・分子(物質の分解) ＜基本問題②＞",
+        "edition": "確認日：2026-12-08",
+        "loc": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/yaruki/rika/documents/08r02.pdf",
+        "supports": "加熱により二酸化炭素が発生する。",
+        "quote": "炭酸水素ナトリウムを加熱したときに，二酸化炭素が発生する。"
+      }
+    ],
+    "rev": 1,
+    "subject": "science",
+    "tags": [],
+    "choices": [
+      "二酸化硫黄",
+      "二酸化炭素",
+      "一酸化炭素",
+      "塩化水素"
+    ],
+    "why": "炭酸水素ナトリウムを加熱すると、二酸化炭素が発生する。",
+    "distractorNotes": [
+      "二酸化硫黄ではなく、二酸化炭素が発生する。",
+      "一酸化炭素ではなく、二酸化炭素が発生する。",
+      "塩化水素ではなく、二酸化炭素が発生する。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "id": "sci-chem1-0004",
+    "unit": "sci-chem1",
+    "type": "choice",
+    "kind": "normal",
+    "q": "炭酸水素ナトリウムを加熱して発生した気体を石灰水に通すと、石灰水はどう変化するか。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "理科 2 化学変化と原子・分子(物質の分解) ＜基本問題②＞",
+        "edition": "確認日：2026-12-08",
+        "loc": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/yaruki/rika/documents/08r02.pdf",
+        "supports": "発生した気体を通した石灰水は白くにごる。",
+        "quote": "石灰水の変化： 白くにごった。"
+      }
+    ],
+    "rev": 1,
+    "subject": "science",
+    "tags": [],
+    "choices": [
+      "青くにごる",
+      "赤くにごる",
+      "白くにごる",
+      "黄色くにごる"
+    ],
+    "why": "発生した気体を通すと、石灰水は白くにごる。",
+    "distractorNotes": [
+      "石灰水は青色ではなく白色ににごる。",
+      "石灰水は赤色ではなく白色ににごる。",
+      "石灰水は黄色ではなく白色ににごる。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "id": "sci-chem1-0005",
+    "unit": "sci-chem1",
+    "type": "choice",
+    "kind": "normal",
+    "q": "水酸化ナトリウムを少量溶かした水に電流を流すと、陽極に発生する気体は何か。",
+    "answer": 3,
+    "source": [
+      {
+        "title": "理科 2 化学変化と原子・分子(物質の分解) ＜基本問題③＞",
+        "edition": "確認日：2026-12-08",
+        "loc": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/yaruki/rika/documents/08r02.pdf",
+        "supports": "水の電気分解で陽極に酸素が発生する。",
+        "quote": "陰極(－極)に水素，陽極(＋極)に酸素が発生する。"
+      }
+    ],
+    "rev": 1,
+    "subject": "science",
+    "tags": [],
+    "choices": [
+      "水素",
+      "窒素",
+      "塩素",
+      "酸素"
+    ],
+    "why": "水の電気分解では、陽極に酸素が発生する。",
+    "distractorNotes": [
+      "水素は陰極に発生する。",
+      "陽極に発生するのは窒素ではなく酸素である。",
+      "陽極に発生するのは塩素ではなく酸素である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "id": "sci-chem1-0006",
+    "unit": "sci-chem1",
+    "type": "choice",
+    "kind": "normal",
+    "q": "水に水酸化ナトリウムを少量溶かしてから電気を通す実験で、溶かす目的は何か。",
+    "answer": 0,
+    "source": [
+      {
+        "title": "理科 2 化学変化と原子・分子(物質の分解) ＜基本問題③＞",
+        "edition": "確認日：2026-12-08",
+        "loc": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/yaruki/rika/documents/08r02.pdf",
+        "supports": "水酸化ナトリウムを溶かすと電流が流れやすくなる。",
+        "quote": "水酸化ナトリウムを少量溶かすことで電流を流れやすく"
+      }
+    ],
+    "rev": 1,
+    "subject": "science",
+    "tags": [],
+    "choices": [
+      "電流を流れやすくするため",
+      "水の蒸発を速めるため",
+      "水の温度を下げるため",
+      "水の量を増やしておくため"
+    ],
+    "why": "水酸化ナトリウムを溶かすのは、電流を流れやすくするためである。",
+    "distractorNotes": [
+      "目的は水の蒸発を速めることではなく、電流を流れやすくすることである。",
+      "目的は水の温度を下げることではなく、電流を流れやすくすることである。",
+      "目的は水の量を増やすことではなく、電流を流れやすくすることである。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "id": "sci-chem1-0007",
+    "unit": "sci-chem1",
+    "type": "choice",
+    "kind": "normal",
+    "q": "水酸化ナトリウムを少量溶かした水を電気分解したとき、発生する気体の同じ条件で比べた体積の割合は陰極側：陽極側でいくらか。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "理科 2 化学変化と原子・分子(原子・分子) ＜基本問題①＞",
+        "edition": "確認日：2026-12-08",
+        "loc": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/yaruki/rika/documents/09r02.pdf",
+        "supports": "陰極側と陽極側の気体の体積比は2対1である。",
+        "quote": "水素：酸素＝2：1 である。"
+      },
+      {
+        "title": "78期生 冬休みの宿題パワポ ～化学編～",
+        "edition": "確認日：2026-12-08",
+        "loc": "https://www.sakai.ed.jp/sakai100/download/document/10003575?tm=20251209161736",
+        "supports": "陽極には酸素、陰極には水素が生じる。",
+        "quote": "陽極→酸素 陰極→水素"
+      }
+    ],
+    "rev": 1,
+    "subject": "science",
+    "tags": [],
+    "choices": [
+      "1：2",
+      "1：1",
+      "2：1",
+      "3：1"
+    ],
+    "why": "陰極側の水素と陽極側の酸素の体積比は2：1である。",
+    "distractorNotes": [
+      "1：2では陽極側が陰極側の2倍になってしまう。",
+      "1：1では両極側の体積が等しくなってしまう。",
+      "3：1では陰極側が陽極側の3倍になってしまう。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "id": "sci-chem1-0008",
+    "unit": "sci-chem1",
+    "type": "choice",
+    "kind": "normal",
+    "q": "水の性質を示す、いちばん小さい粒を何というか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "分子",
+        "edition": "確認日：2026-12-08",
+        "loc": "https://kotobank.jp/word/%E5%88%86%E5%AD%90-128474",
+        "supports": "分子は物質の性質を示す最小の粒である。",
+        "quote": "物質固有の特性をもつ最小単位粒子を意味し，分子概念の本質をよく示している。"
+      }
+    ],
+    "rev": 1,
+    "subject": "science",
+    "tags": [],
+    "choices": [
+      "原子",
+      "分子",
+      "細胞",
+      "結晶"
+    ],
+    "why": "分子は、物質の性質を示す最小の粒である。",
+    "distractorNotes": [
+      "原子ではなく分子が、この条件に当てはまる。",
+      "細胞は生物のからだをつくる単位である。",
+      "結晶は規則正しい形をした固体である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "id": "sci-chem1-0009",
+    "unit": "sci-chem1",
+    "type": "choice",
+    "kind": "normal",
+    "q": "化学変化でそれ以上分けることができない、物質をつくっている小さな粒子を何というか。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "理科｜家庭学習の事例集",
+        "edition": "確認日：2026-12-08",
+        "loc": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/kateigakushuu/jr-high-rika.html",
+        "supports": "中学校では物質をつくる最小の粒子を原子とする。",
+        "quote": "その最小の粒子を原子としました。"
+      }
+    ],
+    "rev": 1,
+    "subject": "science",
+    "tags": [],
+    "choices": [
+      "細胞",
+      "結晶",
+      "原子",
+      "分子"
+    ],
+    "why": "化学変化でそれ以上分けられない粒子は原子である。",
+    "distractorNotes": [
+      "細胞は生物のからだをつくる単位である。",
+      "結晶は規則正しい形をした固体である。",
+      "分子ではなく原子が、この条件に当てはまる。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "id": "sci-chem1-0010",
+    "unit": "sci-chem1",
+    "type": "choice",
+    "kind": "normal",
+    "q": "2種類以上の元素が結びついてできた純粋な物質を何というか。",
+    "answer": 3,
+    "source": [
+      {
+        "title": "化合物",
+        "edition": "確認日：2026-12-08",
+        "loc": "https://kotobank.jp/word/%E5%8C%96%E5%90%88%E7%89%A9-44007",
+        "supports": "2種類以上の元素からなる物質を化合物という。",
+        "quote": "2種類以上の元素の原子が化学結合してできた物質をいう"
+      },
+      {
+        "title": "化合物",
+        "edition": "確認日：2026-12-08",
+        "loc": "https://kotobank.jp/word/%E5%8C%96%E5%90%88%E7%89%A9-44007",
+        "supports": "混合物は純粋物質が2種類以上混ざったものである。",
+        "quote": "単体や化合物など、純粋物質が2種類以上ただ単に混合したものを 混合物 といっている。"
+      },
+      {
+        "title": "単体",
+        "edition": "確認日：2026-12-08",
+        "loc": "https://kotobank.jp/word/%E5%8D%98%E4%BD%93-95246",
+        "supports": "単体は一種類の元素からできている。",
+        "quote": "ただ1種の元素から成る物質で，普通の物理的，化学的方法では2種以上の物質に分けることのできないものをいう。"
+      }
+    ],
+    "rev": 1,
+    "subject": "science",
+    "tags": [],
+    "choices": [
+      "混合物",
+      "単体",
+      "水溶液",
+      "化合物"
+    ],
+    "why": "化合物は、2種類以上の元素の原子が結びついた物質である。",
+    "distractorNotes": [
+      "混合物は複数の物質が混じり合ったものである。",
+      "単体は1種類の元素からできている。",
+      "水溶液ではなく、化合物がこの条件に当てはまる。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "id": "sci-chem1-0011",
+    "unit": "sci-chem1",
+    "type": "choice",
+    "kind": "normal",
+    "q": "水を表す化学式は何か。",
+    "answer": 0,
+    "source": [
+      {
+        "title": "理科 2 化学変化と原子・分子(原子・分子) ＜基本問題②＞",
+        "edition": "確認日：2026-12-08",
+        "loc": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/yaruki/rika/documents/09r02.pdf",
+        "supports": "水の化学式はH₂Oである。",
+        "quote": "水 H2O メタン CH4"
+      },
+      {
+        "title": "理科 2 化学変化と原子・分子(原子・分子) ＜基本問題②＞",
+        "edition": "確認日：2026-12-08",
+        "loc": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/yaruki/rika/documents/09r02.pdf",
+        "supports": "元素記号と化学式の対応を示す。",
+        "quote": "酸素 O2 二酸化炭素 CO2 \nアンモニア NH3 塩化ナトリウム NaCl \n水 H2O メタン CH4"
+      }
+    ],
+    "rev": 1,
+    "subject": "science",
+    "tags": [],
+    "choices": [
+      "H₂O",
+      "CO₂",
+      "CH₄",
+      "NH₃"
+    ],
+    "why": "水の化学式はH₂Oである。",
+    "distractorNotes": [
+      "CO₂は二酸化炭素の化学式である。",
+      "CH₄はメタンの化学式である。",
+      "NH₃はアンモニアの化学式である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "id": "sci-chem1-0012",
+    "unit": "sci-chem1",
+    "type": "choice",
+    "kind": "normal",
+    "q": "鉄を表す元素記号は何か。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "理科 2 化学変化と原子・分子(原子・分子) ＜基本問題②＞",
+        "edition": "確認日：2026-12-08",
+        "loc": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/yaruki/rika/documents/09r02.pdf",
+        "supports": "鉄の元素記号はFeである。",
+        "quote": "酸素 O 鉄 Fe"
+      },
+      {
+        "title": "理科 2 化学変化と原子・分子(原子・分子) ＜基本問題②＞",
+        "edition": "確認日：2026-12-08",
+        "loc": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/yaruki/rika/documents/09r02.pdf",
+        "supports": "元素記号と化学式の対応を示す。",
+        "quote": "酸素 O 鉄 Fe \nナトリウム Na 銅 Cu \nマグネシウム Mg 亜鉛 Zn"
+      }
+    ],
+    "rev": 1,
+    "subject": "science",
+    "tags": [],
+    "choices": [
+      "Mg",
+      "Fe",
+      "Na",
+      "Cu"
+    ],
+    "why": "鉄の元素記号はFeである。",
+    "distractorNotes": [
+      "Mgはマグネシウムの元素記号である。",
+      "Naはナトリウムの元素記号である。",
+      "Cuは銅の元素記号である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "id": "sci-chem1-0013",
+    "unit": "sci-chem1",
+    "type": "choice",
+    "kind": "normal",
+    "q": "ナトリウムを表す元素記号は何か。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "理科 2 化学変化と原子・分子(原子・分子) ＜基本問題①＞",
+        "edition": "確認日：2026-12-08",
+        "loc": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/yaruki/rika/documents/09r02.pdf",
+        "supports": "ナトリウムの元素記号はNaである。",
+        "quote": "ナトリウム Na 銅 Cu"
+      },
+      {
+        "title": "理科 2 化学変化と原子・分子(原子・分子) ＜基本問題①＞",
+        "edition": "確認日：2026-12-08",
+        "loc": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/yaruki/rika/documents/09r02.pdf",
+        "supports": "元素記号と化学式の対応を示す。",
+        "quote": "酸素 O 鉄 Fe \nナトリウム Na 銅 Cu \nマグネシウム Mg 亜鉛 Zn"
+      }
+    ],
+    "rev": 1,
+    "subject": "science",
+    "tags": [],
+    "choices": [
+      "Mg",
+      "Cu",
+      "Na",
+      "Fe"
+    ],
+    "why": "ナトリウムの元素記号はNaである。",
+    "distractorNotes": [
+      "Mgはマグネシウムの元素記号である。",
+      "Cuは銅の元素記号である。",
+      "Feは鉄の元素記号である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "id": "sci-chem1-0014",
+    "unit": "sci-chem1",
+    "type": "choice",
+    "kind": "normal",
+    "q": "アンモニアを表す化学式は何か。",
+    "answer": 3,
+    "source": [
+      {
+        "title": "理科 2 化学変化と原子・分子(原子・分子) ＜基本問題①＞",
+        "edition": "確認日：2026-12-08",
+        "loc": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/yaruki/rika/documents/09r02.pdf",
+        "supports": "アンモニアの化学式はNH₃である。",
+        "quote": "アンモニア NH3 塩化ナトリウム NaCl"
+      },
+      {
+        "title": "理科 2 化学変化と原子・分子(原子・分子) ＜基本問題①＞",
+        "edition": "確認日：2026-12-08",
+        "loc": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/yaruki/rika/documents/09r02.pdf",
+        "supports": "元素記号と化学式の対応を示す。",
+        "quote": "酸素 O2 二酸化炭素 CO2 \nアンモニア NH3 塩化ナトリウム NaCl \n水 H2O メタン CH4"
+      }
+    ],
+    "rev": 1,
+    "subject": "science",
+    "tags": [],
+    "choices": [
+      "H₂O",
+      "CH₄",
+      "CO₂",
+      "NH₃"
+    ],
+    "why": "アンモニアの化学式はNH₃である。",
+    "distractorNotes": [
+      "H₂Oは水の化学式である。",
+      "CH₄はメタンの化学式である。",
+      "CO₂は二酸化炭素の化学式である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "id": "sci-chem1-0015",
+    "unit": "sci-chem1",
+    "type": "choice",
+    "kind": "normal",
+    "q": "水酸化ナトリウムを少量溶かした水に電流を流すと、陰極に発生する気体は何か。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "理科 2 化学変化と原子・分子(物質の分解) ＜基本問題①＞",
+        "edition": "確認日：2026-12-08",
+        "loc": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/yaruki/rika/documents/08r02.pdf",
+        "supports": "水の電気分解で陰極に水素が発生する。",
+        "quote": "陰極(－極)に水素，陽極(＋極)に酸素が発生する。"
+      },
+      {
+        "title": "78期生 冬休みの宿題パワポ ～化学編～",
+        "edition": "確認日：2026-12-08",
+        "loc": "https://www.sakai.ed.jp/sakai100/download/document/10003575?tm=20251209161736",
+        "supports": "陽極に酸素、陰極に水素が生じる。",
+        "quote": "陽極→酸素 陰極→水素"
+      }
+    ],
+    "rev": 1,
+    "subject": "science",
+    "tags": [],
+    "choices": [
+      "酸素",
+      "水素",
+      "窒素",
+      "塩素"
+    ],
+    "why": "水の電気分解では、陰極に水素が発生する。",
+    "distractorNotes": [
+      "酸素は陽極に発生する。",
+      "水は水素と酸素に分解するため、窒素は生じない。",
+      "水は水素と酸素に分解するため、塩素は生じない。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "id": "sci-chem1-0016",
+    "unit": "sci-chem1",
+    "type": "choice",
+    "kind": "normal",
+    "q": "酸化銀を加熱して分解するときに発生する気体は何か。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "酸化銀",
+        "edition": "確認日：2026-12-08",
+        "loc": "https://kotobank.jp/word/%E9%85%B8%E5%8C%96%E9%8A%80-70376",
+        "supports": "酸化銀は加熱分解で酸素を放つ。",
+        "quote": "加熱すると酸素を放出して，300～340 ℃ で完全に分解して単体の銀になる．"
+      }
+    ],
+    "rev": 1,
+    "subject": "science",
+    "tags": [],
+    "choices": [
+      "水素",
+      "窒素",
+      "酸素",
+      "塩素"
+    ],
+    "why": "酸化銀は加熱すると分解し、酸素を放出する。",
+    "distractorNotes": [
+      "水素は、この分解で放出される気体ではない。",
+      "窒素は、この分解で放出される気体ではない。",
+      "塩素は、この分解で放出される気体ではない。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "id": "sci-chem1-0017",
+    "unit": "sci-chem1",
+    "type": "choice",
+    "kind": "normal",
+    "q": "炭酸水素ナトリウムを加熱して出た液体が水であることを確かめるには、どんな紙を使い、どんな色の変化を調べるか。",
+    "answer": 0,
+    "source": [
+      {
+        "title": "炭酸水素ナトリウムの分解",
+        "edition": "確認日：2026-12-08",
+        "loc": "https://gakusyu.shizuoka-c.ed.jp/science/chu_2/ryushi/naritachi/19.html",
+        "supports": "出た液体を塩化コバルト紙で調べると青色から赤色になり、水と分かる。",
+        "quote": "塩化コバルト紙の色が、青色から赤色に変化 しました。"
+      }
+    ],
+    "rev": 1,
+    "subject": "science",
+    "tags": [],
+    "choices": [
+      "塩化コバルト紙が青色から赤色に変わる",
+      "塩化コバルト紙が赤色から青色に変わる",
+      "塩化コバルト紙が青色から黄色に変わる",
+      "塩化コバルト紙が赤色から黄色に変わる"
+    ],
+    "why": "水を調べると塩化コバルト紙は青色から赤色に変わる。",
+    "distractorNotes": [
+      "水による色の変化の順序が逆である。",
+      "水によって変わる色は黄色ではなく赤色である。",
+      "水を調べる前の色は青色で、変化後は赤色である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "id": "sci-chem1-0018",
+    "unit": "sci-chem1",
+    "type": "choice",
+    "kind": "normal",
+    "q": "1種類の元素だけでできている純粋な物質を何というか。",
+    "answer": 3,
+    "source": [
+      {
+        "title": "単体",
+        "edition": "確認日：2026-12-08",
+        "loc": "https://kotobank.jp/word/%E5%8D%98%E4%BD%93-95246",
+        "supports": "単体は1種類の元素からなる物質である。",
+        "quote": "ただ1種の元素から成る物質で，普通の物理的，化学的方法では2種以上の物質に分けることのできないものをいう。"
+      },
+      {
+        "title": "化合物",
+        "edition": "確認日：2026-12-08",
+        "loc": "https://kotobank.jp/word/%E5%8C%96%E5%90%88%E7%89%A9-44007",
+        "supports": "化合物は2種類以上の元素の原子が化合してできる。",
+        "quote": "2種以上の 元素 の 原子 が化合する こと によって生じた物質"
+      },
+      {
+        "title": "化合物",
+        "edition": "確認日：2026-12-08",
+        "loc": "https://kotobank.jp/word/%E5%8C%96%E5%90%88%E7%89%A9-44007",
+        "supports": "混合物の説明：混合物は2種類以上の純粋物質の混合である。",
+        "quote": "単体や化合物など、純粋物質が2種類以上ただ単に混合したもの"
+      }
+    ],
+    "rev": 1,
+    "subject": "science",
+    "tags": [],
+    "choices": [
+      "混合物",
+      "化合物",
+      "水溶液",
+      "単体"
+    ],
+    "why": "単体は1種類の元素だけからできている純粋な物質である。",
+    "distractorNotes": [
+      "混合物は複数の純粋物質が混ざったものである。",
+      "化合物は2種類以上の元素の原子からなる。",
+      "水溶液は物質が水に溶けた混合物である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "id": "sci-chem1-0019",
+    "unit": "sci-chem1",
+    "type": "choice",
+    "kind": "normal",
+    "q": "重曹（NaHCO₃）を十分に加熱したとき、試験管に残る白い固体は何か。",
+    "answer": 0,
+    "source": [
+      {
+        "title": "理科 2 化学変化と原子・分子(物質の分解) ＜基本問題②＞",
+        "edition": "確認日：2026-12-08",
+        "loc": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/yaruki/rika/documents/08r02.pdf",
+        "supports": "炭酸水素ナトリウムを加熱した後に残る固体は炭酸ナトリウムである。",
+        "quote": "試験管内に残った白い固体は炭酸ナトリウムである。"
+      },
+      {
+        "title": "二酸化炭素",
+        "edition": "確認日：2026-12-08",
+        "loc": "https://kotobank.jp/word/%E4%BA%8C%E9%85%B8%E5%8C%96%E7%82%AD%E7%B4%A0-109333",
+        "supports": "重曹は炭酸水素ナトリウムの別名である。",
+        "quote": "炭酸水素ナトリウム（重曹）"
+      },
+      {
+        "title": "理科 2 化学変化と原子・分子(物質の分解) ＜基本問題②＞",
+        "edition": "確認日：2026-12-08",
+        "loc": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/yaruki/rika/documents/08r02.pdf",
+        "supports": "炭酸水素ナトリウムの熱分解で炭酸ナトリウム、水、二酸化炭素が生じる。",
+        "quote": "炭酸水素ナトリウム→炭酸ナトリウム ＋ 水 ＋ 二酸化炭素"
+      },
+      {
+        "title": "78期生 冬休みの宿題パワポ ～化学編～",
+        "edition": "確認日：2026-12-08",
+        "loc": "https://www.sakai.ed.jp/sakai100/download/document/10003575?tm=20251209161736",
+        "supports": "炭酸水素ナトリウムはNaHCO₃で表され、分解して炭酸ナトリウムができる。",
+        "quote": "2NaHCO3 → Na2CO3 ＋ H2O ＋ CO2"
+      }
+    ],
+    "rev": 1,
+    "subject": "science",
+    "tags": [],
+    "choices": [
+      "炭酸ナトリウム",
+      "酸化マグネシウム",
+      "炭酸カルシウム",
+      "塩化ナトリウム"
+    ],
+    "why": "炭酸水素ナトリウムの熱分解では、固体の炭酸ナトリウムが残る。",
+    "distractorNotes": [
+      "酸化マグネシウムには原料にないマグネシウムが含まれる。",
+      "炭酸カルシウムには原料にないカルシウムが含まれる。",
+      "塩化ナトリウムには原料にない塩素が含まれる。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-08"
+    }
+  }
+]
