@@ -54,7 +54,10 @@
     "checked": {
       "by": "Claude・Codex独立2系統＋出典全件照合",
       "date": "2026-12-08"
-    }
+    },
+    "cards": [
+      "card-sci-0001"
+    ]
   },
   {
     "id": "sci-chem2-0002",
@@ -111,7 +114,10 @@
     "checked": {
       "by": "Claude・Codex独立2系統＋出典全件照合",
       "date": "2026-12-08"
-    }
+    },
+    "cards": [
+      "card-sci-0001"
+    ]
   },
   {
     "id": "sci-chem2-0003",
@@ -154,7 +160,10 @@
     "checked": {
       "by": "Claude・Codex独立2系統＋出典全件照合",
       "date": "2026-12-08"
-    }
+    },
+    "cards": [
+      "card-sci-0002"
+    ]
   },
   {
     "id": "sci-chem2-0004",
@@ -197,7 +206,10 @@
     "checked": {
       "by": "Claude・Codex独立2系統＋出典全件照合",
       "date": "2026-12-08"
-    }
+    },
+    "cards": [
+      "card-sci-0002"
+    ]
   },
   {
     "id": "sci-chem2-0005",
@@ -361,7 +373,10 @@
     "checked": {
       "by": "Claude・Codex独立2系統＋出典全件照合",
       "date": "2026-12-08"
-    }
+    },
+    "cards": [
+      "card-sci-0004"
+    ]
   },
   {
     "id": "sci-chem2-0008",
@@ -461,7 +476,11 @@
     "checked": {
       "by": "Claude・Codex独立2系統＋出典全件照合",
       "date": "2026-12-08"
-    }
+    },
+    "cards": [
+      "card-sci-0002",
+      "card-sci-0005"
+    ]
   },
   {
     "id": "sci-chem2-0010",
@@ -497,7 +516,10 @@
     "checked": {
       "by": "Claude・Codex独立2系統＋出典全件照合",
       "date": "2026-12-08"
-    }
+    },
+    "cards": [
+      "card-sci-0003"
+    ]
   },
   {
     "id": "sci-chem2-0011",
@@ -547,7 +569,10 @@
     "checked": {
       "by": "Claude・Codex独立2系統＋出典全件照合",
       "date": "2026-12-08"
-    }
+    },
+    "cards": [
+      "card-sci-0003"
+    ]
   },
   {
     "id": "sci-chem2-0012",
@@ -619,7 +644,12 @@
     "checked": {
       "by": "Claude・Codex独立2系統＋出典全件照合",
       "date": "2026-12-08"
-    }
+    },
+    "cards": [
+      "card-sci-0001",
+      "card-sci-0003",
+      "card-sci-0004"
+    ]
   },
   {
     "id": "sci-chem2-0014",
