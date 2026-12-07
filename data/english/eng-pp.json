@@ -1,0 +1,991 @@
+[
+ {
+  "id": "eng-pp-0001",
+  "unit": "eng-pp",
+  "type": "choice",
+  "kind": "normal",
+  "q": "次の日本語に合うように、空所に入る語を選びましょう。私は京都に2回行ったことがあります。 I have (　) to Kyoto twice.",
+  "answer": 0,
+  "source": [
+   {
+    "title": "Been or gone?",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/been-or-gone",
+    "supports": "been to は終えた訪問を表す",
+    "quote": "We often use been to , instead of gone to , when we refer to completed visits to a place:"
+   },
+   {
+    "title": "Meaning of be in English",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/dictionary/english/be",
+    "supports": "be の過去分詞は been",
+    "quote": "being | was | were | been"
+   },
+   {
+    "title": "Meaning of go in English",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/dictionary/english/go",
+    "supports": "go の過去形は went",
+    "quote": "present participle going | past tense went | past participle gone"
+   },
+   {
+    "title": "Meaning of present participle in English",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/dictionary/english/present-participle",
+    "supports": "現在分詞は -ing で終わる",
+    "quote": "a form of a verb that in English ends in -ing"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "choices": [
+   "been",
+   "going",
+   "went",
+   "being"
+  ],
+  "why": "「〜に行ったことがある」は have been to で表します。",
+  "distractorNotes": [
+   "going は現在分詞（-ing 形）です。現在完了の have のあとには過去分詞を置くため、この文では使えません。",
+   "went は過去形で、have のあとには使えません。",
+   "being は現在分詞（-ing 形）です。"
+  ],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "eng-pp-0002",
+  "unit": "eng-pp",
+  "type": "choice",
+  "kind": "normal",
+  "q": "彼は図書館へ行っていて、まだ帰っていません。 He has (　) to the library.",
+  "answer": 0,
+  "source": [
+   {
+    "title": "Been or gone?",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/been-or-gone",
+    "supports": "gone は訪問が終わっていない場合に使う",
+    "quote": "If the visit is not complete, we use gone"
+   },
+   {
+    "title": "Meaning of go in English",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/dictionary/english/go",
+    "supports": "go の過去分詞は gone",
+    "quote": "past tense went | past participle gone"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-07"
+  },
+  "choices": [
+   "gone",
+   "went",
+   "going",
+   "being"
+  ],
+  "why": "gone は訪問がまだ終わっていないことを表します。",
+  "distractorNotes": [
+   "went は過去形で has の後には置けません。",
+   "going は現在分詞で has の後には置けません。",
+   "being は現在分詞で has の後には置けません。"
+  ]
+ },
+ {
+  "id": "eng-pp-0003",
+  "unit": "eng-pp",
+  "type": "choice",
+  "kind": "normal",
+  "q": "あなたは今までに雪を見たことがありますか。 Have you (　) seen snow?",
+  "answer": 1,
+  "source": [
+   {
+    "title": "Present perfect simple (I have worked)",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+    "supports": "経験の現在完了に ever / never を使う",
+    "quote": "We often use ever, not … ever and never when we talk about experiences:"
+   },
+   {
+    "title": "Meaning of see in English",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/dictionary/english/see",
+    "supports": "see の過去分詞は seen",
+    "quote": "past tense saw | past participle seen"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-07"
+  },
+  "choices": [
+   "never",
+   "ever",
+   "just",
+   "once"
+  ],
+  "why": "ever は疑問文で今までの経験を尋ねます。",
+  "distractorNotes": [
+   "never は一度もないという意味です。",
+   "just はちょうどという意味です。",
+   "once は一回という意味です。"
+  ]
+ },
+ {
+  "id": "eng-pp-0004",
+  "unit": "eng-pp",
+  "type": "choice",
+  "kind": "normal",
+  "q": "私は一度もその動物を見たことがありません。 I have (　) seen the animal.",
+  "answer": 2,
+  "source": [
+   {
+    "title": "Present perfect simple (I have worked)",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+    "supports": "経験の現在完了に ever / never を使う",
+    "quote": "We often use ever, not … ever and never when we talk about experiences:"
+   },
+   {
+    "title": "Meaning of see in English",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/dictionary/english/see",
+    "supports": "see の過去分詞は seen",
+    "quote": "past tense saw | past participle seen"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-07"
+  },
+  "choices": [
+   "ever",
+   "just",
+   "never",
+   "once"
+  ],
+  "why": "never は一度もないという経験を表します。",
+  "distractorNotes": [
+   "ever は主に経験を尋ねる疑問文で使います。",
+   "just はちょうどという意味です。",
+   "once は一回という意味です。"
+  ]
+ },
+ {
+  "id": "eng-pp-0005",
+  "unit": "eng-pp",
+  "type": "choice",
+  "kind": "normal",
+  "q": "彼女は、ほんの今しがた宿題を終えたところです。 She has (　) finished her homework.",
+  "answer": 1,
+  "source": [
+   {
+    "title": "Present perfect simple (I have worked)",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+    "supports": "直近の出来事に just を使う",
+    "quote": "We often use words like just or recently for events taking place a very short time before now:"
+   },
+   {
+    "title": "Just",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/just",
+    "supports": "just はごく最近を表す",
+    "quote": "Just can mean ‘recently’ or ‘a very short time before or after speaking’"
+   },
+   {
+    "title": "Meaning of once in English",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/dictionary/english/once",
+    "supports": "once は一度を表す",
+    "quote": "one single time"
+   },
+   {
+    "title": "Ever",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/ever",
+    "supports": "ever は経験を尋ねる疑問文で使う",
+    "quote": "Has he ever scored a goal before?"
+   },
+   {
+    "title": "Yet",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/yet",
+    "supports": "yet は通常文末に置く",
+    "quote": "It usually comes in end position"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "choices": [
+   "ever",
+   "just",
+   "once",
+   "yet"
+  ],
+  "why": "just は、ほんの今しがた起きたことを表します。",
+  "distractorNotes": [
+   "ever は主に経験を尋ねるときに使います。",
+   "once は一度という回数を表します。",
+   "yet はこの肯定文の位置では使いません。"
+  ],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "eng-pp-0006",
+  "unit": "eng-pp",
+  "type": "choice",
+  "kind": "normal",
+  "q": "私はすでにその本を読み終えています。「すでに」という意味の副詞を選びましょう。 I have (　) finished the book.",
+  "answer": 1,
+  "source": [
+   {
+    "title": "Present perfect simple (I have worked)",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+    "supports": "already は完了を強調する",
+    "quote": "We use already + the present perfect simple when we want to emphasise that something is done or achieved"
+   },
+   {
+    "title": "Present perfect simple (I have worked)",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+    "supports": "already は完了を強調する",
+    "quote": "We use already + the present perfect simple when we want to emphasise that something is done or achieved"
+   },
+   {
+    "title": "Meaning of finally in English",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/dictionary/english/finally",
+    "supports": "finally は長い時間や苦労の後を表す",
+    "quote": "after a long time or some difficulty"
+   },
+   {
+    "title": "Meaning of before in English",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/dictionary/english/before",
+    "supports": "before は以前を表す",
+    "quote": "at or during a time earlier than"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "choices": [
+   "recently",
+   "already",
+   "finally",
+   "before"
+  ],
+  "why": "already は、すでに完了していることを強調します。",
+  "distractorNotes": [
+   "recently は最近という意味です。",
+   "finally は長い時間や苦労の後に、という意味です。",
+   "before は以前という意味です。"
+  ],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "eng-pp-0007",
+  "unit": "eng-pp",
+  "type": "choice",
+  "kind": "normal",
+  "q": "昼食を食べ終えたかどうかを尋ねます。あなたはもう昼食を食べましたか。 Have you eaten lunch (　)?",
+  "answer": 2,
+  "source": [
+   {
+    "title": "Present perfect simple (I have worked)",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+    "supports": "yet は、期待されることがもう起きたかを問う疑問文で使う",
+    "quote": "We use yet + the present perfect simple, mainly in questions and negative statements"
+   },
+   {
+    "title": "Meaning of eat in English",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/dictionary/english/eat",
+    "supports": "eat の過去分詞は eaten",
+    "quote": "ate | eaten"
+   },
+   {
+    "title": "Yet",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/yet",
+    "supports": "yet は期待することを疑問文で尋ねる",
+    "quote": "When we use yet in an affirmative question, it shows that the speaker is expecting something to happen"
+   },
+   {
+    "title": "Ever",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/ever",
+    "supports": "ever は経験を尋ねる疑問文で使う",
+    "quote": "Has he ever scored a goal before?"
+   },
+   {
+    "title": "Meaning of once in English",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/dictionary/english/once",
+    "supports": "once は一度を表す",
+    "quote": "one single time"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "choices": [
+   "ever",
+   "just",
+   "yet",
+   "once"
+  ],
+  "why": "yet は疑問文で、期待することがもう起きたかを尋ねます。",
+  "distractorNotes": [
+   "ever はこれまでの経験を尋ねます。",
+   "just は通常この疑問文の文末には置きません。",
+   "once は一度という回数を表します。"
+  ],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "eng-pp-0008",
+  "unit": "eng-pp",
+  "type": "choice",
+  "kind": "normal",
+  "q": "彼は3年間ずっとここに住んでいます。 He has lived here (　) three years.",
+  "answer": 3,
+  "source": [
+   {
+    "title": "Present perfect simple (I have worked)",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+    "supports": "for は期間を表す",
+    "quote": "For refers to periods of time, e.g. three years, four hours, ages, a long time, months, years"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-07"
+  },
+  "choices": [
+   "by",
+   "at",
+   "in",
+   "for"
+  ],
+  "why": "for は three years のような期間を表します。",
+  "distractorNotes": [
+   "by は期限を示します。",
+   "at は時点などを示します。",
+   "in はこの期間が続いていることを示しません。"
+  ]
+ },
+ {
+  "id": "eng-pp-0009",
+  "unit": "eng-pp",
+  "type": "choice",
+  "kind": "normal",
+  "q": "私は昨年からずっとここに住んでいます。 I have lived here (　) last year.",
+  "answer": 0,
+  "source": [
+   {
+    "title": "Present perfect simple (I have worked)",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+    "supports": "since は起点を表す",
+    "quote": "Since refers to a previous point in time, e.g. last Monday, last year, 1987, yesterday"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-07"
+  },
+  "choices": [
+   "since",
+   "until",
+   "after",
+   "before"
+  ],
+  "why": "since は継続の起点を表します。",
+  "distractorNotes": [
+   "until は終点を表します。",
+   "after は後を表し、継続の起点を表しません。",
+   "before は以前を表します。"
+  ]
+ },
+ {
+  "id": "eng-pp-0010",
+  "unit": "eng-pp",
+  "type": "choice",
+  "kind": "normal",
+  "q": "あなたはどのくらいの間ここに住んでいますか。 (　) long have you lived here?",
+  "answer": 1,
+  "source": [
+   {
+    "title": "Present perfect simple (I have worked)",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+    "supports": "How long は継続期間を問う",
+    "quote": "We use the How long …? question to ask about the duration of a state or activity:"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-07"
+  },
+  "choices": [
+   "Who",
+   "How",
+   "Why",
+   "Where"
+  ],
+  "why": "How long は継続期間を尋ねます。",
+  "distractorNotes": [
+   "Who は人を尋ねます。",
+   "Why は理由を尋ねます。",
+   "Where は場所を尋ねます。"
+  ]
+ },
+ {
+  "id": "eng-pp-0011",
+  "unit": "eng-pp",
+  "type": "choice",
+  "kind": "normal",
+  "q": "彼女はその映画を見たことがあります。 She has (　) the movie.",
+  "answer": 2,
+  "source": [
+   {
+    "title": "Present perfect simple (I have worked)",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+    "supports": "現在までの経験に現在完了を使う",
+    "quote": "We use the present perfect simple to talk about our experiences up to now."
+   },
+   {
+    "title": "Meaning of see in English",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/dictionary/english/see",
+    "supports": "see の過去分詞は seen",
+    "quote": "past tense saw | past participle seen"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-07"
+  },
+  "choices": [
+   "saw",
+   "sees",
+   "seen",
+   "seeing"
+  ],
+  "why": "see の過去分詞は seen です。",
+  "distractorNotes": [
+   "saw は過去形です。",
+   "sees は三人称単数現在形です。",
+   "seeing は現在分詞です。"
+  ]
+ },
+ {
+  "id": "eng-pp-0012",
+  "unit": "eng-pp",
+  "type": "choice",
+  "kind": "normal",
+  "q": "「私は昼食を食べ終えました」を現在完了で英訳するとき、「食べる」の過去分詞は？",
+  "answer": 1,
+  "source": [
+   {
+    "title": "Present perfect simple (I have worked)",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+    "supports": "現在完了は have / has と過去分詞で作る",
+    "quote": "We use have/has + the -ed form of the verb."
+   },
+   {
+    "title": "Meaning of eat in English",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/dictionary/english/eat",
+    "supports": "eat の過去分詞は eaten",
+    "quote": "ate | eaten"
+   },
+   {
+    "title": "Meaning of present participle in English",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/dictionary/english/present-participle",
+    "supports": "現在分詞は -ing で終わる",
+    "quote": "a form of a verb that in English ends in -ing"
+   },
+   {
+    "title": "Meaning of eat in English",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/dictionary/english/eat",
+    "supports": "eats は主語 Jane の文に使われる",
+    "quote": "Jane never eats breakfast"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "choices": [
+   "eating",
+   "eaten",
+   "eats",
+   "ate"
+  ],
+  "why": "eat の過去分詞は eaten です。",
+  "distractorNotes": [
+   "eating は現在分詞です。",
+   "eats は三人称単数現在形です。",
+   "ate は過去形です。"
+  ],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "eng-pp-0013",
+  "unit": "eng-pp",
+  "type": "choice",
+  "kind": "normal",
+  "q": "私はその映画を1回見たことがあります。 I have seen the movie (　).",
+  "answer": 3,
+  "source": [
+   {
+    "title": "Present perfect simple (I have worked)",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+    "supports": "現在完了で現在までの経験を表す",
+    "quote": "We use the present perfect simple to talk about our experiences up to now."
+   },
+   {
+    "title": "Meaning of once in English",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/dictionary/english/once",
+    "supports": "once は「1回」を表す",
+    "quote": "one single time"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-07"
+  },
+  "choices": [
+   "twice",
+   "often",
+   "never",
+   "once"
+  ],
+  "why": "once は1回という意味です。",
+  "distractorNotes": [
+   "twice は2回という意味です。",
+   "often はしばしばという意味です。",
+   "never は一度もないという意味です。"
+  ]
+ },
+ {
+  "id": "eng-pp-0014",
+  "unit": "eng-pp",
+  "type": "choice",
+  "kind": "normal",
+  "q": "私はその映画を2回見たことがあります。 I have seen the movie (　).",
+  "answer": 0,
+  "source": [
+   {
+    "title": "Present perfect simple (I have worked)",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+    "supports": "現在完了で現在までの経験を表す",
+    "quote": "We use the present perfect simple to talk about our experiences up to now."
+   },
+   {
+    "title": "Meaning of twice in English",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/dictionary/english/twice",
+    "supports": "twice は「2回」を表す",
+    "quote": "two times"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-07"
+  },
+  "choices": [
+   "twice",
+   "once",
+   "often",
+   "never"
+  ],
+  "why": "twice は2回という意味です。",
+  "distractorNotes": [
+   "once は1回という意味です。",
+   "often はしばしばという意味です。",
+   "never は一度もないという意味です。"
+  ]
+ },
+ {
+  "id": "eng-pp-0015",
+  "unit": "eng-pp",
+  "type": "order",
+  "kind": "normal",
+  "q": "語を並べかえなさい。",
+  "source": [
+   {
+    "title": "Present perfect simple (I have worked)",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+    "supports": "経験の現在完了に ever / never を使う",
+    "quote": "We often use ever, not … ever and never when we talk about experiences:"
+   },
+   {
+    "title": "Meaning of see in English",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/dictionary/english/see",
+    "supports": "see の過去分詞は seen",
+    "quote": "past tense saw | past participle seen"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-07"
+  },
+  "ja": "彼は今までにその映画を見たことがありますか。",
+  "words": [
+   "Has",
+   "he",
+   "ever",
+   "seen",
+   "the",
+   "movie"
+  ],
+  "accept": [
+   [
+    "Has",
+    "he",
+    "ever",
+    "seen",
+    "the",
+    "movie"
+   ]
+  ],
+  "why": "Has と過去分詞 seen を使い、ever で経験を尋ねます。"
+ },
+ {
+  "id": "eng-pp-0016",
+  "unit": "eng-pp",
+  "type": "order",
+  "kind": "normal",
+  "q": "語を並べかえなさい。",
+  "source": [
+   {
+    "title": "Been or gone?",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/been-or-gone",
+    "supports": "been to は終えた訪問の経験を表す",
+    "quote": "We often use been to , instead of gone to , when we refer to completed visits to a place:"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-07"
+  },
+  "ja": "あなたは今までに京都へ行ったことがありますか。",
+  "words": [
+   "Have",
+   "you",
+   "ever",
+   "been",
+   "to",
+   "Kyoto"
+  ],
+  "accept": [
+   [
+    "Have",
+    "you",
+    "ever",
+    "been",
+    "to",
+    "Kyoto"
+   ]
+  ],
+  "why": "「〜に行ったことがありますか」は Have you ever been to 〜? で表します。"
+ },
+ {
+  "id": "eng-pp-0017",
+  "unit": "eng-pp",
+  "type": "order",
+  "kind": "normal",
+  "q": "語を並べかえなさい。\n短縮形は使いません。",
+  "source": [
+   {
+    "title": "Present perfect simple (I have worked)",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+    "supports": "yet は主に疑問文・否定文で未完了を表す",
+    "quote": "We use yet + the present perfect simple, mainly in questions and negative statements"
+   },
+   {
+    "title": "Present perfect simple (I have worked)",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+    "supports": "現在完了は have / has と過去分詞で作る",
+    "quote": "We use have/has + the -ed form of the verb."
+   },
+   {
+    "title": "Yet",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/yet",
+    "supports": "否定文の文末で yet を使う例",
+    "quote": "I haven’t finished my breakfast yet"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "ja": "彼女はまだ宿題を終えていません。",
+  "words": [
+   "She",
+   "has",
+   "not",
+   "finished",
+   "her",
+   "homework",
+   "yet"
+  ],
+  "accept": [
+   [
+    "She",
+    "has",
+    "not",
+    "finished",
+    "her",
+    "homework",
+    "yet"
+   ]
+  ],
+  "why": "has not と過去分詞 finished を使い、yet で未完了を表します。",
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "eng-pp-0018",
+  "unit": "eng-pp",
+  "type": "order",
+  "kind": "normal",
+  "q": "語を並べかえなさい。",
+  "source": [
+   {
+    "title": "Present perfect simple (I have worked)",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+    "supports": "How long は継続期間を問う",
+    "quote": "We use the How long …? question to ask about the duration of a state or activity:"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-07"
+  },
+  "ja": "あなたはどのくらいの間ここに住んでいますか。",
+  "words": [
+   "How",
+   "long",
+   "have",
+   "you",
+   "lived",
+   "here"
+  ],
+  "accept": [
+   [
+    "How",
+    "long",
+    "have",
+    "you",
+    "lived",
+    "here"
+   ]
+  ],
+  "why": "How long は継続期間を尋ねます。"
+ },
+ {
+  "id": "eng-pp-0019",
+  "unit": "eng-pp",
+  "type": "order",
+  "kind": "normal",
+  "q": "語を並べかえなさい。",
+  "source": [
+   {
+    "title": "Present perfect simple (I have worked)",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+    "supports": "経験の現在完了に ever / never を使う",
+    "quote": "We often use ever, not … ever and never when we talk about experiences:"
+   },
+   {
+    "title": "Meaning of see in English",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/dictionary/english/see",
+    "supports": "see の過去分詞は seen",
+    "quote": "past tense saw | past participle seen"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-07"
+  },
+  "ja": "彼は一度もその鳥を見たことがありません。",
+  "words": [
+   "He",
+   "has",
+   "never",
+   "seen",
+   "the",
+   "bird"
+  ],
+  "accept": [
+   [
+    "He",
+    "has",
+    "never",
+    "seen",
+    "the",
+    "bird"
+   ]
+  ],
+  "why": "has never seen は一度も見たことがない経験を表します。"
+ },
+ {
+  "id": "eng-pp-0020",
+  "unit": "eng-pp",
+  "type": "order",
+  "kind": "normal",
+  "q": "語を並べかえなさい。",
+  "source": [
+   {
+    "title": "Present perfect simple (I have worked)",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+    "supports": "直近の出来事に just を使う",
+    "quote": "We often use words like just or recently for events taking place a very short time before now:"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-07"
+  },
+  "ja": "彼女はちょうど部屋を掃除したところです。",
+  "words": [
+   "She",
+   "has",
+   "just",
+   "cleaned",
+   "her",
+   "room"
+  ],
+  "accept": [
+   [
+    "She",
+    "has",
+    "just",
+    "cleaned",
+    "her",
+    "room"
+   ]
+  ],
+  "why": "has just cleaned はちょうど掃除したところを表します。"
+ },
+ {
+  "id": "eng-pp-0021",
+  "unit": "eng-pp",
+  "type": "choice",
+  "kind": "normal",
+  "q": "私は以前その本を読んだことがあります。 I have read the book (　).",
+  "answer": 1,
+  "source": [
+   {
+    "title": "Meaning of before in English",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/dictionary/english/before",
+    "supports": "before は以前を表す",
+    "quote": "at or during a time earlier than"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-07"
+  },
+  "choices": [
+   "after",
+   "before",
+   "tomorrow",
+   "yesterday"
+  ],
+  "why": "before は以前という意味です。",
+  "distractorNotes": [
+   "after は「〜のあとで」で、空欄の意味に合いません。",
+   "tomorrow は未来を表す語で、この現在完了の文には使えません。",
+   "yesterday は過去の一時点を表す語で、現在完了には使えません。"
+  ]
+ }
+]

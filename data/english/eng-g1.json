@@ -1,0 +1,910 @@
+[
+ {
+  "id": "eng-g1-0001",
+  "unit": "eng-g1",
+  "type": "choice",
+  "kind": "normal",
+  "q": "私は明日、母を手伝います。 I (　) help my mother tomorrow.",
+  "answer": 1,
+  "source": [
+   {
+    "title": "Future: will and shall",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/future-will-and-shall",
+    "supports": "will の後には動詞の原形を置く",
+    "quote": "They are used with the base form of the main verb"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-07"
+  },
+  "choices": [
+   "must",
+   "will",
+   "can",
+   "may"
+  ],
+  "why": "will の後に動詞の原形を置いて未来を表します。",
+  "distractorNotes": [
+   "must は義務などを表します。",
+   "can は可能を表します。",
+   "may は可能性などを表します。"
+  ]
+ },
+ {
+  "id": "eng-g1-0002",
+  "unit": "eng-g1",
+  "type": "choice",
+  "kind": "normal",
+  "q": "彼女は明日、本を読むつもりです。 She is (　) to read a book tomorrow.",
+  "answer": 2,
+  "source": [
+   {
+    "title": "Going to",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/going-to",
+    "supports": "be going to の後に動詞の原形を置いて未来を表す",
+    "quote": "We can use a present form of be + going to + the base form of a main verb to talk about the future."
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-07"
+  },
+  "choices": [
+   "doing",
+   "being",
+   "going",
+   "having"
+  ],
+  "why": "be going to と動詞の原形で未来を表します。",
+  "distractorNotes": [
+   "doing はこの未来の表現を作りません。",
+   "being はこの未来の表現を作りません。",
+   "having はこの未来の表現を作りません。"
+  ]
+ },
+ {
+  "id": "eng-g1-0003",
+  "unit": "eng-g1",
+  "type": "choice",
+  "kind": "normal",
+  "q": "私は泳ぎたいです。 I want (　) swim.",
+  "answer": 3,
+  "source": [
+   {
+    "title": "Infinitives with and without to",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/infinitives",
+    "supports": "to 不定詞は to と動詞の原形で作る",
+    "quote": "The to -form consists of to plus the base form of the verb:"
+   },
+   {
+    "title": "Infinitives with and without to",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/infinitives",
+    "supports": "want の後に to 不定詞を置く例",
+    "quote": "I want to speak to you"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-07"
+  },
+  "choices": [
+   "at",
+   "by",
+   "in",
+   "to"
+  ],
+  "why": "want to の後に動詞の原形を置き、したいことを表します。",
+  "distractorNotes": [
+   "at は want の後で動詞の原形をつなぎません。",
+   "by は want の後で動詞の原形をつなぎません。",
+   "in は want の後で動詞の原形をつなぎません。"
+  ]
+ },
+ {
+  "id": "eng-g1-0004",
+  "unit": "eng-g1",
+  "type": "choice",
+  "kind": "normal",
+  "q": "私は英語を勉強しなければなりません。 I (　) study English.",
+  "answer": 0,
+  "source": [
+   {
+    "title": "Must",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/must",
+    "supports": "must は主語と動詞の間に置く",
+    "quote": "Must comes first in the verb phrase (after the subject and before another verb):"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-07"
+  },
+  "choices": [
+   "must",
+   "will",
+   "can",
+   "may"
+  ],
+  "why": "must は義務を表します。",
+  "distractorNotes": [
+   "will は未来を表します。",
+   "can は可能を表します。",
+   "may は可能性などを表します。"
+  ]
+ },
+ {
+  "id": "eng-g1-0005",
+  "unit": "eng-g1",
+  "type": "choice",
+  "kind": "normal",
+  "q": "彼は早く起きなければなりません。 He (　) to get up early.",
+  "answer": 1,
+  "source": [
+   {
+    "title": "Have got to and have to",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/have-to",
+    "supports": "have to は動詞の前に置く",
+    "quote": "Have (got) to comes before the main verb:"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-07"
+  },
+  "choices": [
+   "had",
+   "has",
+   "was",
+   "did"
+  ],
+  "why": "He には has to を使い、義務を表します。",
+  "distractorNotes": [
+   "had to は過去の義務を表します。",
+   "was は過去を表す形で、現在の義務を表すこの文には合いません。",
+   "did to はこの義務の表現を作りません。"
+  ]
+ },
+ {
+  "id": "eng-g1-0006",
+  "unit": "eng-g1",
+  "type": "choice",
+  "kind": "normal",
+  "q": "私は明日、学校へ行く必要はありません。 I (　) have to go to school tomorrow.",
+  "answer": 2,
+  "source": [
+   {
+    "title": "Have got to and have to",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/have-to",
+    "supports": "have to の否定は do not などを使う",
+    "quote": "The negative of have to is formed using do not , does not , did not or don’t , doesn’t , didn’t :"
+   },
+   {
+    "title": "Do",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/do",
+    "supports": "主語 I と don’t を使う例",
+    "quote": "I don’t want to wait for a bus"
+   },
+   {
+    "title": "Have got to and have to",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/have-to",
+    "supports": "have to の否定形は do not などで作る",
+    "quote": "The negative of have to is formed using do not , does not , did not or don’t , doesn’t , didn’t"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "choices": [
+   "doesn't",
+   "am not",
+   "don't",
+   "haven't"
+  ],
+  "why": "don't have to は、必要がないことを表します。",
+  "distractorNotes": [
+   "doesn't は主語 I には使いません。",
+   "am not は be動詞なので have to の否定に使えません。",
+   "haven't はこの形の have to の否定には使いません。"
+  ],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "eng-g1-0007",
+  "unit": "eng-g1",
+  "type": "choice",
+  "kind": "normal",
+  "q": "机の上に本が3冊あります。 There (　) three books on the desk.",
+  "answer": 2,
+  "source": [
+   {
+    "title": "There is, there’s and there are",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/there-is-there-s-and-there-are",
+    "supports": "複数の存在には there are を使う",
+    "quote": "There are is the plural form of there is and there’s :"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-07"
+  },
+  "choices": [
+   "was",
+   "is",
+   "are",
+   "be"
+  ],
+  "why": "複数のものの存在には There are を使います。",
+  "distractorNotes": [
+   "was は過去形です。",
+   "is は単数に使います。",
+   "be は原形です。"
+  ]
+ },
+ {
+  "id": "eng-g1-0008",
+  "unit": "eng-g1",
+  "type": "choice",
+  "kind": "normal",
+  "q": "彼はサッカーをするのをやめました。 He stopped (　) soccer.",
+  "answer": 3,
+  "source": [
+   {
+    "title": "Stop + -ing form or to-infinitive",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/infinitive-to",
+    "supports": "stop の後の動名詞は動作をやめることを表す",
+    "quote": "We use the - ing form after stop to indicate that an action or event is no longer continuing:"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-07"
+  },
+  "choices": [
+   "played",
+   "plays",
+   "play",
+   "playing"
+  ],
+  "why": "stopped の後に playing を置き、していたことをやめたことを表します。",
+  "distractorNotes": [
+   "played は過去形です。",
+   "plays は三人称単数現在形です。",
+   "play は動詞の原形です。"
+  ]
+ },
+ {
+  "id": "eng-g1-0009",
+  "unit": "eng-g1",
+  "type": "choice",
+  "kind": "normal",
+  "q": "この犬をポチと呼びます。 We (　) this dog Pochi.",
+  "answer": 0,
+  "source": [
+   {
+    "title": "Meaning of call in English",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/dictionary/english/call",
+    "supports": "call は目的語と名前を取る",
+    "quote": "[ T + obj + noun ] to give someone or something a name"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-07"
+  },
+  "choices": [
+   "call",
+   "called",
+   "calls",
+   "calling"
+  ],
+  "why": "call A B は A を B と呼ぶことを表します。",
+  "distractorNotes": [
+   "called は過去形で、現在の習慣を表す日本語に合いません。",
+   "calls は主語 We には使いません。",
+   "calling は現在分詞です。"
+  ]
+ },
+ {
+  "id": "eng-g1-0010",
+  "unit": "eng-g1",
+  "type": "choice",
+  "kind": "normal",
+  "q": "この箱はあの箱より大きいです。 This box is (　) than that box.",
+  "answer": 0,
+  "source": [
+   {
+    "title": "Comparison: adjectives (bigger, biggest, more interesting)",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/comparison-adjectives-bigger-biggest-more-interesting",
+    "supports": "比較級は二者を比較する",
+    "quote": "Comparative adjectives compare one person or thing with another"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-07"
+  },
+  "choices": [
+   "bigger",
+   "biggest",
+   "more big",
+   "as big"
+  ],
+  "why": "bigger は大きいという意味の比較級です。",
+  "distractorNotes": [
+   "biggest は最上級です。",
+   "big の比較級には more を使いません。",
+   "as big は as ... as の形で使い、than とは使いません。"
+  ]
+ },
+ {
+  "id": "eng-g1-0011",
+  "unit": "eng-g1",
+  "type": "choice",
+  "kind": "normal",
+  "q": "この木は3本の中でいちばん高いです。 This tree is the (　) of the three.",
+  "answer": 2,
+  "source": [
+   {
+    "title": "Comparison: adjectives (bigger, biggest, more interesting)",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/comparison-adjectives-bigger-biggest-more-interesting",
+    "supports": "最上級は集団内で性質の程度が最大であることを表す",
+    "quote": "Superlative adjectives describe one person or thing as having more of a quality than all other people or things in a group:"
+   },
+   {
+    "title": "Comparison: adjectives (bigger, biggest, more interesting)",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/comparison-adjectives-bigger-biggest-more-interesting",
+    "supports": "tall の最上級は tallest",
+    "quote": "Jan and Barbara are both tall, but Jan’s the tallest"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-07"
+  },
+  "choices": [
+   "shortest",
+   "smallest",
+   "tallest",
+   "youngest"
+  ],
+  "why": "tallest は tall の最上級です。",
+  "distractorNotes": [
+   "shortest は最も背が低いという意味です。",
+   "smallest は最も小さいという意味です。",
+   "youngest は最も若いという意味です。"
+  ]
+ },
+ {
+  "id": "eng-g1-0012",
+  "unit": "eng-g1",
+  "type": "choice",
+  "kind": "normal",
+  "q": "この箱はあの箱と同じくらい大きいです。 This box is as (　) as that box.",
+  "answer": 3,
+  "source": [
+   {
+    "title": "As … as",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/as-as",
+    "supports": "as と as の間に形容詞を置いて同程度を比較する",
+    "quote": "We use as + adjective/adverb + as to make comparisons when the things we are comparing are equal in some way:"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-07"
+  },
+  "choices": [
+   "tiny",
+   "tall",
+   "long",
+   "big"
+  ],
+  "why": "as big as は同じくらい大きいことを表します。",
+  "distractorNotes": [
+   "tiny はとても小さいという意味です。",
+   "tall は背が高いという意味です。",
+   "long は長いという意味です。"
+  ]
+ },
+ {
+  "id": "eng-g1-0013",
+  "unit": "eng-g1",
+  "type": "choice",
+  "kind": "normal",
+  "q": "「私は音楽を聞くために家に帰りました」を不定詞を使って英訳するとき、「聞く」の原形の直前に置く語は？",
+  "answer": 1,
+  "source": [
+   {
+    "title": "Infinitives with and without to",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/infinitives",
+    "supports": "to 不定詞は to と動詞の原形で作る",
+    "quote": "The to -form consists of to plus the base form of the verb:"
+   },
+   {
+    "title": "Infinitives with and without to",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/infinitives",
+    "supports": "to 不定詞は to と動詞の原形からなる",
+    "quote": "The to -form consists of to plus the base form of the verb"
+   },
+   {
+    "title": "Prepositions",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/prepositions",
+    "supports": "前置詞の使い方は言語間で異なる",
+    "quote": "use of prepositions in English differs from that in other languages"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "choices": [
+   "for",
+   "to",
+   "by",
+   "in"
+  ],
+  "why": "目的を表す to 不定詞は to と動詞の原形で作ります。",
+  "distractorNotes": [
+   "for は to 不定詞を作る語ではありません。",
+   "by は to 不定詞を作る語ではありません。",
+   "in は to 不定詞を作る語ではありません。"
+  ],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "eng-g1-0014",
+  "unit": "eng-g1",
+  "type": "choice",
+  "kind": "normal",
+  "q": "彼は私に写真を見せました。 He (　) me a photo.",
+  "answer": 0,
+  "source": [
+   {
+    "title": "Meaning of show in English",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/dictionary/english/show",
+    "supports": "show は人と物の二つの目的語を取る",
+    "quote": "[ + two objects ] Let me show"
+   },
+   {
+    "title": "Meaning of show in English",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/dictionary/english/show",
+    "supports": "show の過去形は showed",
+    "quote": "showed | shown"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-07"
+  },
+  "choices": [
+   "showed",
+   "shows",
+   "showing",
+   "shown"
+  ],
+  "why": "show の過去形は showed です。",
+  "distractorNotes": [
+   "shows は三人称単数現在形です。",
+   "showing は現在分詞です。",
+   "shown は過去分詞です。"
+  ]
+ },
+ {
+  "id": "eng-g1-0015",
+  "unit": "eng-g1",
+  "type": "order",
+  "kind": "normal",
+  "q": "語を並べかえなさい。",
+  "source": [
+   {
+    "title": "Future: will and shall",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/future-will-and-shall",
+    "supports": "will の後には動詞の原形を置く",
+    "quote": "They are used with the base form of the main verb"
+   },
+   {
+    "title": "Future: be going to (I am going to work)",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/future-be-going-to-i-am-going-to-work",
+    "supports": "be going to は将来の計画や意図を表す",
+    "quote": "We use be going to to talk about future plans and intentions"
+   },
+   {
+    "title": "Future: will and shall",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/future-will-and-shall",
+    "supports": "未来を表す",
+    "quote": "We use will and shall to make predictions and to state facts about the future"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "ja": "彼は学校を訪れるでしょう。",
+  "words": [
+   "He",
+   "will",
+   "visit",
+   "the",
+   "school"
+  ],
+  "accept": [
+   [
+    "He",
+    "will",
+    "visit",
+    "the",
+    "school"
+   ]
+  ],
+  "why": "will の後に動詞の原形 visit を置き、未来を表します。",
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "eng-g1-0016",
+  "unit": "eng-g1",
+  "type": "order",
+  "kind": "normal",
+  "q": "語を並べかえなさい。",
+  "source": [
+   {
+    "title": "Going to",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/going-to",
+    "supports": "be going to の後に動詞の原形を置いて未来を表す",
+    "quote": "We can use a present form of be + going to + the base form of a main verb to talk about the future."
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-07"
+  },
+  "ja": "私は本を読むつもりです。",
+  "words": [
+   "I",
+   "am",
+   "going",
+   "to",
+   "read",
+   "a",
+   "book"
+  ],
+  "accept": [
+   [
+    "I",
+    "am",
+    "going",
+    "to",
+    "read",
+    "a",
+    "book"
+   ]
+  ],
+  "why": "am going to と動詞の原形 read で予定を表します。"
+ },
+ {
+  "id": "eng-g1-0017",
+  "unit": "eng-g1",
+  "type": "order",
+  "kind": "normal",
+  "q": "語を並べかえなさい。",
+  "source": [
+   {
+    "title": "Meaning of to in English",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/dictionary/english/to",
+    "supports": "to 不定詞は名詞の後に置くことができる",
+    "quote": "\"To\" followed by an infinitive is used after nouns"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-07"
+  },
+  "ja": "私には読む本が1冊あります。",
+  "words": [
+   "I",
+   "have",
+   "a",
+   "book",
+   "to",
+   "read"
+  ],
+  "accept": [
+   [
+    "I",
+    "have",
+    "a",
+    "book",
+    "to",
+    "read"
+   ]
+  ],
+  "why": "to read は本を説明する不定詞です。"
+ },
+ {
+  "id": "eng-g1-0018",
+  "unit": "eng-g1",
+  "type": "order",
+  "kind": "normal",
+  "q": "語を並べかえなさい。",
+  "source": [
+   {
+    "title": "There is, there’s and there are",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/there-is-there-s-and-there-are",
+    "supports": "複数の存在には there are を使う",
+    "quote": "There are is the plural form of there is and there’s :"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "ja": "机の上に犬が2匹います。",
+  "words": [
+   "There",
+   "are",
+   "two",
+   "dogs",
+   "on",
+   "the",
+   "desk"
+  ],
+  "accept": [
+   [
+    "There",
+    "are",
+    "two",
+    "dogs",
+    "on",
+    "the",
+    "desk"
+   ]
+  ],
+  "why": "複数のものの存在には There are を使います。",
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "id": "eng-g1-0019",
+  "unit": "eng-g1",
+  "type": "order",
+  "kind": "normal",
+  "q": "語を並べかえなさい。",
+  "source": [
+   {
+    "title": "Meaning of call in English",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/dictionary/english/call",
+    "supports": "call は目的語と名前を取る",
+    "quote": "[ T + obj + noun ] to give someone or something a name"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-07"
+  },
+  "ja": "私たちはその猫をタマと呼びます。",
+  "words": [
+   "We",
+   "call",
+   "the",
+   "cat",
+   "Tama"
+  ],
+  "accept": [
+   [
+    "We",
+    "call",
+    "the",
+    "cat",
+    "Tama"
+   ]
+  ],
+  "why": "call A B は A を B と呼ぶことを表します。"
+ },
+ {
+  "id": "eng-g1-0020",
+  "unit": "eng-g1",
+  "type": "order",
+  "kind": "normal",
+  "q": "語を並べかえなさい。",
+  "source": [
+   {
+    "title": "As … as",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/as-as",
+    "supports": "as と as の間に形容詞を置いて同程度を比較する",
+    "quote": "We use as + adjective/adverb + as to make comparisons when the things we are comparing are equal in some way:"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-07"
+  },
+  "ja": "この木はあの木と同じくらい高いです。",
+  "words": [
+   "This",
+   "tree",
+   "is",
+   "as",
+   "tall",
+   "as",
+   "that",
+   "tree"
+  ],
+  "accept": [
+   [
+    "This",
+    "tree",
+    "is",
+    "as",
+    "tall",
+    "as",
+    "that",
+    "tree"
+   ]
+  ],
+  "why": "as tall as は同じくらい高いことを表します。"
+ },
+ {
+  "id": "eng-g1-0021",
+  "unit": "eng-g1",
+  "type": "choice",
+  "kind": "normal",
+  "q": "私は彼にプレゼントをあげました。 I (　) him a present.",
+  "answer": 3,
+  "source": [
+   {
+    "title": "Meaning of give in English",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/dictionary/english/give",
+    "supports": "give の過去形 gave は人と物を目的語に取る",
+    "quote": "She gave us a set of saucepans"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-07"
+  },
+  "choices": [
+   "give",
+   "gives",
+   "given",
+   "gave"
+  ],
+  "why": "gave は give の過去形で、人と物を目的語に取ります。",
+  "distractorNotes": [
+   "give は原形です。",
+   "gives は三人称単数現在形です。",
+   "given は過去分詞です。"
+  ]
+ },
+ {
+  "id": "eng-g1-0022",
+  "unit": "eng-g1",
+  "type": "choice",
+  "kind": "normal",
+  "q": "彼女は私に話をしてくれました。 She (　) me a story.",
+  "answer": 0,
+  "source": [
+   {
+    "title": "Meaning of tell in English",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/dictionary/english/tell",
+    "supports": "tell の過去形は told で、人と物を目的語に取る",
+    "quote": "Gather (a)round, children , and I'll tell you a story"
+   },
+   {
+    "title": "Meaning of tell in English",
+    "edition": "確認日：2026-12-07",
+    "loc": "https://dictionary.cambridge.org/dictionary/english/tell",
+    "supports": "tell の過去形は told",
+    "quote": "told | told"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-07"
+  },
+  "choices": [
+   "told",
+   "tell",
+   "tells",
+   "telling"
+  ],
+  "why": "told は tell の過去形で、人と話を目的語に取ります。",
+  "distractorNotes": [
+   "tell は原形です。",
+   "tells は三人称単数現在形です。",
+   "telling は現在分詞です。"
+  ]
+ }
+]

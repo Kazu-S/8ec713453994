@@ -1,4 +1,4 @@
-const CACHE = 'chu-anki-v7';
+const CACHE = 'chu-anki-v8';
 const BASE = ['./', './index.html', './style.css', './app.js', './src/learning.js', './src/session.js', './src/cards.js', './src/units.js', './manifest.webmanifest', './data/manifest.json'];
 self.addEventListener('install', event => event.waitUntil((async () => {
   const cache = await caches.open(CACHE);
