@@ -1,0 +1,316 @@
+[
+  {
+    "id": "sci-bio-0301",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-sense",
+    "q": "ヒトの目の奥にあり、光を感じる細胞が並んでいる膜は何か。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "網膜剥離",
+        "edition": "東邦大学、発行年不明",
+        "loc": "https://www.lab.toho-u.ac.jp/med/sakura/ophthalmology/patient/disease/detached_retinas.html",
+        "supports": "網膜には光を感じる細胞が並ぶ。",
+        "quote": "神経網膜には光を感じる細胞が並んでいます。"
+      },
+      {
+        "title": "網膜剥離",
+        "edition": "東邦大学、発行年不明",
+        "loc": "https://www.lab.toho-u.ac.jp/med/sakura/ophthalmology/patient/disease/detached_retinas.html",
+        "supports": "光は角膜、水晶体、硝子体を通って網膜に届き、刺激は視神経を通る。",
+        "quote": "水晶体で屈折されたあと、硝子体を通り、網膜に到達します。"
+      },
+      {
+        "title": "網膜剥離",
+        "edition": "東邦大学、発行年不明",
+        "loc": "https://www.lab.toho-u.ac.jp/med/sakura/ophthalmology/patient/disease/detached_retinas.html",
+        "supports": "光は角膜を通る。",
+        "quote": "ものを見るとき、光は角膜を通って瞳孔から眼球内に入ります。"
+      },
+      {
+        "title": "網膜剥離",
+        "edition": "東邦大学、発行年不明",
+        "loc": "https://www.lab.toho-u.ac.jp/med/sakura/ophthalmology/patient/disease/detached_retinas.html",
+        "supports": "網膜で受けた刺激は視神経を通って脳へ伝わる。",
+        "quote": "このとき網膜で感じとられた光の刺激が視神経を通って脳に伝えられ、「見える」と認識されます。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "角膜",
+      "網膜",
+      "硝子体",
+      "視神経"
+    ],
+    "why": "網膜には、光を感じる細胞が並んでいる。",
+    "distractorNotes": [
+      "角膜は光が通る部分である。",
+      "硝子体は水晶体を通った光が通る部分である。",
+      "視神経は目で受けた刺激を脳に伝える。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "id": "sci-bio-0302",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-sense",
+    "q": "ヒトの目で、ひとみのすぐ後ろにある、レンズの形をした透明な部分は何か。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "網膜剥離",
+        "edition": "東邦大学、発行年不明",
+        "loc": "https://www.lab.toho-u.ac.jp/med/sakura/ophthalmology/patient/disease/detached_retinas.html",
+        "supports": "水晶体は光を屈折させる。",
+        "quote": "水晶体で屈折されたあと、硝子体を通り、網膜に到達します。"
+      },
+      {
+        "title": "網膜剥離",
+        "edition": "東邦大学、発行年不明",
+        "loc": "https://www.lab.toho-u.ac.jp/med/sakura/ophthalmology/patient/disease/detached_retinas.html",
+        "supports": "光は角膜、水晶体、硝子体を通って網膜に届き、刺激は視神経を通る。",
+        "quote": "水晶体で屈折されたあと、硝子体を通り、網膜に到達します。"
+      },
+      {
+        "title": "網膜剥離",
+        "edition": "東邦大学、発行年不明",
+        "loc": "https://www.lab.toho-u.ac.jp/med/sakura/ophthalmology/patient/disease/detached_retinas.html",
+        "supports": "光は角膜を通る。",
+        "quote": "ものを見るとき、光は角膜を通って瞳孔から眼球内に入ります。"
+      },
+      {
+        "title": "白内障",
+        "edition": "東邦大学、発行年不明",
+        "loc": "https://www.lab.toho-u.ac.jp/med/sakura/ophthalmology/patient/disease/cataract.html",
+        "supports": "水晶体はひとみの後ろにある透明なレンズに相当する部分である。",
+        "quote": "眼の「ひとみ」（瞳孔）の後にある透明な水晶体（カメラのレンズに相当するもの）"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "角膜",
+      "網膜",
+      "水晶体",
+      "硝子体"
+    ],
+    "why": "水晶体は、ひとみの後ろにある透明なレンズ状の部分である。",
+    "distractorNotes": [
+      "角膜はひとみより前にある透明な部分である。",
+      "網膜は光を感じる部分である。",
+      "硝子体は水晶体を通った光が通る部分である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "id": "sci-bio-0303",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-sense",
+    "q": "ヒトの耳の入り口から入った音で振動し、中耳の小さな骨に振動を伝える膜は何か。",
+    "answer": 0,
+    "source": [
+      {
+        "title": "難聴など耳鼻科領域",
+        "edition": "神戸大学、発行年不明",
+        "loc": "https://www.med.kobe-u.ac.jp/cmv/hearing-loss.html",
+        "supports": "鼓膜が音で振動する。",
+        "quote": "鼓膜が振動し、耳小骨（つち骨・きぬた骨・あぶみ骨）はてこの原理で音の大きさを増幅し、内耳に音を伝えます。"
+      },
+      {
+        "title": "難聴など耳鼻科領域",
+        "edition": "神戸大学、発行年不明",
+        "loc": "https://www.med.kobe-u.ac.jp/cmv/hearing-loss.html",
+        "supports": "外耳道から音が伝わる。",
+        "quote": "耳介で音を集め、外耳道から音を伝えて鼓膜を振動させます。"
+      },
+      {
+        "title": "難聴など耳鼻科領域",
+        "edition": "神戸大学、発行年不明",
+        "loc": "https://www.med.kobe-u.ac.jp/cmv/hearing-loss.html",
+        "supports": "前庭は内耳にある。",
+        "quote": "内耳：蝸牛、前庭、三半規管からなっています。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "鼓膜",
+      "耳小骨",
+      "外耳道",
+      "前庭"
+    ],
+    "why": "鼓膜が音で振動し、その振動が耳小骨に伝わる。",
+    "distractorNotes": [
+      "耳小骨は鼓膜の振動を内耳に伝える。",
+      "外耳道は音の通り道である。",
+      "前庭は内耳にある器官である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "id": "sci-bio-0304",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-sense",
+    "q": "中耳にある3個の小さな骨をまとめて何というか。音の振動を増幅し、内耳に伝える。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "難聴など耳鼻科領域",
+        "edition": "神戸大学、発行年不明",
+        "loc": "https://www.med.kobe-u.ac.jp/cmv/hearing-loss.html",
+        "supports": "耳小骨は中耳の3個の骨で、音を内耳に伝える。",
+        "quote": "鼓膜が振動し、耳小骨（つち骨・きぬた骨・あぶみ骨）はてこの原理で音の大きさを増幅し、内耳に音を伝えます。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "鼓膜",
+      "蝸牛",
+      "耳小骨",
+      "半規管"
+    ],
+    "why": "耳小骨は中耳にある3個の骨で、音の振動を増幅して内耳に伝える。",
+    "distractorNotes": [
+      "鼓膜は音を受けて振動する膜である。",
+      "蝸牛は内耳にある。",
+      "半規管は内耳にある。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "id": "sci-bio-0305",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-sense",
+    "q": "ヒトの脳とせきずいからなる、情報の伝達や処理を担う部分をまとめて何というか。",
+    "answer": 3,
+    "source": [
+      {
+        "title": "シラバス詳細",
+        "edition": "人間環境大学、2026年度",
+        "loc": "https://irweb.kawahara.ac.jp/uhe_syllabus/SyllabusDetail.aspx?jc=ERD0201&jn=2026",
+        "supports": "中枢神経系は脳と脊髄からなる。",
+        "quote": "中枢神経系には脳と脊髄があり、それぞれ頭蓋骨と脊椎によって保護されている。"
+      },
+      {
+        "title": "シラバス詳細",
+        "edition": "人間環境大学、2026年度",
+        "loc": "https://irweb.kawahara.ac.jp/uhe_syllabus/SyllabusDetail.aspx?jc=ERD0201&jn=2026",
+        "supports": "末梢神経系には体性神経と自律神経がある。",
+        "quote": "末梢神経系を機能的に分類すると、体性神経と自律神経に分けることができる。"
+      },
+      {
+        "title": "シラバス詳細",
+        "edition": "人間環境大学、2026年度",
+        "loc": "https://irweb.kawahara.ac.jp/uhe_syllabus/SyllabusDetail.aspx?jc=ERD0201&jn=2026",
+        "supports": "感覚神経は末梢から中枢へ情報を運ぶ。",
+        "quote": "感覚神経は末梢から中枢へ情報を運ぶ求心性神経である。"
+      },
+      {
+        "title": "シラバス詳細",
+        "edition": "人間環境大学、2026年度",
+        "loc": "https://irweb.kawahara.ac.jp/uhe_syllabus/SyllabusDetail.aspx?jc=ERD0201&jn=2026",
+        "supports": "反射では中枢から効果器へ運動神経を通って信号が伝わる。",
+        "quote": "運動神経は、中枢から末梢に情報を運ぶ遠心性神経である。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "末梢神経",
+      "感覚神経",
+      "運動神経",
+      "中枢神経"
+    ],
+    "why": "中枢神経は、脳とせきずいからなる。",
+    "distractorNotes": [
+      "末梢神経は中枢神経から枝分かれする神経である。",
+      "感覚神経は末梢から中枢へ情報を運ぶ。",
+      "運動神経は中枢から末梢へ情報を運ぶ。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "id": "sci-bio-0306",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-sense",
+    "q": "ヒトの反射で、熱いものに触れて手を引くとき、せきずいから筋肉へ向かう信号の通り道を何というか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "シラバス詳細",
+        "edition": "人間環境大学、2026年度",
+        "loc": "https://irweb.kawahara.ac.jp/uhe_syllabus/SyllabusDetail.aspx?jc=ERD0201&jn=2026",
+        "supports": "反射では中枢から効果器へ運動神経を通って信号が伝わる。",
+        "quote": "運動神経は、中枢から末梢に情報を運ぶ遠心性神経である。"
+      },
+      {
+        "title": "網膜剥離",
+        "edition": "東邦大学、発行年不明",
+        "loc": "https://www.lab.toho-u.ac.jp/med/sakura/ophthalmology/patient/disease/detached_retinas.html",
+        "supports": "網膜で受けた刺激は視神経を通って脳へ伝わる。",
+        "quote": "このとき網膜で感じとられた光の刺激が視神経を通って脳に伝えられ、「見える」と認識されます。"
+      },
+      {
+        "title": "シラバス詳細",
+        "edition": "人間環境大学、2026年度",
+        "loc": "https://irweb.kawahara.ac.jp/uhe_syllabus/SyllabusDetail.aspx?jc=ERD0201&jn=2026",
+        "supports": "感覚神経は末梢から中枢へ情報を運ぶ。",
+        "quote": "感覚神経は末梢から中枢へ情報を運ぶ求心性神経である。"
+      },
+      {
+        "title": "シラバス詳細",
+        "edition": "人間環境大学、2026年度",
+        "loc": "https://irweb.kawahara.ac.jp/uhe_syllabus/SyllabusDetail.aspx?jc=ERD0201&jn=2026",
+        "supports": "交感神経は自律神経の一つである。",
+        "quote": "自律神経は交感神経と副交感神経からなり、内臓機能を調節している。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "感覚神経",
+      "運動神経",
+      "交感神経",
+      "視神経"
+    ],
+    "why": "運動神経は、中枢から筋肉へ信号を伝える。",
+    "distractorNotes": [
+      "感覚神経は末梢から中枢へ情報を運ぶ。",
+      "交感神経は自律神経の一つである。",
+      "視神経は目から脳へ信号を伝える。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-09"
+    }
+  }
+]

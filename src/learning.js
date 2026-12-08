@@ -47,7 +47,7 @@ export function reconcile(state, questions) {
   for (const q of questions) if (reset.has(q.id)) resetRevs[q.id] = q.rev;
   return { ...state, progress, resetRevs, pending: state.pending.filter(p => !reset.has(p.id)) };
 }
-export function currentAttempts(state) { return state.attempts.filter(a => !state.resetRevs?.[a.questionId] || (a.rev || 0) >= state.resetRevs[a.questionId]); }
+export function currentAttempts(state) { return state.attempts.filter(a => typeof a.date === 'string' && a.date.trim() && Number.isFinite(Date.parse(a.date)) && (!state.resetRevs?.[a.questionId] || (a.rev || 0) >= state.resetRevs[a.questionId])); }
 export function weakness(p, day) {
   const recent = p.lastError ? Math.max(0, 1 - (Date.parse(day) - Date.parse(p.lastError)) / 86400000 / 30) : 0;
   return (p.errors + 1) / (p.firstAnswers + 2) + recent * 0.2;

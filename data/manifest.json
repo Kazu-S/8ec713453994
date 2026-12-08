@@ -14,5 +14,10 @@
   "data/science/sci-chem1.json",
   "data/science/sci-chem2.json",
   "data/science/sci-chem3.json",
-  "data/science/sci-why-chem.json"
+  "data/science/sci-why-chem.json",
+  "data/science/sci-plant.json",
+  "data/science/sci-digest.json",
+  "data/science/sci-blood.json",
+  "data/science/sci-sense.json",
+  "data/science/sci-press.json"
 ]

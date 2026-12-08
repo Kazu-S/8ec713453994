@@ -1,5 +1,5 @@
-const CACHE = 'chu-anki-v14';
-const BASE = ['./', './index.html', './style.css', './app.js', './src/learning.js', './src/session.js', './src/cards.js', './src/units.js', './manifest.webmanifest', './data/manifest.json'];
+const CACHE = 'chu-anki-v16';
+const BASE = ['./', './index.html', './style.css', './app.js', './src/learning.js', './src/session.js', './src/cards.js', './src/units.js', './src/report.js', './src/share.js', './src/version.js', './manifest.webmanifest', './data/manifest.json'];
 // 版の取り込みでは、ブラウザの一時保存の古いファイルを使わず、必ず取り直す。
 const fresh = url => new Request(url, { cache: 'reload' });
 self.addEventListener('install', event => event.waitUntil((async () => {

@@ -1,0 +1,491 @@
+[
+  {
+    "id": "sci-bio-0201",
+    "unit": "sci-blood",
+    "type": "choice",
+    "kind": "normal",
+    "q": "ヒトの心臓の４つの部屋のうち、肺から戻った血液が最初に入る部屋はどこか。",
+    "answer": 3,
+    "source": [
+      {
+        "title": "弁膜症とは",
+        "edition": "確認日：2026-12-09",
+        "loc": "https://kompas.hosp.keio.ac.jp/disease/000242/",
+        "supports": "肺から戻った血液は左心房に入り、その後左心室に流れる。",
+        "quote": "肺で酸素を十分に取り込んだ動脈血は、肺静脈を通って左心房、左心室を経由して、再び全身へと循環します。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "右心房",
+      "右心室",
+      "左心室",
+      "左心房"
+    ],
+    "why": "肺から戻った血液は左心房に入り、その後、左心室に流れる。",
+    "distractorNotes": [
+      "右心房には全身から戻った血液が入る。",
+      "右心室からは肺へ血液が送られる。",
+      "左心室には左心房から血液が入る。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "id": "sci-bio-0202",
+    "unit": "sci-blood",
+    "type": "choice",
+    "kind": "normal",
+    "q": "ヒトの心臓から肺へ血液を運ぶ血管を何というか。",
+    "answer": 0,
+    "source": [
+      {
+        "title": "肺高血圧症",
+        "edition": "確認日：2026-12-09",
+        "loc": "https://www.ncvc.go.jp/hospital/pub/knowledge/disease/pph-index/",
+        "supports": "肺動脈は心臓から肺へ血液を運ぶ。",
+        "quote": "心臓から肺に血液を送るための血管である\"肺動脈\""
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "肺動脈",
+      "肺静脈",
+      "大動脈",
+      "大静脈"
+    ],
+    "why": "肺動脈は、心臓から肺へ血液を運ぶ。",
+    "distractorNotes": [
+      "肺静脈は、肺から心臓へ血液を運ぶ。",
+      "大動脈は、心臓から全身へ血液を運ぶ。",
+      "大静脈は、全身から心臓へ血液を運ぶ。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "id": "sci-bio-0203",
+    "unit": "sci-blood",
+    "type": "choice",
+    "kind": "normal",
+    "q": "ヒトの肺へ向かう血管を流れる、酸素の少ない血液を何というか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "肺高血圧症",
+        "edition": "確認日：2026-12-09",
+        "loc": "https://www.ncvc.go.jp/hospital/pub/knowledge/disease/pph-index/",
+        "supports": "心臓から肺へ向かう血管には静脈血が流れる。",
+        "quote": "心臓の右心室から送り出される静脈血は、 肺動脈 を通って左右の肺に入り"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "動脈血",
+      "静脈血",
+      "血しょう",
+      "組織液"
+    ],
+    "why": "静脈血は、肺へ向かう酸素の少ない血液である。",
+    "distractorNotes": [
+      "動脈血は、酸素を多く含む血液である。",
+      "血しょうは、血液の液体成分である。",
+      "組織液は、細胞のまわりを満たす液体である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "id": "sci-bio-0204",
+    "unit": "sci-blood",
+    "type": "choice",
+    "kind": "normal",
+    "q": "ヒトの血液が、心臓から肺を通って心臓へ戻る経路を何というか。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "肺高血圧症",
+        "edition": "確認日：2026-12-09",
+        "loc": "https://www.ncvc.go.jp/hospital/pub/knowledge/disease/pph-index/",
+        "supports": "心臓と肺との間の血液の循環を肺循環という。",
+        "quote": "心臓と肺の間の血液循環を肺循環といいます。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "体循環",
+      "門脈系",
+      "肺循環",
+      "リンパ系"
+    ],
+    "why": "肺循環は、心臓と肺の間をめぐる血液の経路である。",
+    "distractorNotes": [
+      "体循環は、心臓と全身の間をめぐる経路である。",
+      "門脈系は、消化管などから肝臓に向かう血管の系である。",
+      "リンパ系は、リンパ液が流れる系である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "id": "sci-bio-0205",
+    "unit": "sci-blood",
+    "type": "choice",
+    "kind": "normal",
+    "q": "ヒトの心臓の部屋の間にあり、血液が逆向きに流れるのを防ぐつくりを何というか。",
+    "answer": 3,
+    "source": [
+      {
+        "title": "心臓弁膜症について",
+        "edition": "確認日：2026-12-09",
+        "loc": "https://www.fmu.ac.jp/education/medicine/department/cvsurg/medical/patient/02.html",
+        "supports": "心臓の部屋の間の弁は血液の逆流を防ぐ。",
+        "quote": "心臓の部屋と部屋の間には、「弁膜」というしきりがあり、逆流防止弁の役割を担っています。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "心房",
+      "心室",
+      "血管",
+      "弁"
+    ],
+    "why": "弁は、血液が逆向きに流れるのを防ぐ。",
+    "distractorNotes": [
+      "心房は、心臓に戻る血液を受け取る部屋である。",
+      "心室は、心臓から血液を送り出す部屋である。",
+      "血管は、血液が流れる管である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "id": "sci-bio-0206",
+    "unit": "sci-blood",
+    "type": "choice",
+    "kind": "normal",
+    "q": "ヒトの肺にある小さな袋状のつくりで、空気と血液の間で気体を交換する場所は何か。",
+    "answer": 0,
+    "source": [
+      {
+        "title": "共同発表：肺胞形成における血管の新たな役割を発見～血管内皮細胞は肺胞の形作りに必要な足場を作る～",
+        "edition": "2024年3月4日",
+        "loc": "https://www.jst.go.jp/pr/announce/20240304/index.html",
+        "supports": "肺胞は袋状で、その内部の空気と血液の間で気体を交換する。",
+        "quote": "肺胞は小さな袋状の構造をしており、内面を覆う肺胞上皮細胞とそれを裏打ちする血管内皮細胞が密に接着することで、肺胞内の空気と血液の間のガス交換を可能としています。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "肺胞",
+      "鼻腔",
+      "気管支",
+      "横隔膜"
+    ],
+    "why": "肺胞では、空気と血液の間で気体が交換される。",
+    "distractorNotes": [
+      "鼻腔は、鼻の中にある空気の通り道である。",
+      "気管支は、気管から枝分かれした空気の通り道である。",
+      "横隔膜は、呼吸運動に関わる筋肉である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "id": "sci-bio-0207",
+    "unit": "sci-blood",
+    "type": "choice",
+    "kind": "normal",
+    "q": "ヒトの血液の成分のうち、肺で取り込まれた酸素の大部分を全身の細胞へ運ぶものは何か。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "どうして輸血が必要なの？",
+        "edition": "確認日：2026-12-09",
+        "loc": "https://www.jrc.or.jp/transfusion/sp/need/",
+        "supports": "赤血球は肺で取り込まれた酸素を全身の細胞へ運ぶ。",
+        "quote": "赤血球は、呼吸することで肺に取り込まれた酸素を全身の細胞に運搬する役割があります。"
+      },
+      {
+        "title": "当院の高気圧酸素治療と、いわゆる「加圧カプセル」との違いについて",
+        "edition": "確認日：2026-12-09",
+        "loc": "https://www.tmd.ac.jp/med/hbo7/reporthbo.html",
+        "supports": "結合型酸素は赤血球中のヘモグロビンに結合する。",
+        "quote": "血液中では、赤血球中のヘモグロビンが効率よく酸素と結合し、これを結合型酸素といいます。"
+      },
+      {
+        "title": "当院の高気圧酸素治療と、いわゆる「加圧カプセル」との違いについて",
+        "edition": "確認日：2026-12-09",
+        "loc": "https://www.tmd.ac.jp/med/hbo7/reporthbo.html",
+        "supports": "血漿に溶ける酸素は結合型酸素と比べて少量である。",
+        "quote": "しかしながら、溶解型酸素は結合型酸素に比べ少量で、大気圧では溶解型酸素0.31vol%、結合型酸素20.74vol% (vol%=mL/dL)です。"
+      },
+      {
+        "title": "健康診断結果の見方シリーズ④「赤血球・白血球・血小板」",
+        "edition": "確認日：2026-12-09",
+        "loc": "https://mews.hosp.mie-u.ac.jp/health/advice/2972/",
+        "supports": "白血球は細菌などを排除し感染から体を守る。",
+        "quote": "白血球は体を感染から守る免疫細胞で、細菌やウイルスなどの異物を攻撃・排除し、炎症反応を引き起こして体を守ります。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "白血球",
+      "赤血球",
+      "血小板",
+      "血しょう"
+    ],
+    "why": "赤血球は、肺で取り込んだ酸素の大部分を全身へ運ぶ。",
+    "distractorNotes": [
+      "白血球は、体内に入った細菌などから体を守る。",
+      "血小板は、血液を固めるはたらきに関わる。",
+      "血しょうにも酸素は溶けるが、酸素の大部分を運ぶのは赤血球である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "id": "sci-bio-0208",
+    "unit": "sci-blood",
+    "type": "choice",
+    "kind": "normal",
+    "q": "ヒトの細胞の活動で生じた有害なアンモニアは、肝臓で何という物質に変えられるか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "7475_尿素窒素(UN)[蓄尿]",
+        "edition": "確認日：2026-12-09",
+        "loc": "https://clinical-lab.kuhp.kyoto-u.ac.jp/reference/item/7475.html",
+        "supports": "アミノ酸の分解で生じたアンモニアは肝臓で尿素に変えられる。",
+        "quote": "組織蛋白や食事蛋白の分解により生じたアミノ酸の分解産物であるアンモニアが, 肝臓の尿素サイクルで代謝されて尿素となる."
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "尿酸",
+      "尿素",
+      "乳酸",
+      "ブドウ糖"
+    ],
+    "why": "細胞の活動で生じたアンモニアは、肝臓で尿素に変えられる。",
+    "distractorNotes": [
+      "アンモニアが肝臓で変えられる物質は尿酸ではない。",
+      "アンモニアが肝臓で変えられる物質は乳酸ではない。",
+      "アンモニアが肝臓で変えられる物質はブドウ糖ではない。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "id": "sci-bio-0209",
+    "unit": "sci-blood",
+    "type": "choice",
+    "kind": "normal",
+    "q": "ヒトの血液をこして不要物を取り除き、尿をつくる器官は何か。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "検査相談コーナー（血液・尿検査）　腎臓はどのような働きをしていますか？",
+        "edition": "確認日：2026-12-09",
+        "loc": "https://www.aichi-med-u.ac.jp/hospital/sh10/sh1009/sh100901/sh100901_05.html",
+        "supports": "腎臓は血液をろ過し老廃物を尿として排出する。",
+        "quote": "血液の２５％は腎臓でろ過され，老廃物（からだに必要なだけの水分や塩分，栄養素などを除いた残りもの）を尿として排泄します。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "心臓",
+      "肝臓",
+      "腎臓",
+      "肺臓"
+    ],
+    "why": "腎臓は、血液をこして不要物を取り除き、尿をつくる。",
+    "distractorNotes": [
+      "心臓は、血液を送り出す器官である。",
+      "肝臓は、栄養分の貯蔵などを行う器官である。",
+      "肺臓は、空気と血液の間で気体を交換する器官である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "id": "sci-bio-0210",
+    "unit": "sci-blood",
+    "type": "choice",
+    "kind": "normal",
+    "q": "ヒトの尿管を通ってきた尿を、体の外に出すまで一時的にためる器官は何か。",
+    "answer": 3,
+    "source": [
+      {
+        "title": "小児の泌尿器疾病",
+        "edition": "確認日：2026-12-09",
+        "loc": "https://www.urology.kuhp.kyoto-u.ac.jp/general/sick/child-urologic-diseases.html",
+        "supports": "膀胱（ぼうこう）は尿管から流れてきた尿をためる。",
+        "quote": "腎臓でつくられた尿は尿管をとおって膀胱にためられます。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "尿管",
+      "尿道",
+      "腎臓",
+      "ぼうこう"
+    ],
+    "why": "ぼうこうは、尿管から流れてきた尿をためる。",
+    "distractorNotes": [
+      "尿管は、尿を腎臓からぼうこうへ運ぶ。",
+      "尿道は、尿を体の外に出す通り道である。",
+      "腎臓は、血液をこして尿をつくる。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "id": "sci-bio-0211",
+    "unit": "sci-blood",
+    "type": "choice",
+    "kind": "normal",
+    "q": "ヒトの心臓の4つの部屋のうち、血液を全身へ送り出す部屋はどこか。",
+    "answer": 0,
+    "source": [
+      {
+        "title": "肺高血圧症",
+        "edition": "確認日：2026-12-09",
+        "loc": "https://www.ncvc.go.jp/hospital/pub/knowledge/disease/pph-index/",
+        "supports": "左心室は血液を全身へ送り出す。",
+        "quote": "肺で新鮮な酸素を受け取った血液は、肺静脈から左心房に戻り、再び左心室から全身へ送り出されます。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "左心室",
+      "右心室",
+      "左心房",
+      "右心房"
+    ],
+    "why": "左心室は、血液を全身へ送り出す。",
+    "distractorNotes": [
+      "右心室は、血液を肺へ送り出す。",
+      "左心房は、肺から戻った血液を受け取る。",
+      "右心房は、全身から戻った血液を受け取る。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "id": "sci-bio-0212",
+    "unit": "sci-blood",
+    "type": "choice",
+    "kind": "normal",
+    "q": "ヒトの肺から心臓へ血液を運ぶ血管を何というか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "肺高血圧症",
+        "edition": "確認日：2026-12-09",
+        "loc": "https://www.ncvc.go.jp/hospital/pub/knowledge/disease/pph-index/",
+        "supports": "肺から心臓へ戻る血管は肺静脈である。",
+        "quote": "肺で新鮮な酸素を受け取った血液は、肺静脈から左心房に戻り、再び左心室から全身へ送り出されます。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "肺動脈",
+      "肺静脈",
+      "大動脈",
+      "大静脈"
+    ],
+    "why": "肺静脈は、肺から心臓へ血液を運ぶ。",
+    "distractorNotes": [
+      "肺動脈は、心臓から肺へ血液を運ぶ。",
+      "大動脈は、心臓から全身へ血液を運ぶ。",
+      "大静脈は、全身から心臓へ血液を運ぶ。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "id": "sci-bio-0213",
+    "unit": "sci-blood",
+    "type": "choice",
+    "kind": "normal",
+    "q": "ヒトの体内でできた不要な物質を体の外に出すはたらきを何というか。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "「排出」の意味・読み・例文・類語",
+        "edition": "小学館 デジタル大辞泉、確認日：2026-12-09",
+        "loc": "https://kotobank.jp/word/%E6%8E%92%E5%87%BA-598809",
+        "supports": "生物体が代謝で生じた不要物を体外に出すことを排出という。",
+        "quote": "生物体が 物質代謝 の結果生じた不要または有害な物質を体外に排除すること。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "吸収",
+      "分解",
+      "排出",
+      "合成"
+    ],
+    "why": "排出は、体内で生じた不要な物質を体外に出すはたらきである。",
+    "distractorNotes": [
+      "吸収は、物質を体内に取り入れるはたらきである。",
+      "分解は、物質を別の物質に分けるはたらきである。",
+      "合成は、物質を組み合わせて別の物質をつくるはたらきである。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-09"
+    }
+  }
+]

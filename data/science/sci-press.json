@@ -1,0 +1,225 @@
+[
+  {
+    "id": "sci-press-0001",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-press",
+    "q": "空気の圧力を1000 hPaとすると、面積2 m²の面の片側に垂直にはたらく力は何Nか。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "圧力とは",
+        "edition": "確認日：2026-12-09",
+        "loc": "https://www.jemic.go.jp/kousei/technicalcolumn-2025.10.html",
+        "supports": "圧力＝力÷面積。1000 hPa＝100000 Pa、力＝100000×2＝200000 N。検算：200000÷2＝100000 Pa＝1000 hPa。",
+        "quote": "圧力とは、「単位面積に作用する力の大きさ」"
+      },
+      {
+        "title": "過去の高層天気図、特に「AUPA20（アジア太平洋200hPa高度・気温・風・圏界面図）」の探しかた",
+        "edition": "確認日：2026-12-09",
+        "loc": "https://crd.ndl.go.jp/reference/entry/reference/show?asc=desc&fi=2_4+3_%E6%96%87%E7%8C%AE%E7%B4%B9%E4%BB%8B+5_%E5%80%8B%E4%BA%BA+4_%E8%87%AA%E7%84%B6%E7%A7%91%E5%AD%A6&id=1000281054&lsmp=1&mcmd=25&page=ref_view&rnk=1&st=update",
+        "supports": "1 hPa＝100 Pa。",
+        "quote": "入力値はSI単位（1hPa＝100Pa、0℃=273K）。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "2000",
+      "20000",
+      "200000",
+      "2000000"
+    ],
+    "why": "1000 hPaは100000 Paなので、力は100000×2＝200000 Nである。",
+    "distractorNotes": [
+      "hPaをPaに直すときに100倍していない。",
+      "hPaをPaに直すときは10倍ではなく100倍する。",
+      "hPaをPaに直すときは1000倍ではなく100倍する。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "id": "sci-press-0002",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-press",
+    "q": "重さが5 Nの物体を水平な台に置いた。接する面積が25 cm²のとき、台が受ける圧力は何Paか。力は面全体に一様にはたらく。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "圧力とは",
+        "edition": "日本電気計器検定所、2025年",
+        "loc": "https://www.jemic.go.jp/kousei/technicalcolumn-2025.10.html",
+        "supports": "25 cm²＝0.0025 m²、5÷0.0025＝2000 Pa。",
+        "quote": "圧力とは、「単位面積に作用する力の大きさ」"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "0.20",
+      "2000",
+      "5000",
+      "1250"
+    ],
+    "why": "25 cm²は0.0025 m²なので、圧力は5÷0.0025＝2000 Paである。",
+    "distractorNotes": [
+      "25 cm²をm²に直さず、5÷25と計算している。",
+      "面積を0.001 m²とすると5000 Paになる。",
+      "面積を0.004 m²とすると1250 Paになる。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "id": "sci-press-0003",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-press",
+    "q": "100 gの物体にはたらく重力を1 Nとする。質量600 gの物体を水平な台に置き、50 cm²の面全体で一様に支えたとき、台が受ける圧力は何Paか。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "圧力とは",
+        "edition": "日本電気計器検定所、2025年",
+        "loc": "https://www.jemic.go.jp/kousei/technicalcolumn-2025.10.html",
+        "supports": "設問の条件から重力は6 N、50 cm²＝0.005 m²。6÷0.005＝1200 Pa。",
+        "quote": "圧力とは、「単位面積に作用する力の大きさ」"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "1250",
+      "6000",
+      "1200",
+      "2400"
+    ],
+    "why": "重力は6 N、面積は0.005 m²なので、圧力は6÷0.005＝1200 Paである。",
+    "distractorNotes": [
+      "1250 Paは6÷0.005の値ではない。",
+      "6000 Paは6÷0.005の値ではない。",
+      "2400 Paは6÷0.005の値ではない。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "id": "sci-press-0004",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-press",
+    "q": "水平な台に同じ物体を置く。接する面積を半分にすると、台が受ける圧力はもとの何倍になるか。力は面全体に一様にはたらく。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "圧力とは",
+        "edition": "日本電気計器検定所、2025年",
+        "loc": "https://www.jemic.go.jp/kousei/technicalcolumn-2025.10.html",
+        "supports": "圧力＝力÷面積。力が同じで面積が半分なら圧力は2倍。",
+        "quote": "圧力とは、「単位面積に作用する力の大きさ」"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "0.5倍",
+      "1倍",
+      "2倍",
+      "4倍"
+    ],
+    "why": "圧力は力を面積で割った値なので、面積が半分なら2倍になる。",
+    "distractorNotes": [
+      "0.5倍は、面積が2倍になった場合である。",
+      "1倍は、面積が変わらない場合である。",
+      "4倍は、面積が4分の1になった場合である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "id": "sci-press-0005",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-press",
+    "q": "ある圧力が9.8 hPaのとき、Paで表すといくつか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "過去の高層天気図、特に「AUPA20（アジア太平洋200hPa高度・気温・風・圏界面図）」の探しかた",
+        "edition": "国立国会図書館、発行年不明",
+        "loc": "https://crd.ndl.go.jp/reference/entry/reference/show?asc=desc&fi=2_4+3_%E6%96%87%E7%8C%AE%E7%B4%B9%E4%BB%8B+5_%E5%80%8B%E4%BA%BA+4_%E8%87%AA%E7%84%B6%E7%A7%91%E5%AD%A6&id=1000281054&lsmp=1&mcmd=25&page=ref_view&rnk=1&st=update",
+        "supports": "1 hPa＝100 Paなので、9.8×100＝980 Pa。",
+        "quote": "入力値はSI単位（1hPa＝100Pa、0℃=273K）。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "960",
+      "980",
+      "990",
+      "920"
+    ],
+    "why": "1 hPaは100 Paなので、9.8 hPaは980 Paである。",
+    "distractorNotes": [
+      "960 Paは9.8×100の値ではない。",
+      "990 Paは9.8×100の値ではない。",
+      "920 Paは9.8×100の値ではない。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "id": "sci-press-0006",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-press",
+    "q": "地表付近で、上空まで積み重なる空気の重さによって生じる圧力を何というか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "気圧配置 気圧・高気圧・低気圧に関する用語",
+        "edition": "気象庁、発行年不明",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi1.html",
+        "supports": "気圧は大気の圧力で、空気柱の重さに対応する。",
+        "quote": "大気の圧力。通常、ある地点の気圧はその点を中心とする単位面積上でその上の空気柱の総重量が相当する。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "水圧",
+      "大気圧",
+      "浸透圧",
+      "蒸気圧"
+    ],
+    "why": "大気圧は、上にある空気の重さによって生じる圧力である。",
+    "distractorNotes": [
+      "水圧は水によって生じる圧力である。",
+      "浸透圧は浸透に関係する圧力である。",
+      "蒸気圧は蒸気による圧力である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-09"
+    }
+  }
+]
