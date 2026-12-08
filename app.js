@@ -1,4 +1,4 @@
-import { newState, migrate, exportData, importData, reconcile, recordAnswer, shuffle, shuffleWords, nextQuestion, localDay, weakness, dailyGoalRemaining, dailyGoalDone, isPractice } from './src/learning.js';
+import { newState, migrate, exportData, importData, reconcile, recordAnswer, shuffle, shuffleWords, nextQuestion, localDay, weakness, dailyGoalRemaining, dailyGoalDone, isPractice, currentAttempts } from './src/learning.js';
 import { introductoryCards, relatedCards, lensStats } from './src/cards.js';
 import { loadUnitNames, unitName } from './src/units.js';
 import { progressLabel, sessionTotal } from './src/session.js';
@@ -9,9 +9,9 @@ let state, questions, cards = [], unitNames = {}, session, current, isRetry = fa
 const names = { social: '社会', science: '理科', english: '英語' };
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const button = (label, action, cls = '') => `<button class="${cls}" data-action="${action}">${esc(label)}</button>`;
-function save() { localStorage.setItem(key, exportData(state)); }
+function save(candidate = state) { localStorage.setItem(key, exportData(candidate)); }
 function load() { const raw = localStorage.getItem(key); return raw ? migrate(JSON.parse(raw)) : newState(); }
-function activeAttempts() { const ids = new Set(questions.filter(q => !q.retired).map(q => q.id)); return state.attempts.filter(a => ids.has(a.questionId)); }
+function activeAttempts() { const ids = new Set(questions.filter(q => !q.retired).map(q => q.id)); return currentAttempts(state).filter(a => ids.has(a.questionId)); }
 function showNotice(message) {
   const notice = document.querySelector('#notice');
   notice.textContent = message;
@@ -90,7 +90,7 @@ function submit(correct) {
     state.pending = state.pending.filter(p => p.id !== current.id);
   }
   if (!correct && !retry && !state.pending.some(p => p.id === current.id)) state.pending.push({ id: current.id, after: session.count + 3, practice: currentPractice });
-  session.count++; save();
+  session.count++; try { save(); } catch { showNotice('保存できませんでした。'); }
   const correctText = current.type === 'choice' ? current.choices[current.answer] : current.accept.map(a => a.join(' ')).join(' / ');
   const links = relatedCards(current, cards, correct).map(card => `<button data-card="${esc(card.id)}">${esc(card.title)}</button>`).join('');
   lastFeedback = `<div class="card feedback"><strong>${correct ? '正解！' : 'もう一度確認しよう'}</strong><p>正解：${esc(correctText)}</p><p>${esc(current.why)}</p>${links ? `<p>この見方で考えよう</p><div class="stack">${links}</div>` : ''}</div>${button('次へ', 'next', 'primary next-action')}`;
@@ -108,7 +108,7 @@ function parent() {
   const due = questions.filter(q => !q.retired && state.progress[q.id]).sort((a,b) => state.progress[a.id].due.localeCompare(state.progress[b.id].due));
   root.innerHTML = `<h2>保護者の方へ</h2><div class="card"><p>今日もっと解いた数：${activeAttempts().filter(a => a.bonus && localDay(a.date) === localDay()).length}問</p><h3>単元ごとの初回正答数 / 出題数</h3><ul>${stats}</ul><h3>見方ごとの初回正答数 / 出題数</h3><ul>${lenses || '<li>まだありません</li>'}</ul><h3>「なぜ」問題の初回正答率</h3><p>${whyRate}（${whyCorrect} / ${whyAttempts.length}問）</p><h3>苦手な問題</h3><ul>${weak.map(q => `<li>${esc(q.q)}</li>`).join('') || '<li>まだありません</li>'}</ul><h3>次に復習する内容</h3><ul>${due.slice(0, 5).map(q => `<li>${esc(state.progress[q.id].due)}：${esc(q.q)}</li>`).join('') || '<li>まだありません</li>'}</ul></div><h3>記録をコピーして保存する</h3><p>この記録をコピーし、安全な場所に保存してください。</p><textarea id="backup" aria-label="保存する記録" readonly>${esc(exportData(state))}</textarea><div class="row">${button('コピー', 'copy')}</div><h3>保存した記録を戻す（貼り付け／ファイル）</h3><p>保存した記録を貼り付けるか、JSONファイルを選んでください。現在の記録は置き換わります。</p><label>保存した記録を貼り付ける<textarea id="restore"></textarea></label>${button('貼り付けた記録を読み込む', 'import')}<label>保存したファイルを読み込む<input type="file" id="file" accept="application/json,.json"></label><p id="message" role="status" aria-live="polite"></p>${button('ホームへ', 'home')}`;
   root.querySelector('[data-action="home"]').textContent = 'ホームへ戻る';
-  root.querySelector('#file').onchange = async e => { try { const text = await e.target.files[0].text(); state = reconcile(importData(text), questions); save(); parent(); root.querySelector('#message').textContent = '読み込みました。'; } catch { root.querySelector('#message').textContent = '読み込めませんでした。'; } };
+  root.querySelector('#file').onchange = async e => { try { const text = await e.target.files[0].text(); const candidate = reconcile(importData(text), questions); save(candidate); state = candidate; parent(); root.querySelector('#message').textContent = '読み込みました。'; } catch { root.querySelector('#message').textContent = '読み込めませんでした。'; } };
 }
 function settings() {
   root.innerHTML = `<h2>設定</h2><label>1日の新しい問題の上限（0〜20）<input type="number" id="limit" min="0" max="20" value="${state.settings.newLimit}"></label><label class="check-row"><input type="checkbox" id="quiet" ${state.settings.quiet ? 'checked' : ''}> 動き・音をオフ</label><label class="check-row"><input type="checkbox" id="think" ${state.settings.think ? 'checked' : ''}> 先に心の中で答える</label><div class="row">${button('保存', 'save-settings', 'primary')}${button('ホームへ戻る', 'home')}</div>`;
@@ -133,7 +133,7 @@ root.addEventListener('click', async e => {
     case 'submit': if (selected.length === current.words.length) submit(current.accept.some(a => JSON.stringify(a) === JSON.stringify(selected.map(x => x.word)))); break;
     case 'save-settings': { const value = Number(root.querySelector('#limit').value); state.settings = { newLimit: Number.isInteger(value) ? Math.max(0, Math.min(20, value)) : 8, quiet: root.querySelector('#quiet').checked, think: root.querySelector('#think').checked }; save(); home('保存しました'); break; }
     case 'copy': try { await navigator.clipboard.writeText(root.querySelector('#backup').value); root.querySelector('#message').textContent = 'コピーしました'; } catch { root.querySelector('#backup').focus(); root.querySelector('#backup').select(); root.querySelector('#message').textContent = 'コピーできませんでした。テキストを長押ししてコピーしてください'; } break;
-    case 'import': try { state = reconcile(importData(root.querySelector('#restore').value), questions); save(); parent(); root.querySelector('#message').textContent = '読み込みました。'; } catch { root.querySelector('#message').textContent = '読み込めませんでした。'; } break;
+    case 'import': try { const candidate = reconcile(importData(root.querySelector('#restore').value), questions); save(candidate); state = candidate; parent(); root.querySelector('#message').textContent = '読み込みました。'; } catch { root.querySelector('#message').textContent = '読み込めませんでした。'; } break;
   }
 });
 try {

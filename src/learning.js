@@ -1,6 +1,8 @@
 export const newState = () => ({ version: 1, attempts: [], progress: {}, pending: [], settings: { newLimit: 8, quiet: false, think: false } });
 export function migrate(data) {
   if (!data || ![0, 1].includes(data.version) || !Array.isArray(data.attempts)) throw new Error('記録の形式が正しくありません');
+  const ids = new Set();
+  for (const a of data.attempts) { if (!a || typeof a.id !== "string" || !a.id || ids.has(a.id)) throw new Error("記録の形式が正しくありません"); ids.add(a.id); }
   const s = { ...newState(), ...data, version: 1, settings: { ...newState().settings, ...data.settings } };
   if (!s.progress || typeof s.progress !== 'object' || !Array.isArray(s.pending)) throw new Error('記録の形式が正しくありません');
   return s;
@@ -41,42 +43,47 @@ export function recordAnswer(state, question, attempt) {
 export function reconcile(state, questions) {
   const reset = new Set(questions.filter(q => q.resetProgress && state.progress[q.id] && state.progress[q.id].rev < q.rev).map(q => q.id));
   const progress = Object.fromEntries(Object.entries(state.progress).filter(([id]) => !reset.has(id)));
-  return { ...state, progress, attempts: state.attempts.filter(a => !reset.has(a.questionId)), pending: state.pending.filter(p => !reset.has(p.id)) };
+  const resetRevs = { ...state.resetRevs };
+  for (const q of questions) if (reset.has(q.id)) resetRevs[q.id] = q.rev;
+  return { ...state, progress, resetRevs, pending: state.pending.filter(p => !reset.has(p.id)) };
 }
+export function currentAttempts(state) { return state.attempts.filter(a => !state.resetRevs?.[a.questionId] || (a.rev || 0) >= state.resetRevs[a.questionId]); }
 export function weakness(p, day) {
   const recent = p.lastError ? Math.max(0, 1 - (Date.parse(day) - Date.parse(p.lastError)) / 86400000 / 30) : 0;
   return (p.errors + 1) / (p.firstAnswers + 2) + recent * 0.2;
 }
+function dueQuestions(questions, progress, day) {
+  return questions.filter(q => progress[q.id] && progress[q.id].lastDay !== day && progress[q.id].due <= day)
+    .sort((a, b) => progress[a.id].due.localeCompare(progress[b.id].due) || (progress[b.id].lastError || '').localeCompare(progress[a.id].lastError || ''));
+}
 export function selectQuestion(questions, state, day, newLimit = state.settings.newLimit) {
   const available = questions.filter(q => !q.retired), p = state.progress;
-  const due = available.filter(q => p[q.id] && p[q.id].lastDay !== day && p[q.id].due <= day).sort((a, b) => p[a.id].due.localeCompare(p[b.id].due) || (p[b.id].lastError || '').localeCompare(p[a.id].lastError || ''));
+  const due = dueQuestions(available, p, day);
   if (due.length) return due[0];
-  const weak = available.filter(q => p[q.id] && p[q.id].errors > 0 && p[q.id].lastDay !== day).sort((a, b) => weakness(p[b.id], day) - weakness(p[a.id], day));
-  if (weak.length) return weak[0];
-  const introduced = new Set(state.attempts.filter(a => localDay(a.date) === day && a.first && !state.attempts.some(b => b.questionId === a.questionId && b.date < a.date)).map(a => a.questionId));
+  const introduced = introducedToday(state, day);
   return introduced.size < newLimit ? available.find(q => !p[q.id]) || null : null;
 }
 export function introducedToday(state, day) {
-  return new Set(state.attempts.filter(a => a.first && localDay(a.date) === day &&
-    !state.attempts.some(b => b.questionId === a.questionId && b.date < a.date)).map(a => a.questionId));
+  const attempts = currentAttempts(state);
+  return new Set(attempts.filter(a => a.first && localDay(a.date) === day &&
+    !attempts.some(b => b.questionId === a.questionId && b.date < a.date)).map(a => a.questionId));
 }
 export function dailyGoalRemaining(questions, state, day) {
   const active = new Set(questions.filter(q => !q.retired).map(q => q.id));
-  return Math.max(0, 10 - state.attempts.filter(a => active.has(a.questionId) && localDay(a.date) === day).length);
+  return Math.max(0, 10 - currentAttempts(state).filter(a => active.has(a.questionId) && localDay(a.date) === day).length);
 }
 export function dailyGoalDone(questions, state, day) {
   return dailyGoalRemaining(questions, state, day) === 0;
 }
 export function selectBonus(questions, state, day) {
   const available = questions.filter(q => !q.retired);
-  const today = state.attempts.filter(a => localDay(a.date) === day);
+  const today = currentAttempts(state).filter(a => localDay(a.date) === day);
   const unresolved = available.find(q => today.some(a => a.questionId === q.id && !a.correct && !a.practice) &&
     !today.some(a => a.questionId === q.id && a.correct));
   if (unresolved) return { question: unresolved, practice: false };
   const untouched = q => state.progress[q.id]?.lastDay !== day && !today.some(a => a.questionId === q.id);
-  const weak = available.filter(q => state.progress[q.id]?.errors > 0 && untouched(q))
-    .sort((a, b) => weakness(state.progress[b.id], day) - weakness(state.progress[a.id], day));
-  if (weak.length) return { question: weak[0], practice: false };
+  const due = dueQuestions(available, state.progress, day);
+  if (due.length) return { question: due[0], practice: false };
   if (introducedToday(state, day).size < state.settings.newLimit * 2) {
     const fresh = available.find(q => !state.progress[q.id]);
     if (fresh) return { question: fresh, practice: false };

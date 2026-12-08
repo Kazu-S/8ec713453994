@@ -1,7 +1,8 @@
+import { currentAttempts } from './learning.js';
 export function introductoryCards(question, questions, cards, state) {
   if ((state.seenCardUnits || []).includes(question.unit)) return [];
   const unitIds = new Set(questions.filter(q => q.unit === question.unit).map(q => q.id));
-  if (state.attempts.some(a => unitIds.has(a.questionId))) return [];
+  if (currentAttempts(state).some(a => unitIds.has(a.questionId))) return [];
   return cards.filter(card => card.unit === question.unit).slice(0, 2);
 }
 
