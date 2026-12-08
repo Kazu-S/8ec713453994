@@ -1,4 +1,4 @@
-import { newState, migrate, exportData, importData, reconcile, recordAnswer, shuffle, shuffleWords, nextQuestion, localDay, weakness, dailyGoalRemaining, dailyGoalDone, selectBonus } from './src/learning.js';
+import { newState, migrate, exportData, importData, reconcile, recordAnswer, shuffle, shuffleWords, nextQuestion, localDay, weakness, dailyGoalRemaining, dailyGoalDone, isPractice } from './src/learning.js';
 import { introductoryCards, relatedCards, lensStats } from './src/cards.js';
 import { loadUnitNames, unitName } from './src/units.js';
 import { progressLabel, sessionTotal } from './src/session.js';
@@ -23,16 +23,17 @@ function home(message = '') {
   const attempts = activeAttempts();
   const remaining = dailyGoalRemaining(questions, state, today);
   const goal = remaining ? `今日のノルマ：あと${remaining}問` : "今日のノルマ達成！";
-  root.innerHTML = `<h2>今日も少しずつ</h2><div class="card"><p>${goal}</p><p>今日の回答：${attempts.filter(a => localDay(a.date) === today).length}問</p><p>この1週間：${attempts.filter(a => localDay(a.date) >= localDay(week)).length}問</p></div><label>科目<select id="subject"><option value="all">すべて</option>${Object.entries(names).map(([k,v]) => `<option value="${k}">${v}</option>`).join('')}</select></label><label>単元<select id="unit"><option value="all">すべて</option></select></label><div class="stack">${button('始める', 'start', 'primary')}${remaining ? '' : button('もっと解く（10問）', 'bonus')}${button('保護者の方へ', 'parent')}${button('設定', 'settings')}</div>`;
+  root.innerHTML = `<h2>今日も少しずつ</h2><div class="card"><p>${goal}</p><p>今日の回答：${attempts.filter(a => localDay(a.date) === today).length}問</p><p>この1週間：${attempts.filter(a => localDay(a.date) >= localDay(week)).length}問</p></div><label>科目<select id="subject"><option value="all">すべて</option>${Object.entries(names).map(([k,v]) => `<option value="${k}">${v}</option>`).join('')}</select></label><label>単元<select id="unit"><option value="all">すべて</option></select></label><div class="stack">${remaining ? button('始める', 'start', 'primary') : button('もっと解く（10問）', 'bonus', 'primary')}${button('保護者の方へ', 'parent')}${button('設定', 'settings')}</div>`;
   if (message) showNotice(message);
   const subject = root.querySelector('#subject'), unit = root.querySelector('#unit');
   subject.onchange = () => { const units = [...new Set(questions.filter(q => !q.retired && (subject.value === 'all' || q.subject === subject.value)).map(q => q.unit))]; unit.innerHTML = '<option value="all">すべて</option>' + units.map(u => `<option value="${esc(u)}">${esc(unitName(unitNames, u))}</option>`).join(''); };
   subject.onchange();
 }
 function start(bonus = false) {
-  const subject = root.querySelector('#subject')?.value || 'all', unit = root.querySelector('#unit')?.value || 'all';
-  if (bonus && !dailyGoalDone(questions, state, localDay())) return home();
-  session = { count: 0, seen: [], retried: [], bonus, day: localDay(), questions: questions.filter(q => (subject === 'all' || q.subject === subject) && (unit === 'all' || q.unit === unit)) };
+  const subject = root.querySelector('#subject')?.value || session?.subject || 'all', unit = root.querySelector('#unit')?.value || session?.unit || 'all';
+  if (bonus && !dailyGoalDone(questions, state, localDay())) return showNotice('今日のノルマを先に終えましょう。');
+  session = { count: 0, seen: [], retried: [], bonus, subject, unit, day: localDay(), questions: questions.filter(q => (subject === 'all' || q.subject === subject) && (unit === 'all' || q.unit === unit)) };
+  if (!nextQuestion(session.questions, { ...state, pending: state.pending.map(p => ({ ...p, after: 0 })) }, session, session.day)) return showNotice('この範囲には出せる問題がありません。');
   state.pending = state.pending.map(p => ({ ...p, after: 0 }));
   session.total = sessionTotal(session.questions, state, session.day, bonus);
   save();
@@ -46,10 +47,10 @@ function showNext() {
   if (localDay() !== session.day) return finish('日付が変わりました');
   if (session.count >= 10) return finish('10問に取り組みました。');
   current = nextQuestion(session.questions, state, session, localDay());
-  if (!current) return finish(session.bonus ? `${session.count}問に取り組みました。今日はここまでにしましょう。続きは明日、また出ます。` : `${session.count}問に取り組みました。今日の分は終わりです。`);
+  if (!current) return finish(session.bonus ? `${session.count}問に取り組みました。ここまでにしましょう。もう一度始めることもできます。` : `${session.count}問に取り組みました。今日の分は終わりです。`);
   const pending = state.pending.some(p => p.id === current.id);
   isRetry = pending;
-  currentPractice = pending ? !!state.pending.find(p => p.id === current.id).practice : !!(session.bonus && selectBonus([current], state, session.day)?.practice);
+  currentPractice = isPractice(current, state, session.day, session.bonus);
   session.total = sessionTotal(session.questions, state, session.day, session.bonus, session);
   session.seen.push(current.id); answered = false; selected = [];
   pool = current.type === 'order' ? shuffleWords(current.words, current.accept).map((word, id) => ({ word, id })) : shuffle(current.choices.map((word, id) => ({ word, id })));

@@ -61,13 +61,8 @@ export function introducedToday(state, day) {
     !state.attempts.some(b => b.questionId === a.questionId && b.date < a.date)).map(a => a.questionId));
 }
 export function dailyGoalRemaining(questions, state, day) {
-  const available = questions.filter(q => !q.retired);
-  const pending = new Set(state.pending.map(p => p.id));
-  const review = available.filter(q => pending.has(q.id) || (state.progress[q.id] &&
-    state.progress[q.id].due <= day && state.progress[q.id].lastDay !== day)).length;
-  const fresh = available.filter(q => !state.progress[q.id] && !pending.has(q.id)).length;
-  const allowance = Math.max(0, state.settings.newLimit - introducedToday(state, day).size);
-  return review + Math.min(fresh, allowance);
+  const active = new Set(questions.filter(q => !q.retired).map(q => q.id));
+  return Math.max(0, 10 - state.attempts.filter(a => active.has(a.questionId) && localDay(a.date) === day).length);
 }
 export function dailyGoalDone(questions, state, day) {
   return dailyGoalRemaining(questions, state, day) === 0;
@@ -88,12 +83,28 @@ export function selectBonus(questions, state, day) {
   }
   const learned = available.filter(q => state.progress[q.id] && untouched(q))
     .sort((a, b) => (state.progress[a.id].lastDay || "").localeCompare(state.progress[b.id].lastDay || ""));
-  return learned.length ? { question: learned[0], practice: true } : null;
+  if (learned.length) return { question: learned[0], practice: true };
+  if (state.settings.newLimit > 0) {
+    const fresh = available.find(q => !state.progress[q.id]);
+    if (fresh) return { question: fresh, practice: false };
+  }
+  const lastAnswer = q => today.filter(a => a.questionId === q.id).reduce((latest, a) => a.date > latest ? a.date : latest, "");
+  const answered = available.filter(q => state.progress[q.id] && today.some(a => a.questionId === q.id))
+    .sort((a, b) => lastAnswer(a).localeCompare(lastAnswer(b)));
+  return answered.length ? { question: answered[0], practice: true } : null;
+}
+export function isPractice(question, state, day, bonus) {
+  const pending = state.pending.find(p => p.id === question.id);
+  if (pending) {
+    const progress = state.progress[question.id];
+    return !!pending.practice && !(progress && progress.due <= day && progress.lastDay !== day);
+  }
+  return !!((bonus || !selectQuestion([question], state, day)) && selectBonus([question], state, day)?.practice);
 }
 export function nextQuestion(questions, state, session, day) {
   const retry = state.pending.find(p => p.after <= session.count && !session.retried.includes(p.id) && questions.some(q => q.id === p.id && !q.retired));
   if (retry) return questions.find(q => q.id === retry.id);
   const available = questions.filter(q => !session.seen.includes(q.id) && !state.pending.some(p => p.id === q.id));
   if (session.bonus) return selectBonus(available, state, day)?.question || null;
-  return selectQuestion(available, state, day);
+  return selectQuestion(available, state, day) || selectBonus(available, state, day)?.question || null;
 }

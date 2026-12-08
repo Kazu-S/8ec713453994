@@ -1,4 +1,4 @@
-import { nextQuestion, recordAnswer, selectBonus } from './learning.js';
+import { nextQuestion, recordAnswer, isPractice } from './learning.js';
 
 export function progressLabel(count, answered, total) {
   const number = count + (answered ? 0 : 1);
@@ -15,7 +15,7 @@ export function sessionTotal(questions, state, day, bonus = false, currentSessio
     const question = nextQuestion(questions, simulated, session, day);
     if (!question) return session.count;
     const pending = simulated.pending.find(item => item.id === question.id);
-    const practice = pending ? !!pending.practice : !!(session.bonus && selectBonus([question], simulated, day)?.practice);
+    const practice = isPractice(question, simulated, day, session.bonus);
     if (pending) {
       session.retried.push(question.id);
       simulated = {
