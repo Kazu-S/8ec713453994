@@ -1,0 +1,1580 @@
+[
+ {
+  "id": "eng-g2-0001",
+  "type": "choice",
+  "kind": "normal",
+  "q": "未来についてたずねる疑問文にしなさい。 (　) you join the team next year?",
+  "answer": 1,
+  "source": [
+   {
+    "title": "Will",
+    "edition": "確認日：2026-12-16",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/will",
+    "supports": "疑問文では will と主語の位置を入れ替える",
+    "quote": "The subject and will change position to form questions."
+   }
+  ],
+  "unit": "eng-g2",
+  "subject": "english",
+  "rev": 1,
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-16"
+  },
+  "choices": [
+   "Does",
+   "Will",
+   "Are",
+   "Is"
+  ],
+  "why": "Will を主語の前に置き、未来についてたずねます。",
+  "distractorNotes": [
+   "Does は主語 you と一致しません。",
+   "Are の後の join はこの疑問文の動詞の形として使えません。",
+   "Is は主語 you と一致しません。"
+  ]
+ },
+ {
+  "id": "eng-g2-0002",
+  "type": "choice",
+  "kind": "normal",
+  "q": "彼はその箱を開けないでしょう。 He (　) not open the box.",
+  "answer": 2,
+  "source": [
+   {
+    "title": "Future: will and shall",
+    "edition": "確認日：2026-12-16",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/future-will-and-shall",
+    "supports": "will not と動詞の原形で未来の否定を表す",
+    "quote": "will not work"
+   }
+  ],
+  "unit": "eng-g2",
+  "subject": "english",
+  "rev": 1,
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-16"
+  },
+  "choices": [
+   "is",
+   "was",
+   "will",
+   "been"
+  ],
+  "why": "will not と動詞の原形 open で未来の否定を表します。",
+  "distractorNotes": [
+   "is の後に動詞の原形 open は続きません。",
+   "was の後に動詞の原形 open は続きません。",
+   "been は単独で主語の後に置けません。"
+  ]
+ },
+ {
+  "id": "eng-g2-0003",
+  "type": "order",
+  "kind": "normal",
+  "q": "語を並べかえなさい。",
+  "source": [
+   {
+    "title": "Will",
+    "edition": "確認日：2026-12-16",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/will",
+    "supports": "will を用いて依頼できる",
+    "quote": "We often make requests or invitations with will"
+   }
+  ],
+  "ja": "このかばんを運んでくれますか。",
+  "unit": "eng-g2",
+  "subject": "english",
+  "rev": 1,
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-16"
+  },
+  "words": [
+   "Will",
+   "bag",
+   "this",
+   "carry",
+   "you"
+  ],
+  "accept": [
+   [
+    "Will",
+    "you",
+    "carry",
+    "this",
+    "bag"
+   ]
+  ],
+  "why": "Will を主語の前に置いて、かばんを運ぶよう依頼します。"
+ },
+ {
+  "id": "eng-g2-0004",
+  "type": "choice",
+  "kind": "normal",
+  "q": "彼らはその試合を見る予定ですか。 (　) they going to watch the game?",
+  "answer": 1,
+  "source": [
+   {
+    "title": "Going to",
+    "edition": "確認日：2026-12-16",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/going-to",
+    "supports": "be going to と動詞の原形で予定を表す",
+    "quote": "We can use a present form of be + going to + the base form of a main verb to talk about the future."
+   }
+  ],
+  "unit": "eng-g2",
+  "subject": "english",
+  "rev": 1,
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-16"
+  },
+  "choices": [
+   "Is",
+   "Are",
+   "Am",
+   "Be"
+  ],
+  "why": "they を主語とする be going to の疑問文では Are を主語の前に置きます。",
+  "distractorNotes": [
+   "Is は主語 they と一致しません。",
+   "Am は主語 they と一致しません。",
+   "Be は主語 they に続く現在形として使えません。"
+  ]
+ },
+ {
+  "id": "eng-g2-0005",
+  "type": "order",
+  "kind": "normal",
+  "q": "語を並べかえなさい。",
+  "source": [
+   {
+    "title": "Going to",
+    "edition": "確認日：2026-12-16",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/going-to",
+    "supports": "be going to の否定は be の後に not を置く",
+    "quote": "You’ re not going to do all this in an hour."
+   }
+  ],
+  "ja": "彼女は夕食を作る予定ではありません。",
+  "unit": "eng-g2",
+  "subject": "english",
+  "rev": 1,
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-16"
+  },
+  "words": [
+   "She",
+   "dinner",
+   "cook",
+   "to",
+   "going",
+   "not",
+   "is"
+  ],
+  "accept": [
+   [
+    "She",
+    "is",
+    "not",
+    "going",
+    "to",
+    "cook",
+    "dinner"
+   ]
+  ],
+  "why": "is going to の is の後に not を置いて否定します。"
+ },
+ {
+  "id": "eng-g2-0006",
+  "type": "choice",
+  "kind": "normal",
+  "q": "あなたは何を作る予定ですか。 What are you going to (　)?",
+  "answer": 2,
+  "source": [
+   {
+    "title": "Going to",
+    "edition": "確認日：2026-12-16",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/going-to",
+    "supports": "be going to の後には動詞の原形を置く",
+    "quote": "We can use a present form of be + going to + the base form of a main verb to talk about the future."
+   }
+  ],
+  "unit": "eng-g2",
+  "subject": "english",
+  "rev": 1,
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-16"
+  },
+  "choices": [
+   "made",
+   "makes",
+   "make",
+   "making"
+  ],
+  "why": "be going to の後には動詞の原形 make を置きます。",
+  "distractorNotes": [
+   "made は make の過去形または過去分詞です。",
+   "makes は make の三人称単数現在形です。",
+   "making は make の ing 形です。"
+  ]
+ },
+ {
+  "id": "eng-g2-0007",
+  "type": "choice",
+  "kind": "normal",
+  "q": "私が小さかったとき、私たちは大阪に住んでいました。 (　) I was little, we lived in Osaka.",
+  "answer": 1,
+  "source": [
+   {
+    "title": "When",
+    "edition": "確認日：2026-12-16",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/when",
+    "supports": "接続詞 when は「〜のとき」を表す",
+    "quote": "We use when as a conjunction meaning ‘at the time that’."
+   }
+  ],
+  "unit": "eng-g2",
+  "subject": "english",
+  "rev": 1,
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-16"
+  },
+  "choices": [
+   "Than",
+   "When",
+   "That",
+   "What"
+  ],
+  "why": "When は「〜のとき」という意味で節を導きます。",
+  "distractorNotes": [
+   "Than はこの位置で時を表す節を導けません。",
+   "That はこの位置で時を表す節を導けません。",
+   "What はこの位置で時を表す節を導けません。"
+  ]
+ },
+ {
+  "id": "eng-g2-0008",
+  "type": "choice",
+  "kind": "normal",
+  "q": "彼女が到着したとき、私は眠っていました。 I was asleep when she (　).",
+  "answer": 2,
+  "source": [
+   {
+    "title": "When",
+    "edition": "確認日：2026-12-16",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/when",
+    "supports": "過去の出来事を表すとき、when 節に過去形を使える",
+    "quote": "when she came into the room."
+   }
+  ],
+  "unit": "eng-g2",
+  "subject": "english",
+  "rev": 1,
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-16"
+  },
+  "choices": [
+   "arrive",
+   "arriving",
+   "arrived",
+   "arrival"
+  ],
+  "why": "到着したという過去の出来事には、arrive の過去形 arrived を使います。",
+  "distractorNotes": [
+   "arrive は原形です。主語 she（三人称単数）の節では、arrives か arrived の形にします。",
+   "arriving だけでは、この節の述語動詞になりません。",
+   "arrival は名詞で、この節の述語動詞になりません。"
+  ]
+ },
+ {
+  "id": "eng-g2-0009",
+  "type": "order",
+  "kind": "normal",
+  "q": "語を並べかえなさい。",
+  "source": [
+   {
+    "title": "That-clauses",
+    "edition": "確認日：2026-12-16",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/that-clauses",
+    "supports": "think の後に that 節を置ける",
+    "quote": "mental process verbs ( believe, think, know, hope , etc.)"
+   }
+  ],
+  "ja": "私はこの本がおもしろいと思います。",
+  "unit": "eng-g2",
+  "subject": "english",
+  "rev": 1,
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-16"
+  },
+  "words": [
+   "I",
+   "interesting",
+   "is",
+   "book",
+   "this",
+   "that",
+   "think"
+  ],
+  "accept": [
+   [
+    "I",
+    "think",
+    "that",
+    "this",
+    "book",
+    "is",
+    "interesting"
+   ]
+  ],
+  "why": "think の後に that で始まる節を置き、思う内容を表します。"
+ },
+ {
+  "id": "eng-g2-0010",
+  "type": "choice",
+  "kind": "normal",
+  "q": "私はその知らせが本当だと確信しています。 I (　) sure that the news is true.",
+  "answer": 2,
+  "source": [
+   {
+    "title": "That-clauses",
+    "edition": "確認日：2026-12-16",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/that-clauses",
+    "supports": "be sure that で後続の節に対する確信を表す",
+    "quote": "I ’m sure ( that ) you’ll know a lot of people there."
+   }
+  ],
+  "unit": "eng-g2",
+  "subject": "english",
+  "rev": 1,
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-16"
+  },
+  "choices": [
+   "are",
+   "is",
+   "am",
+   "be"
+  ],
+  "why": "I am sure that は後に続く内容を確信していることを表します。",
+  "distractorNotes": [
+   "are は標準的な現在形では主語 I に使いません。",
+   "is は主語 I に使いません。",
+   "be は主語 I に続く現在形として使えません。"
+  ]
+ },
+ {
+  "id": "eng-g2-0011",
+  "type": "choice",
+  "kind": "normal",
+  "q": "あなたが忙しければ、私は一人で行きます。 I will go alone (　) you are busy.",
+  "answer": 1,
+  "source": [
+   {
+    "title": "If",
+    "edition": "確認日：2026-12-16",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/if",
+    "supports": "if は条件を導く",
+    "quote": "We often use if to introduce possible or impossible situations or conditions and their results."
+   }
+  ],
+  "unit": "eng-g2",
+  "subject": "english",
+  "rev": 1,
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-16"
+  },
+  "choices": [
+   "in",
+   "if",
+   "of",
+   "at"
+  ],
+  "why": "if は条件を表す節を導きます。",
+  "distractorNotes": [
+   "in はここで主語と動詞からなる節を導けません。",
+   "of はここで主語と動詞からなる節を導けません。",
+   "at はここで主語と動詞からなる節を導けません。"
+  ]
+ },
+ {
+  "id": "eng-g2-0012",
+  "type": "order",
+  "kind": "normal",
+  "q": "語を並べかえなさい。",
+  "source": [
+   {
+    "title": "Because, because of and cos, cos of",
+    "edition": "確認日：2026-12-16",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/because-because-of-and-cos-cos",
+    "supports": "because は理由を表す節を導く",
+    "quote": "Because introduces clauses of cause and reason."
+   }
+  ],
+  "ja": "私は病気だったので家にいました。",
+  "unit": "eng-g2",
+  "subject": "english",
+  "rev": 1,
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-16"
+  },
+  "words": [
+   "I",
+   "home",
+   "stayed",
+   "because",
+   "was",
+   "I",
+   "sick"
+  ],
+  "accept": [
+   [
+    "I",
+    "stayed",
+    "home",
+    "because",
+    "I",
+    "was",
+    "sick"
+   ],
+   [
+    "because",
+    "I",
+    "was",
+    "sick",
+    "I",
+    "stayed",
+    "home"
+   ]
+  ],
+  "why": "because は理由を表す節を導きます。"
+ },
+ {
+  "id": "eng-g2-0013",
+  "type": "choice",
+  "kind": "normal",
+  "q": "彼が来るとき、私は彼に話します。 I will talk to him when he (　).",
+  "answer": 2,
+  "source": [
+   {
+    "title": "When",
+    "edition": "確認日：2026-12-16",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/when",
+    "supports": "未来を表す when 節には現在形を用いる",
+    "quote": "we use the present simple or the present perfect in the when -clause"
+   }
+  ],
+  "unit": "eng-g2",
+  "subject": "english",
+  "rev": 1,
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-16"
+  },
+  "choices": [
+   "come",
+   "coming",
+   "comes",
+   "comma"
+  ],
+  "why": "未来を表す when 節には現在形 comes を使います。",
+  "distractorNotes": [
+   "come は主語 he に対応する現在形ではありません。",
+   "coming はこの節の述語動詞になれません。",
+   "comma は名詞で、この節の述語動詞になれません。"
+  ]
+ },
+ {
+  "id": "eng-g2-0014",
+  "type": "choice",
+  "kind": "normal",
+  "q": "私はピアノを弾くことを望んでいます。 I hope (　) play the piano.",
+  "answer": 3,
+  "source": [
+   {
+    "title": "Verb patterns: verb + infinitive or verb + -ing?",
+    "edition": "確認日：2026-12-16",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/verb-patterns-verb-ing-or-verb-infinitive",
+    "supports": "hope の後に to 不定詞を置く例がある。",
+    "quote": "She hopes to go to university next year."
+   }
+  ],
+  "unit": "eng-g2",
+  "subject": "english",
+  "rev": 1,
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-16"
+  },
+  "choices": [
+   "in",
+   "by",
+   "at",
+   "to"
+  ],
+  "why": "hope の後に to と動詞の原形を置けます。",
+  "distractorNotes": [
+   "in は原形 play の前に置いて不定詞を作れません。",
+   "by は原形 play の前に置いて不定詞を作れません。",
+   "at は原形 play の前に置いて不定詞を作れません。"
+  ]
+ },
+ {
+  "id": "eng-g2-0015",
+  "type": "order",
+  "kind": "normal",
+  "q": "語を並べかえなさい。",
+  "source": [
+   {
+    "title": "Infinitives with and without to",
+    "edition": "確認日：2026-12-16",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/infinitives",
+    "supports": "to 不定詞を主語として用いる例がある。",
+    "quote": "To work in a developing country had always been her ambition."
+   }
+  ],
+  "ja": "絵を描くことは楽しいです。",
+  "unit": "eng-g2",
+  "subject": "english",
+  "rev": 1,
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-16"
+  },
+  "words": [
+   "To",
+   "pictures",
+   "draw",
+   "fun",
+   "is"
+  ],
+  "accept": [
+   [
+    "To",
+    "draw",
+    "pictures",
+    "is",
+    "fun"
+   ]
+  ],
+  "why": "To draw pictures は主語として使う to 不定詞です。"
+ },
+ {
+  "id": "eng-g2-0016",
+  "type": "choice",
+  "kind": "normal",
+  "q": "私は母を助けるために台所へ行きました。 I went to the kitchen to (　) my mother.",
+  "answer": 0,
+  "source": [
+   {
+    "title": "Meaning of to in English",
+    "edition": "確認日：2026-12-16",
+    "loc": "https://dictionary.cambridge.org/dictionary/english/to",
+    "supports": "to 不定詞で目的を表す。",
+    "quote": "used with an infinitive to express use or purpose"
+   }
+  ],
+  "unit": "eng-g2",
+  "subject": "english",
+  "rev": 1,
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-16"
+  },
+  "choices": [
+   "help",
+   "helps",
+   "helped",
+   "helping"
+  ],
+  "why": "目的を表す to の後には動詞の原形 help を置きます。",
+  "distractorNotes": [
+   "helps は三人称単数現在形で、to の後に置く原形ではありません。",
+   "helped は過去形または過去分詞で、to の後に置く原形ではありません。",
+   "helping は ing 形で、to の後に置く原形ではありません。"
+  ]
+ },
+ {
+  "id": "eng-g2-0017",
+  "type": "order",
+  "kind": "normal",
+  "q": "語を並べかえなさい。",
+  "source": [
+   {
+    "title": "Meaning of to in English",
+    "edition": "確認日：2026-12-16",
+    "loc": "https://dictionary.cambridge.org/dictionary/english/to",
+    "supports": "to 不定詞は目的を表せる。",
+    "quote": "used with an infinitive to express use or purpose"
+   }
+  ],
+  "ja": "私は勉強するために図書館へ行きました。",
+  "unit": "eng-g2",
+  "subject": "english",
+  "rev": 1,
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-16"
+  },
+  "words": [
+   "I",
+   "library",
+   "the",
+   "to",
+   "went",
+   "study",
+   "to"
+  ],
+  "accept": [
+   [
+    "I",
+    "went",
+    "to",
+    "the",
+    "library",
+    "to",
+    "study"
+   ],
+   [
+    "to",
+    "study",
+    "I",
+    "went",
+    "to",
+    "the",
+    "library"
+   ]
+  ],
+  "why": "to study は目的を表す to 不定詞です。"
+ },
+ {
+  "id": "eng-g2-0018",
+  "type": "choice",
+  "kind": "normal",
+  "q": "私は書くための紙が必要です。 I need some paper to (　) on.",
+  "answer": 1,
+  "source": [
+   {
+    "title": "Meaning of to in English",
+    "edition": "確認日：2026-12-16",
+    "loc": "https://dictionary.cambridge.org/dictionary/english/to",
+    "supports": "名詞の後に to 不定詞を置ける。",
+    "quote": "used after some nouns"
+   },
+   {
+    "title": "'to'-infinitives",
+    "edition": "確認日：2026-12-16",
+    "loc": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/infinitives",
+    "supports": "前の語を説明する to 不定詞では、前置詞が最後に残る形がある",
+    "quote": "I was all alone. I had no one to talk to."
+   }
+  ],
+  "unit": "eng-g2",
+  "subject": "english",
+  "rev": 1,
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-16"
+  },
+  "choices": [
+   "wrote",
+   "write",
+   "writes",
+   "writing"
+  ],
+  "why": "paper を説明する to 不定詞には動詞の原形 write を使います。",
+  "distractorNotes": [
+   "wrote は過去形で、to の後に置く原形ではありません。",
+   "writes は三人称単数現在形で、to の後に置く原形ではありません。",
+   "writing は ing 形で、to の後に置く原形ではありません。"
+  ]
+ },
+ {
+  "id": "eng-g2-0019",
+  "type": "choice",
+  "kind": "normal",
+  "q": "あなたはこのドアを開けてはいけません。 You must (　) open this door.",
+  "answer": 2,
+  "source": [
+   {
+    "title": "Must",
+    "edition": "確認日：2026-12-16",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/must",
+    "supports": "must not で禁止を表せる。",
+    "quote": "You must not leave any rubbish."
+   }
+  ],
+  "unit": "eng-g2",
+  "subject": "english",
+  "rev": 1,
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-16"
+  },
+  "choices": [
+   "nor",
+   "and",
+   "not",
+   "or"
+  ],
+  "why": "must not は禁止を表します。",
+  "distractorNotes": [
+   "nor は must と動詞の原形の間で否定を作れません。",
+   "and は must と動詞の原形の間で否定を作れません。",
+   "or は must と動詞の原形の間で否定を作れません。"
+  ]
+ },
+ {
+  "id": "eng-g2-0020",
+  "type": "choice",
+  "kind": "normal",
+  "q": "あなたはこの箱を運ばなければなりません。 You must (　) this box.",
+  "answer": 3,
+  "source": [
+   {
+    "title": "Must",
+    "edition": "確認日：2026-12-16",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/must",
+    "supports": "must の後に別の動詞を置く。",
+    "quote": "Must comes first in the verb phrase (after the subject and before another verb):"
+   },
+   {
+    "title": "Modality: forms",
+    "edition": "確認日：2026-12-16",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/modality-",
+    "supports": "助動詞の後に動詞の原形を置く。",
+    "quote": "Modal verbs are placed first in the verb phrase (after the subject) and are followed by a verb in the base form."
+   }
+  ],
+  "unit": "eng-g2",
+  "subject": "english",
+  "rev": 1,
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-16"
+  },
+  "choices": [
+   "carries",
+   "carried",
+   "carrying",
+   "carry"
+  ],
+  "why": "must の後には動詞の原形 carry を置きます。",
+  "distractorNotes": [
+   "carries は三人称単数現在形で、must の後に置く原形ではありません。",
+   "carried は過去形または過去分詞で、must の後に置く原形ではありません。",
+   "carrying は ing 形で、must の後に置く原形ではありません。"
+  ]
+ },
+ {
+  "id": "eng-g2-0021",
+  "type": "order",
+  "kind": "normal",
+  "q": "語を並べかえなさい。",
+  "source": [
+   {
+    "title": "Meaning of go round in English",
+    "edition": "確認日：2026-12-16",
+    "loc": "https://dictionary.cambridge.org/dictionary/english/go-round",
+    "supports": "複数の存在について Are there の語順で疑問文を作る例がある。",
+    "quote": "Are there enough leaflets to go round?"
+   },
+   {
+    "title": "There is, there’s and there are",
+    "edition": "確認日：2026-12-16",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/there-is-there-s-and-there-are",
+    "supports": "there are は複数形である。",
+    "quote": "There are  is the plural form of  there is  and  there’s :"
+   },
+   {
+    "title": "Any",
+    "edition": "確認日：2026-12-16",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/any",
+    "supports": "疑問文では不特定の数量に any を使う。",
+    "quote": "We use  any  for indefinite quantities in questions and negative sentences."
+   }
+  ],
+  "ja": "その部屋にはいすが何脚かありますか。",
+  "unit": "eng-g2",
+  "subject": "english",
+  "rev": 1,
+  "tags": [],
+  "words": [
+   "Are",
+   "chairs",
+   "any",
+   "there",
+   "in",
+   "the",
+   "room"
+  ],
+  "accept": [
+   [
+    "Are",
+    "there",
+    "any",
+    "chairs",
+    "in",
+    "the",
+    "room"
+   ]
+  ],
+  "why": "複数のものの存在をたずねるときは、Are there の順にします。",
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-16"
+  }
+ },
+ {
+  "id": "eng-g2-0022",
+  "type": "choice",
+  "kind": "normal",
+  "q": "箱の中に卵は1個もありません。 There are not (　) eggs in the box.",
+  "answer": 1,
+  "source": [
+   {
+    "title": "Any",
+    "edition": "確認日：2026-12-16",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/any",
+    "supports": "否定文で複数名詞の前に any を使う。",
+    "quote": "There aren’t any clean knives"
+   }
+  ],
+  "unit": "eng-g2",
+  "subject": "english",
+  "rev": 1,
+  "tags": [],
+  "choices": [
+   "each",
+   "any",
+   "this",
+   "that"
+  ],
+  "why": "否定文では複数名詞の前に any を使えます。",
+  "distractorNotes": [
+   "each の直後には単数の可算名詞を置くため、eggs と直接続けられません。",
+   "この文では、複数名詞 eggs の前に this を直接置けません。",
+   "この文では、複数名詞 eggs の前に that を直接置けません。"
+  ],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-16"
+  }
+ },
+ {
+  "id": "eng-g2-0023",
+  "type": "choice",
+  "kind": "normal",
+  "q": "私の姉は夕食を作ることを楽しんでいます。 My sister enjoys (　) dinner.",
+  "answer": 0,
+  "source": [
+   {
+    "title": "Verb patterns: verb + infinitive or verb + -ing?",
+    "edition": "確認日：2026-12-16",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/verb-patterns-verb-ing-or-verb-infinitive",
+    "supports": "enjoy の後には動名詞を置く。",
+    "quote": "I always enjoy cooking"
+   }
+  ],
+  "unit": "eng-g2",
+  "subject": "english",
+  "rev": 1,
+  "tags": [],
+  "choices": [
+   "cooking",
+   "to cook",
+   "cooks",
+   "cooker"
+  ],
+  "why": "enjoy の後に動名詞 cooking を置きます。",
+  "distractorNotes": [
+   "enjoy の後には、to 不定詞ではなく -ing 形（動名詞）を置きます。",
+   "cooks は動詞の三人称単数現在形、または料理人を表す名詞の複数形で、この文の「夕食を作ること」にはなりません。",
+   "cooker は「調理器具」という名詞で、「料理すること」の意味になりません。"
+  ],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-16"
+  }
+ },
+ {
+  "id": "eng-g2-0024",
+  "type": "choice",
+  "kind": "normal",
+  "q": "彼は自分の自転車を洗い終えました。 He finished (　) his bicycle.",
+  "answer": 0,
+  "source": [
+   {
+    "title": "Verb patterns: verb + infinitive or verb + -ing?",
+    "edition": "確認日：2026-12-16",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/verb-patterns-verb-ing-or-verb-infinitive",
+    "supports": "finish の後には動名詞を置く。",
+    "quote": "We haven’t finished eating yet."
+   }
+  ],
+  "unit": "eng-g2",
+  "subject": "english",
+  "rev": 1,
+  "tags": [],
+  "choices": [
+   "washing",
+   "washed",
+   "washes",
+   "wash"
+  ],
+  "why": "finish の後に動名詞 washing を置きます。",
+  "distractorNotes": [
+   "washed は動名詞ではありません。",
+   "washes は動名詞ではありません。",
+   "wash は動名詞ではありません。"
+  ],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-16"
+  }
+ },
+ {
+  "id": "eng-g2-0025",
+  "type": "choice",
+  "kind": "normal",
+  "q": "歌うことは楽しいです。 (　) is fun.",
+  "answer": 3,
+  "source": [
+   {
+    "title": "Translation of gerund – English–Danish dictionary",
+    "edition": "確認日：2026-12-16",
+    "loc": "https://dictionary.cambridge.org/dictionary/english-danish/gerund",
+    "supports": "動名詞を文の主語として用いる例がある。",
+    "quote": "Swimming is her main hobby"
+   }
+  ],
+  "unit": "eng-g2",
+  "subject": "english",
+  "rev": 1,
+  "tags": [],
+  "choices": [
+   "Sang",
+   "Sings",
+   "Sing",
+   "Singing"
+  ],
+  "why": "動名詞 Singing を主語にして、歌うことを表します。",
+  "distractorNotes": [
+   "Sang は動名詞ではなく、この文の主語にはなりません。",
+   "Sings は動名詞ではなく、この文の主語にはなりません。",
+   "Sing は動名詞ではなく、この文の主語にはなりません。"
+  ],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-16"
+  }
+ },
+ {
+  "id": "eng-g2-0026",
+  "type": "order",
+  "kind": "normal",
+  "q": "語を並べかえなさい。",
+  "source": [
+   {
+    "title": "Have got to and have to",
+    "edition": "確認日：2026-12-16",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/have-to",
+    "supports": "have to の疑問文には主語の前に do や does を置く。",
+    "quote": "Do, does, did are used before the subject to form questions with have to"
+   }
+  ],
+  "ja": "彼は制服を着なければなりませんか。",
+  "unit": "eng-g2",
+  "subject": "english",
+  "rev": 1,
+  "tags": [],
+  "words": [
+   "Does",
+   "wear",
+   "he",
+   "uniform",
+   "have",
+   "a",
+   "to"
+  ],
+  "accept": [
+   [
+    "Does",
+    "he",
+    "have",
+    "to",
+    "wear",
+    "a",
+    "uniform"
+   ]
+  ],
+  "why": "have to の疑問文は Does を主語の前に置き、have を原形にします。",
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-16"
+  }
+ },
+ {
+  "id": "eng-g2-0027",
+  "type": "choice",
+  "kind": "normal",
+  "q": "彼女は昼食を持ってくる必要はありません。 She (　) have to bring lunch.",
+  "answer": 1,
+  "source": [
+   {
+    "title": "Have got to and have to",
+    "edition": "確認日：2026-12-16",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/have-to",
+    "supports": "have to の否定に does not を使う。",
+    "quote": "The negative of have to is formed using do not , does not , did not"
+   }
+  ],
+  "unit": "eng-g2",
+  "subject": "english",
+  "rev": 1,
+  "tags": [],
+  "choices": [
+   "isn't",
+   "doesn't",
+   "wasn't",
+   "aren't"
+  ],
+  "why": "三人称単数の主語 She には、does not の短縮形 doesn’t を使って have to を否定します。",
+  "distractorNotes": [
+   "isn't の後には動詞の原形 have をそのまま置けません。",
+   "wasn't の後には動詞の原形 have をそのまま置けません。",
+   "aren't の後には動詞の原形 have をそのまま置けません。"
+  ],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-16"
+  }
+ },
+ {
+  "id": "eng-g2-0028",
+  "type": "order",
+  "kind": "normal",
+  "q": "語を並べかえなさい。",
+  "ja": "私はあなたに私の絵を見せます。",
+  "source": [
+   {
+    "title": "Meaning of show in English",
+    "edition": "確認日：2026-12-16",
+    "loc": "https://dictionary.cambridge.org/dictionary/english/show",
+    "supports": "show は人と物をこの順に目的語として取る",
+    "quote": "[ + two objects ] Let me show you this new book"
+   }
+  ],
+  "unit": "eng-g2",
+  "subject": "english",
+  "rev": 1,
+  "tags": [],
+  "words": [
+   "I",
+   "my",
+   "you",
+   "picture",
+   "show"
+  ],
+  "accept": [
+   [
+    "I",
+    "show",
+    "you",
+    "my",
+    "picture"
+   ]
+  ],
+  "why": "show の後に人、物の順に目的語を置けます。",
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-16"
+  }
+ },
+ {
+  "id": "eng-g2-0029",
+  "type": "choice",
+  "kind": "normal",
+  "q": "彼女は私たちにクッキーを1枚くれました。 She gave (　) a cookie.",
+  "answer": 2,
+  "source": [
+   {
+    "title": "Meaning of give in English",
+    "edition": "確認日：2026-12-16",
+    "loc": "https://dictionary.cambridge.org/dictionary/english/give",
+    "supports": "give は人と物をこの順に目的語として取る",
+    "quote": "[ + two objects ] She gave us a set of saucepans"
+   }
+  ],
+  "unit": "eng-g2",
+  "subject": "english",
+  "rev": 1,
+  "tags": [],
+  "choices": [
+   "we",
+   "its",
+   "us",
+   "she"
+  ],
+  "why": "gave の後に目的格の us を置き、その後に物を表す a cookie を続けます。",
+  "distractorNotes": [
+   "we は主格で、gave の目的語には使いません。",
+   "its は所有を表す語で、単独では gave の目的語になれません。",
+   "she は主格で、gave の目的語には使いません。"
+  ],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-16"
+  }
+ },
+ {
+  "id": "eng-g2-0030",
+  "type": "order",
+  "kind": "normal",
+  "q": "語を並べかえなさい。",
+  "ja": "私はあなたに秘密を話します。",
+  "source": [
+   {
+    "title": "Meaning of tell in English",
+    "edition": "確認日：2026-12-16",
+    "loc": "https://dictionary.cambridge.org/dictionary/english/tell",
+    "supports": "tell は人と話をこの順に目的語として取る",
+    "quote": "I'll tell you a story"
+   }
+  ],
+  "unit": "eng-g2",
+  "subject": "english",
+  "rev": 1,
+  "tags": [],
+  "words": [
+   "I",
+   "secret",
+   "you",
+   "tell",
+   "a"
+  ],
+  "accept": [
+   [
+    "I",
+    "tell",
+    "you",
+    "a",
+    "secret"
+   ]
+  ],
+  "why": "tell の後に相手、伝える内容の順に目的語を置けます。",
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-16"
+  }
+ },
+ {
+  "id": "eng-g2-0031",
+  "type": "choice",
+  "kind": "normal",
+  "q": "私たちはその鳥をスカイと呼びます。 We call (　) Sky.",
+  "source": [
+   {
+    "title": "Meaning of call in English",
+    "edition": "確認日：2026-12-16",
+    "loc": "https://dictionary.cambridge.org/dictionary/english/call",
+    "supports": "call は目的語の後にその呼び名を置く",
+    "quote": "[ T + obj + noun ] to give someone or something a name"
+   }
+  ],
+  "unit": "eng-g2",
+  "subject": "english",
+  "rev": 1,
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-16"
+  },
+  "choices": [
+   "he",
+   "it",
+   "we",
+   "they"
+  ],
+  "answer": 1,
+  "why": "call の後には目的語の it を置き、その後に呼び名を置きます。",
+  "distractorNotes": [
+   "he は主格なので、call の目的語には使えません。",
+   "we は主格なので、call の目的語には使えません。",
+   "they は主格なので、call の目的語には使えません。"
+  ]
+ },
+ {
+  "id": "eng-g2-0032",
+  "type": "choice",
+  "kind": "normal",
+  "q": "彼らはその船をブルーバードと名付けました。 They (　) their boat Bluebird.",
+  "source": [
+   {
+    "title": "Meaning of name in English",
+    "edition": "確認日：2026-12-16",
+    "loc": "https://dictionary.cambridge.org/dictionary/english/name",
+    "supports": "name は対象の後に付ける名前を置く",
+    "quote": "We named our dogs Shandy and Belle"
+   }
+  ],
+  "unit": "eng-g2",
+  "subject": "english",
+  "rev": 1,
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-16"
+  },
+  "choices": [
+   "named",
+   "arrived",
+   "happened",
+   "looked"
+  ],
+  "answer": 0,
+  "why": "named の後に対象とその名前を続けて、名前を付けたことを表します。",
+  "distractorNotes": [
+   "arrived はこの文のように目的語と呼び名を続けて使えません。",
+   "happened はこの文のように目的語と呼び名を続けて使えません。",
+   "look は、後ろに their boat Bluebird のような2つの名詞を続ける形をとりません。"
+  ]
+ },
+ {
+  "id": "eng-g2-0033",
+  "type": "order",
+  "kind": "normal",
+  "q": "語を並べかえなさい。",
+  "ja": "その知らせは私を幸せにします。",
+  "source": [
+   {
+    "title": "Make",
+    "edition": "確認日：2026-12-16",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/make",
+    "supports": "make は目的語と形容詞を取り、ある状態にすることを表す",
+    "quote": "Music makes [O] me [AC] happy"
+   }
+  ],
+  "unit": "eng-g2",
+  "subject": "english",
+  "rev": 1,
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-16"
+  },
+  "words": [
+   "happy",
+   "news",
+   "me",
+   "The",
+   "makes"
+  ],
+  "accept": [
+   [
+    "The",
+    "news",
+    "makes",
+    "me",
+    "happy"
+   ]
+  ],
+  "why": "make は目的語と形容詞を続け、目的語をその状態にすることを表します。"
+ },
+ {
+  "id": "eng-g2-0034",
+  "type": "choice",
+  "kind": "normal",
+  "q": "この川はあの川より長いです。 This river is (　) than that river.",
+  "source": [
+   {
+    "title": "Comparison: adjectives (bigger, biggest, more interesting)",
+    "edition": "確認日：2026-12-16",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/comparison-adjectives-bigger-biggest-more-interesting",
+    "supports": "1音節の形容詞の比較級には -er を用いる",
+    "quote": "To form the comparative, we use the - er suffix with adjectives of one syllable"
+   }
+  ],
+  "unit": "eng-g2",
+  "subject": "english",
+  "rev": 1,
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-16"
+  },
+  "choices": [
+   "short",
+   "longer",
+   "small",
+   "young"
+  ],
+  "answer": 1,
+  "why": "long の比較級 longer と than を使って、二つの川の長さを比べます。",
+  "distractorNotes": [
+   "short は原級で、この位置では than に続ける比較級になりません。",
+   "small は原級で、この位置では than に続ける比較級になりません。",
+   "young は原級で、この位置では than に続ける比較級になりません。"
+  ]
+ },
+ {
+  "id": "eng-g2-0035",
+  "type": "choice",
+  "kind": "normal",
+  "q": "この道は3本の中で最も短いです。 This road is the (　) of the three.",
+  "source": [
+   {
+    "title": "Comparison: adjectives (bigger, biggest, more interesting)",
+    "edition": "確認日：2026-12-16",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/comparison-adjectives-bigger-biggest-more-interesting",
+    "supports": "1音節の形容詞の最上級には -est を用いる",
+    "quote": "To form the superlative, we use the - est suffix with adjectives of one syllable"
+   }
+  ],
+  "unit": "eng-g2",
+  "subject": "english",
+  "rev": 1,
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-16"
+  },
+  "choices": [
+   "shorter",
+   "shortest",
+   "more short",
+   "most short"
+  ],
+  "answer": 1,
+  "why": "short は1音節の語なので、最上級は -est をつけて shortest にします。",
+  "distractorNotes": [
+   "この文では、shorter は「より短い」という意味で、「3本の中で最も短い」は表せません。",
+   "short は1音節の語なので、more ではなく -er をつけて比較級にします。",
+   "short は1音節の語なので、most ではなく -est をつけて最上級にします。"
+  ]
+ },
+ {
+  "id": "eng-g2-0036",
+  "type": "choice",
+  "kind": "normal",
+  "q": "音楽は美術より人気があります。サッカーはこの3つの中で最も人気があります。 Music is more popular than art. Soccer is the (　) popular of the three.",
+  "source": [
+   {
+    "title": "Comparison: adjectives (bigger, biggest, more interesting)",
+    "edition": "確認日：2026-12-16",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/comparison-adjectives-bigger-biggest-more-interesting",
+    "supports": "3音節以上の形容詞は more と most で比較級と最上級を作る",
+    "quote": "Adjectives of three or more syllables form the comparative with more/less and the superlative with most/least"
+   }
+  ],
+  "unit": "eng-g2",
+  "subject": "english",
+  "rev": 1,
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-16"
+  },
+  "choices": [
+   "soon",
+   "here",
+   "most",
+   "often"
+  ],
+  "answer": 2,
+  "why": "the most popular で popular の最上級を作り、最も人気があることを表します。",
+  "distractorNotes": [
+   "soon は popular の最上級を作りません。",
+   "here は popular の最上級を作りません。",
+   "often は popular の最上級を作りません。"
+  ]
+ },
+ {
+  "id": "eng-g2-0037",
+  "type": "choice",
+  "kind": "normal",
+  "q": "私の英語の点数は理科の点数より良いです。数学の点数はこの3つの中で最も良いです。 My English score is better than my science score. My math score is the (　) of the three.",
+  "source": [
+   {
+    "title": "Comparison: adjectives (bigger, biggest, more interesting)",
+    "edition": "確認日：2026-12-16",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/comparison-adjectives-bigger-biggest-more-interesting",
+    "supports": "good の比較級は better、最上級は best",
+    "quote": "good, better, best"
+   }
+  ],
+  "unit": "eng-g2",
+  "subject": "english",
+  "rev": 1,
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-16"
+  },
+  "choices": [
+   "best",
+   "better",
+   "goodest",
+   "gooder"
+  ],
+  "answer": 0,
+  "why": "good の最上級 best を the とともに使い、三つの点数の中で最も良いことを表します。",
+  "distractorNotes": [
+   "この文では、better は「より良い」という意味で、「3つの中で最も良い」は表せません。",
+   "good の最上級は、-est をつけた goodest ではなく、不規則に変化した best です。",
+   "good の比較級は、-er をつけた gooder ではなく、不規則に変化した better です。"
+  ]
+ },
+ {
+  "id": "eng-g2-0038",
+  "type": "order",
+  "kind": "normal",
+  "q": "語を並べかえなさい。",
+  "ja": "このかばんはあの箱ほど重くありません。",
+  "source": [
+   {
+    "title": "As … as",
+    "edition": "確認日：2026-12-16",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/as-as",
+    "supports": "not as ... as は同じ程度ではないことを表す",
+    "quote": "We use not as … as to make comparisons between things which aren’t equal"
+   }
+  ],
+  "unit": "eng-g2",
+  "subject": "english",
+  "rev": 1,
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-16"
+  },
+  "words": [
+   "box",
+   "is",
+   "heavy",
+   "This",
+   "as",
+   "bag",
+   "that",
+   "not",
+   "as"
+  ],
+  "accept": [
+   [
+    "This",
+    "bag",
+    "is",
+    "not",
+    "as",
+    "heavy",
+    "as",
+    "that",
+    "box"
+   ]
+  ],
+  "why": "not as heavy as を使って、比べる相手ほど重くないことを表します。"
+ },
+ {
+  "id": "eng-g2-0039",
+  "type": "choice",
+  "kind": "normal",
+  "q": "窓を開けましょうか、と申し出ます。 (　) I open the window?",
+  "source": [
+   {
+    "title": "Shall",
+    "edition": "確認日：2026-12-16",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/shall",
+    "supports": "Shall I は申し出に使う",
+    "quote": "We use shall I and shall we to make offers and suggestions"
+   }
+  ],
+  "unit": "eng-g2",
+  "subject": "english",
+  "rev": 1,
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-16"
+  },
+  "choices": [
+   "Are",
+   "Shall",
+   "Was",
+   "Have"
+  ],
+  "answer": 1,
+  "why": "Shall I と動詞の原形を使って、申し出を表します。",
+  "distractorNotes": [
+   "Are は主語 I と組み合わせず、後ろに動詞の原形をそのまま置けません。",
+   "Was の後には動詞の原形をそのまま置けません。",
+   "Have の後には動詞の原形をそのまま置けません。"
+  ]
+ },
+ {
+  "id": "eng-g2-0040",
+  "type": "choice",
+  "kind": "normal",
+  "q": "ドアを閉めていただけますか、と丁寧に頼みます。 (　) you close the door, please?",
+  "source": [
+   {
+    "title": "Can, could or may?",
+    "edition": "確認日：2026-12-16",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/can-could-or-may",
+    "supports": "Could you は丁寧な依頼に使う",
+    "quote": "Could is more polite than can"
+   }
+  ],
+  "unit": "eng-g2",
+  "subject": "english",
+  "rev": 1,
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2026-12-16"
+  },
+  "choices": [
+   "Could",
+   "Does",
+   "Were",
+   "Have"
+  ],
+  "answer": 0,
+  "why": "Could you と動詞の原形を使って、丁寧に依頼します。",
+  "distractorNotes": [
+   "Does は主語 you と組み合わせません。",
+   "Were の後には動詞の原形をそのまま置けません。",
+   "Have の後には動詞の原形をそのまま置けません。"
+  ]
+ }
+]
