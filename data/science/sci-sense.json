@@ -208,32 +208,32 @@
     "answer": 3,
     "source": [
       {
-        "title": "シラバス詳細",
-        "edition": "人間環境大学、2026年度",
-        "loc": "https://irweb.kawahara.ac.jp/uhe_syllabus/SyllabusDetail.aspx?jc=ERD0201&jn=2026",
-        "supports": "中枢神経系は脳と脊髄からなる。",
-        "quote": "中枢神経系には脳と脊髄があり、それぞれ頭蓋骨と脊椎によって保護されている。"
+        "title": "共同発表：免疫細胞の中枢神経系への侵入口と仕組みを世界で初めて解明－脳や脊髄系の病気の新たな予防、治療へ－",
+        "edition": "科学技術振興機構、2012年",
+        "loc": "https://www.jst.go.jp/pr/announce/20120203/index.html",
+        "supports": "脊椎動物の中枢神経系は脳と脊髄からなる。",
+        "quote": "脊椎動物の神経系は脳や脊髄からなる中枢神経系と、体性神経系および自律神経系からなる末梢神経系に分かれる。"
       },
       {
-        "title": "シラバス詳細",
-        "edition": "人間環境大学、2026年度",
-        "loc": "https://irweb.kawahara.ac.jp/uhe_syllabus/SyllabusDetail.aspx?jc=ERD0201&jn=2026",
-        "supports": "末梢神経系には体性神経と自律神経がある。",
-        "quote": "末梢神経系を機能的に分類すると、体性神経と自律神経に分けることができる。"
+        "title": "共同発表：免疫細胞の中枢神経系への侵入口と仕組みを世界で初めて解明－脳や脊髄系の病気の新たな予防、治療へ－",
+        "edition": "科学技術振興機構、2012年",
+        "loc": "https://www.jst.go.jp/pr/announce/20120203/index.html",
+        "supports": "末梢神経系は体性神経系と自律神経系からなる。",
+        "quote": "脊椎動物の神経系は脳や脊髄からなる中枢神経系と、体性神経系および自律神経系からなる末梢神経系に分かれる。"
       },
       {
-        "title": "シラバス詳細",
-        "edition": "人間環境大学、2026年度",
-        "loc": "https://irweb.kawahara.ac.jp/uhe_syllabus/SyllabusDetail.aspx?jc=ERD0201&jn=2026",
-        "supports": "感覚神経は末梢から中枢へ情報を運ぶ。",
-        "quote": "感覚神経は末梢から中枢へ情報を運ぶ求心性神経である。"
+        "title": "共同発表：免疫細胞の中枢神経系への侵入口と仕組みを世界で初めて解明－脳や脊髄系の病気の新たな予防、治療へ－",
+        "edition": "科学技術振興機構、2012年",
+        "loc": "https://www.jst.go.jp/pr/announce/20120203/index.html",
+        "supports": "感覚神経は感覚器や筋肉の受容器から脳へ信号を伝える。",
+        "quote": "体性神経系のうちの、感覚器や筋肉の受容器から脳に信号を伝える求心性の神経。"
       },
       {
-        "title": "シラバス詳細",
-        "edition": "人間環境大学、2026年度",
-        "loc": "https://irweb.kawahara.ac.jp/uhe_syllabus/SyllabusDetail.aspx?jc=ERD0201&jn=2026",
-        "supports": "反射では中枢から効果器へ運動神経を通って信号が伝わる。",
-        "quote": "運動神経は、中枢から末梢に情報を運ぶ遠心性神経である。"
+        "title": "【記者会見】ヒトｉＰＳ細胞から運動神経の束を作製 ～ ＡＬＳ（筋萎縮性側索硬化症）治療に光 ～",
+        "edition": "東京大学生産技術研究所、2017年",
+        "loc": "https://www.iis.u-tokyo.ac.jp/ja/news/2794/",
+        "supports": "運動神経は脊髄から筋肉へ指令を伝える。",
+        "quote": "筋肉を動かす指令を脊髄から筋肉へと伝える運動神経は、束状に集まって機能しています。"
       }
     ],
     "subject": "science",
@@ -247,7 +247,7 @@
     ],
     "why": "中枢神経は、脳とせきずいからなる。",
     "distractorNotes": [
-      "末梢神経は中枢神経から枝分かれする神経である。",
+      "末梢神経は中枢神経と体の各部を結ぶ神経である。",
       "感覚神経は末梢から中枢へ情報を運ぶ。",
       "運動神経は中枢から末梢へ情報を運ぶ。"
     ],
@@ -265,11 +265,11 @@
     "answer": 1,
     "source": [
       {
-        "title": "シラバス詳細",
-        "edition": "人間環境大学、2026年度",
-        "loc": "https://irweb.kawahara.ac.jp/uhe_syllabus/SyllabusDetail.aspx?jc=ERD0201&jn=2026",
-        "supports": "反射では中枢から効果器へ運動神経を通って信号が伝わる。",
-        "quote": "運動神経は、中枢から末梢に情報を運ぶ遠心性神経である。"
+        "title": "【記者会見】ヒトｉＰＳ細胞から運動神経の束を作製 ～ ＡＬＳ（筋萎縮性側索硬化症）治療に光 ～",
+        "edition": "東京大学生産技術研究所、2017年",
+        "loc": "https://www.iis.u-tokyo.ac.jp/ja/news/2794/",
+        "supports": "運動神経は脊髄から筋肉へ指令を伝える。",
+        "quote": "筋肉を動かす指令を脊髄から筋肉へと伝える運動神経は、束状に集まって機能しています。"
       },
       {
         "title": "網膜剥離",
@@ -279,18 +279,18 @@
         "quote": "このとき網膜で感じとられた光の刺激が視神経を通って脳に伝えられ、「見える」と認識されます。"
       },
       {
-        "title": "シラバス詳細",
-        "edition": "人間環境大学、2026年度",
-        "loc": "https://irweb.kawahara.ac.jp/uhe_syllabus/SyllabusDetail.aspx?jc=ERD0201&jn=2026",
-        "supports": "感覚神経は末梢から中枢へ情報を運ぶ。",
-        "quote": "感覚神経は末梢から中枢へ情報を運ぶ求心性神経である。"
+        "title": "共同発表：免疫細胞の中枢神経系への侵入口と仕組みを世界で初めて解明－脳や脊髄系の病気の新たな予防、治療へ－",
+        "edition": "科学技術振興機構、2012年",
+        "loc": "https://www.jst.go.jp/pr/announce/20120203/index.html",
+        "supports": "感覚神経は感覚器や筋肉の受容器から脳へ信号を伝える。",
+        "quote": "体性神経系のうちの、感覚器や筋肉の受容器から脳に信号を伝える求心性の神経。"
       },
       {
-        "title": "シラバス詳細",
-        "edition": "人間環境大学、2026年度",
-        "loc": "https://irweb.kawahara.ac.jp/uhe_syllabus/SyllabusDetail.aspx?jc=ERD0201&jn=2026",
-        "supports": "交感神経は自律神経の一つである。",
-        "quote": "自律神経は交感神経と副交感神経からなり、内臓機能を調節している。"
+        "title": "共同発表：免疫細胞の中枢神経系への侵入口と仕組みを世界で初めて解明－脳や脊髄系の病気の新たな予防、治療へ－",
+        "edition": "科学技術振興機構、2012年",
+        "loc": "https://www.jst.go.jp/pr/announce/20120203/index.html",
+        "supports": "自律神経系には交感神経と副交感神経がある。",
+        "quote": "内臓や血管などを自動的に制御する自律神経系には交感神経と副交感神経がある。"
       }
     ],
     "subject": "science",
@@ -311,6 +311,665 @@
     "checked": {
       "by": "Claude・Codex独立2系統＋出典全件照合",
       "date": "2026-12-09"
+    }
+  },
+  {
+    "id": "sci-bio-0307",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-sense",
+    "q": "ヒトの眼球の奥で受け取った光の情報を脳へ伝える通り道を何というか。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "網膜剥離",
+        "edition": "東邦大学、発行年不明",
+        "loc": "https://www.lab.toho-u.ac.jp/med/sakura/ophthalmology/patient/disease/detached_retinas.html",
+        "supports": "網膜で受けた光の刺激は視神経を通って脳へ伝わる。",
+        "quote": "このとき網膜で感じとられた光の刺激が視神経を通って脳に伝えられ、「見える」と認識されます。"
+      },
+      {
+        "title": "【記者会見】ヒトｉＰＳ細胞から運動神経の束を作製 ～ ＡＬＳ（筋萎縮性側索硬化症）治療に光 ～",
+        "edition": "東京大学生産技術研究所、2017年",
+        "loc": "https://www.iis.u-tokyo.ac.jp/ja/news/2794/",
+        "quote": "筋肉を動かす指令を脊髄から筋肉へと伝える運動神経は、束状に集まって機能しています。",
+        "supports": "運動神経は筋肉を動かす指令を伝える。"
+      },
+      {
+        "title": "聴神経腫瘍",
+        "edition": "聖マリアンナ医科大学横浜市西部病院、発行年不明",
+        "loc": "https://seibu.marianna-u.ac.jp/medical/cases/10526/",
+        "quote": "聴神経は1つの蝸牛神経（聴覚を担当）と上下あわせて2つの前庭神経（平衡感覚を担当）を併せた総称です。",
+        "supports": "聴神経には聴覚を担当する蝸牛神経が含まれる。"
+      },
+      {
+        "title": "においを感じる仕組み／においの異常と病気",
+        "edition": "横浜市医師会、2024年",
+        "loc": "https://www.yokohama.kanagawa.med.or.jp/radio/2024/OA_0509-0516.html",
+        "supports": "ヒトの鼻の嗅神経は、においの刺激を脳へ伝える。",
+        "quote": "嗅神経は人間の鼻の中に1千万ほどありますが、受容体と結合することが刺激となり、いくつかの中継地点を経由して脳に伝わります。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "運動神経",
+      "聴神経",
+      "視神経",
+      "嗅神経"
+    ],
+    "why": "眼球で受けた光の刺激は、視神経を通って脳に伝わる。",
+    "distractorNotes": [
+      "筋肉を動かす信号を伝える神経と取り違えている。",
+      "耳から音の情報を伝える神経と取り違えている。",
+      "鼻からにおいの情報を伝える神経と取り違えている。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "id": "sci-bio-0308",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-sense",
+    "q": "目や耳で、それぞれ光や音の刺激を受け取っているのは何か。",
+    "answer": 0,
+    "source": [
+      {
+        "title": "感覚細胞工学",
+        "edition": "山形大学、2025年度",
+        "loc": "https://www.yamagata-u.ac.jp/gakumu/syllabus/2025/html/05_53752.html",
+        "supports": "感覚細胞は刺激を受けて電気的応答に変換する。",
+        "quote": "感覚細胞が受けた刺激をどのように電気的応答へと変換するのか"
+      },
+      {
+        "title": "研究内容紹介",
+        "edition": "福井大学医学部、発行年不明",
+        "loc": "https://www.med.u-fukui.ac.jp/laboratory/molecular-neuroscience/researches/",
+        "quote": "神経細胞における電気信号の発生・伝導や、筋細胞の収縮",
+        "supports": "神経細胞は電気信号を伝え、筋細胞は収縮する。"
+      },
+      {
+        "title": "細胞の集団が細胞間の張力を介してコミュニケーションし、運動する仕組みを解明",
+        "edition": "九州大学、2018年",
+        "loc": "https://www.kyushu-u.ac.jp/ja/researches/view/252/",
+        "quote": "上皮細胞という細胞同士が密に接着し、体の表面を覆う",
+        "supports": "上皮細胞は体の表面をおおう。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "感覚細胞",
+      "神経細胞",
+      "筋肉細胞",
+      "上皮細胞"
+    ],
+    "why": "感覚細胞は、光や音などの刺激を受け取る。",
+    "distractorNotes": [
+      "信号を伝えるはたらきの細胞と取り違えている。",
+      "収縮して体を動かす細胞と取り違えている。",
+      "体の表面などをおおう細胞と取り違えている。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "id": "sci-bio-0309",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-sense",
+    "q": "ヒトが空気中のにおい物質を受け取る感覚器官はどこか。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "動物生理学",
+        "edition": "北海道大学、発行年不明",
+        "loc": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/dct/aphy-j.html",
+        "supports": "鼻は揮発性物質を受け取る。",
+        "quote": "臭覚器 (鼻): 化学的刺激(揮発性物質)"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "目",
+      "耳",
+      "鼻",
+      "舌"
+    ],
+    "why": "鼻は空気中のにおい物質を受け取る感覚器官である。",
+    "distractorNotes": [
+      "光を受け取る器官と取り違えている。",
+      "音を受け取る器官と取り違えている。",
+      "味を受け取る器官と取り違えている。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "id": "sci-bio-0310",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-sense",
+    "q": "ヒトがまわりの音を聞くとき、音を伝えて耳に届くものは、ふつう何か。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "録音した自分の声はどうして変に聞こえる？→米村美紀｜素朴な疑問vs東大",
+        "edition": "東京大学、発行年不明",
+        "loc": "https://www.u-tokyo.ac.jp/focus/ja/features/z1304_00200.html",
+        "supports": "外部の音は空気の振動として耳へ届く。",
+        "quote": "私たちが聞いている他人の声や音楽、騒音など、あらゆる外部の音は空気の振動として耳へ届きます。"
+      },
+      {
+        "title": "動物生理学",
+        "edition": "北海道大学、発行年不明",
+        "loc": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/dct/aphy-j.html",
+        "quote": "味覚器 (舌): 化学的刺激(水溶性物質)",
+        "supports": "舌は水溶性物質、鼻は揮発性物質、目は光を受け取る。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "光の波動",
+      "空気の振動",
+      "におい物質",
+      "味の物質"
+    ],
+    "why": "外部の音は空気の振動として耳に届く。",
+    "distractorNotes": [
+      "目が受け取る光の刺激と取り違えている。",
+      "鼻が受け取るにおいの刺激と取り違えている。",
+      "舌が受け取る味の刺激と取り違えている。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "id": "sci-bio-0311",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-sense",
+    "q": "ヒトの全身の表面をおおい、温かさや冷たさなどの刺激を受け取る感覚器官はどこか。",
+    "answer": 3,
+    "source": [
+      {
+        "title": "動物生理学",
+        "edition": "北海道大学、発行年不明",
+        "loc": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/dct/aphy-j.html",
+        "supports": "皮膚感覚には温かさと冷たさが含まれる。",
+        "quote": "皮膚感覚: 機械的刺激(圧)、侵害刺激、電磁的刺激(熱) [触、圧、温、冷、痛]"
+      },
+      {
+        "title": "はじめに",
+        "edition": "九州大学病院、発行年不明",
+        "loc": "https://www.gan.med.kyushu-u.ac.jp/result/skin_cancer/",
+        "quote": "全身を覆っている皮膚や粘膜のすべての部位から発生します。",
+        "supports": "皮膚は全身をおおう。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "舌",
+      "耳",
+      "鼻",
+      "皮膚"
+    ],
+    "why": "皮膚は温かさや冷たさなどの刺激を受け取る感覚器官である。",
+    "distractorNotes": [
+      "味を受け取る器官と取り違えている。",
+      "音を受け取る器官と取り違えている。",
+      "においを受け取る器官と取り違えている。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "id": "sci-bio-0312",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-sense",
+    "q": "ヒトの眼球で、ひとみの大きさを変えて入る光の量を調節する膜状の部分は何か。",
+    "answer": 3,
+    "source": [
+      {
+        "title": "瞳孔の開け閉めをしており、カメラに例えると絞りにあたる部分の眼の部位がどこか知りたい。",
+        "edition": "国立国会図書館レファレンス協同データベース、発行年不明",
+        "loc": "https://crd.ndl.go.jp/reference/entry/reference/show?asc=desc&dtltbs=1&fi=6_0&id=1000308541&ldtl=1&mcmd=25&ndc1=496&ndc_lk=1&page=ref_view&st=update&type=reference",
+        "supports": "虹彩は中央の穴の大きさを変え、眼球内に入る光量を調節する。",
+        "quote": "ぶどう膜最前部にある膜状組織で、中央に瞳孔pupilがある。瞳孔の大きさを変えることにより眼球内に入る光量が調節される。"
+      },
+      {
+        "title": "網膜剥離",
+        "edition": "東邦大学、発行年不明",
+        "loc": "https://www.lab.toho-u.ac.jp/med/sakura/ophthalmology/patient/disease/detached_retinas.html",
+        "quote": "水晶体で屈折されたあと、硝子体を通り、網膜に到達します。このとき網膜で感じとられた光の刺激が視神経を通って脳に伝えられ、「見える」と認識されます。",
+        "supports": "水晶体は光を屈折させ、網膜は光の刺激を受け取る。"
+      },
+      {
+        "title": "角膜とは",
+        "edition": "産業医科大学病院、発行年不明",
+        "loc": "https://www.uoeh-u.ac.jp/hospital/hpinfo/eyebkinfo/kakumaku.html",
+        "quote": "角膜とは、眼球最前部の透明な無血管組織で、いわゆる“黒目”の部分を被っています。",
+        "supports": "角膜は眼球の前面にある透明な部分である。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "もうまく",
+      "水晶体",
+      "角膜",
+      "こうさい"
+    ],
+    "why": "こうさいは中央の穴の大きさを変え、入る光の量を調節する。",
+    "distractorNotes": [
+      "光の刺激を受け取る部分と取り違えている。",
+      "光を屈折させる部分と取り違えている。",
+      "眼球の前面をおおう透明な部分と取り違えている。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "id": "sci-bio-0313",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-sense",
+    "q": "ヒトのまわりが暗い状態から明るい状態に変わると、ひとみの大きさは反射によってどのように変わるか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "瞳孔の開け閉めをしており、カメラに例えると絞りにあたる部分の眼の部位がどこか知りたい。",
+        "edition": "国立国会図書館レファレンス協同データベース、発行年不明",
+        "loc": "https://crd.ndl.go.jp/reference/entry/reference/show?asc=desc&dtltbs=1&fi=6_0&id=1000308541&ldtl=1&mcmd=25&ndc1=496&ndc_lk=1&page=ref_view&st=update&type=reference",
+        "supports": "瞳孔は明るいと縮む。",
+        "quote": "中央の開口部分が瞳孔で、暗いと広がり、明るいと縮む絞りの役割をしています。"
+      },
+      {
+        "title": "対光反射",
+        "edition": "群馬大学、2004年",
+        "loc": "https://anatomy.med.gunma-u.ac.jp/2004/06/post_53/",
+        "supports": "眼に光を当てると瞳孔が小さくなる反射を対光反射という。",
+        "quote": "眼に光を当てると瞳孔が小さくなる。対光反射という。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "大きくなる",
+      "小さくなる",
+      "変わらない",
+      "見えなくなる"
+    ],
+    "why": "まわりが暗い状態から明るくなると、反射によってひとみは小さくなる。",
+    "distractorNotes": [
+      "明るい状態から暗くなったときの変化と取り違えている。",
+      "暗い状態から明るくなると、ひとみの大きさは変わる。",
+      "ひとみは小さくなるが、見えなくなるわけではない。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "id": "sci-bio-0314",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-sense",
+    "q": "ヒトの聴覚器官の奥にあり、音の振動を受け取る細胞がある、かたつむりの殻に似た形の部分を何というか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "難聴など耳鼻科領域",
+        "edition": "神戸大学、発行年不明",
+        "loc": "https://www.med.kobe-u.ac.jp/cmv/hearing-loss.html",
+        "supports": "蝸牛（うずまき管）にある有毛細胞が振動によって刺激される。",
+        "quote": "耳小骨から伝わった振動により蝸牛のリンパ液に波動がおこり、蝸牛にある有毛細胞を刺激する"
+      },
+      {
+        "title": "糖脂質「ガングリオシド」が聴覚機能に必要不可欠であることを発見",
+        "edition": "科学技術振興機構、2009年",
+        "loc": "https://www.jst.go.jp/pr/announce/20090519/index.html",
+        "supports": "蝸牛はカタツムリに似た形で、うずまき管と呼ばれる。",
+        "quote": "哺乳類では動物のカタツムリに似た巻貝状の形態をしているため、中学・高校の生物ではうずまき管と呼ばれている。"
+      },
+      {
+        "title": "平衡感覚",
+        "edition": "近畿大学医学部、発行年不明",
+        "loc": "https://www.med.kindai.ac.jp/anato2/link159.html",
+        "quote": "半規管･･･頭部の回転運動",
+        "supports": "半規管は頭部の回転運動を感じる。"
+      },
+      {
+        "title": "難聴など耳鼻科領域",
+        "edition": "神戸大学、発行年不明",
+        "loc": "https://www.med.kobe-u.ac.jp/cmv/hearing-loss.html",
+        "supports": "外耳道は音を鼓膜へ伝える通り道である。",
+        "quote": "耳介で音を集め、外耳道から音を伝えて鼓膜を振動させます。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "半規管",
+      "うずまき管",
+      "耳小骨",
+      "外耳道"
+    ],
+    "why": "うずまき管には、音の振動によって刺激される細胞がある。",
+    "distractorNotes": [
+      "体の回転を感じる部分と取り違えている。",
+      "鼓膜の振動を奥へ伝える小さな骨と取り違えている。",
+      "耳の入り口から鼓膜までの通り道と取り違えている。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "id": "sci-bio-0315",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-sense",
+    "q": "ヒトで刺激を受け取る器官から中枢へ信号を伝える通り道を何というか。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "共同発表：免疫細胞の中枢神経系への侵入口と仕組みを世界で初めて解明－脳や脊髄系の病気の新たな予防、治療へ－",
+        "edition": "科学技術振興機構、2012年",
+        "loc": "https://www.jst.go.jp/pr/announce/20120203/index.html",
+        "supports": "感覚神経は感覚器から脳に信号を伝える。",
+        "quote": "体性神経系のうちの、感覚器や筋肉の受容器から脳に信号を伝える求心性の神経。"
+      },
+      {
+        "title": "【記者会見】ヒトｉＰＳ細胞から運動神経の束を作製 ～ ＡＬＳ（筋萎縮性側索硬化症）治療に光 ～",
+        "edition": "東京大学生産技術研究所、2017年",
+        "loc": "https://www.iis.u-tokyo.ac.jp/ja/news/2794/",
+        "quote": "筋肉を動かす指令を脊髄から筋肉へと伝える運動神経は、束状に集まって機能しています。",
+        "supports": "運動神経は筋肉を動かす指令を伝える。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "運動神経",
+      "自律神経",
+      "感覚神経",
+      "中枢神経"
+    ],
+    "why": "感覚神経は、刺激を受け取る器官から中枢へ信号を伝える。",
+    "distractorNotes": [
+      "中枢から筋肉へ指令を伝える神経と取り違えている。",
+      "内臓などのはたらきを調節する神経と取り違えている。",
+      "脳やせきずいからなる部分と取り違えている。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "id": "sci-bio-0316",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-sense",
+    "q": "ヒトで中枢と体の各部を結び、刺激の信号などを伝える通り道をまとめて何というか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "共同発表：免疫細胞の中枢神経系への侵入口と仕組みを世界で初めて解明－脳や脊髄系の病気の新たな予防、治療へ－",
+        "edition": "科学技術振興機構、2012年",
+        "loc": "https://www.jst.go.jp/pr/announce/20120203/index.html",
+        "supports": "末梢神経系は体の各部と中枢神経系の間で刺激を伝達する。",
+        "quote": "末梢神経系は神経節と神経繊維からなり、体の各部と中枢神経系の間で神経刺激を伝達する役割を果たす。"
+      },
+      {
+        "title": "人体構造学教室",
+        "edition": "信州大学医学部、発行年不明",
+        "loc": "https://www.shinshu-u.ac.jp/faculty/medicine/chair/i-2kaibo/subpage1.html",
+        "quote": "末梢神経（脳神経・脊髄神経）や中枢神経（脳・脊髄）",
+        "supports": "脳神経と脊髄神経は末梢神経に含まれる。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "中枢神経",
+      "末しょう神経",
+      "脳神経",
+      "せきずい神経"
+    ],
+    "why": "末しょう神経は、中枢と体の各部の間で信号を伝える。",
+    "distractorNotes": [
+      "脳とせきずいをまとめた部分と取り違えている。",
+      "末しょう神経の一部である脳神経だけを指している。",
+      "末しょう神経の一部であるせきずい神経だけを指している。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "id": "sci-bio-0317",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-sense",
+    "q": "ヒトの味を感じる器官は、食べ物に含まれるどのような状態のものを刺激として受け取るか。",
+    "answer": 0,
+    "source": [
+      {
+        "title": "動物生理学",
+        "edition": "北海道大学、発行年不明",
+        "loc": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/dct/aphy-j.html",
+        "supports": "味覚器は水溶性物質による刺激を受け取る。",
+        "quote": "味覚器 (舌): 化学的刺激(水溶性物質)"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "水にとけた物質",
+      "空気を伝わる音",
+      "光として進む波",
+      "皮膚に加わる力"
+    ],
+    "why": "味を感じる器官は、水にとけた物質を刺激として受け取る。",
+    "distractorNotes": [
+      "耳が受け取る音の刺激と取り違えている。",
+      "目が受け取る光の刺激と取り違えている。",
+      "皮膚が受け取る圧力の刺激と取り違えている。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "id": "sci-bio-0318",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-sense",
+    "q": "ヒトの眼球に急に風が当たったとき、意思と関係なく、まぶたを閉じてすぐ開く動きを何というか。",
+    "answer": 3,
+    "source": [
+      {
+        "title": "「模様」と「まばたき」の不思議　生命システムの謎にせまる",
+        "edition": "大阪大学、2014年",
+        "loc": "https://www.osaka-u.ac.jp/ja/news/storyz/storyz_research/201412_sentanjin",
+        "supports": "まばたきには風などの刺激によって起こる反射性のものがある。",
+        "quote": "まばたきには、音や光、風などの刺激をきっかけに起こる反射性瞬目"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "あくび",
+      "しゃっくり",
+      "くしゃみ",
+      "まばたき"
+    ],
+    "why": "風などの刺激で起こる、まぶたを閉じて開く反応はまばたきである。",
+    "distractorNotes": [
+      "あくびは、まぶたを閉じて開く動きの名前ではない。",
+      "しゃっくりは、まぶたを閉じて開く動きの名前ではない。",
+      "くしゃみは、まぶたを閉じて開く動きの名前ではない。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "id": "sci-bio-0319",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-sense",
+    "q": "ヒトが手を軽く押されたことに気づいてから自分の意思で握り返すとき、刺激を受け取ってから手が動くまでに、信号が伝わる順序はどれか。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "共同発表：免疫細胞の中枢神経系への侵入口と仕組みを世界で初めて解明－脳や脊髄系の病気の新たな予防、治療へ－",
+        "edition": "科学技術振興機構、2012年",
+        "loc": "https://www.jst.go.jp/pr/announce/20120203/index.html",
+        "supports": "感覚神経は感覚器から脳に信号を伝える。",
+        "quote": "体性神経系のうちの、感覚器や筋肉の受容器から脳に信号を伝える求心性の神経。"
+      },
+      {
+        "title": "脊髄損傷のリハビリテーション",
+        "edition": "慶應義塾大学病院、発行年不明",
+        "loc": "https://kompas.hosp.keio.ac.jp/disease/000159/",
+        "supports": "脊髄は末梢と脳の間の信号を中継する。",
+        "quote": "脳からの指令を手や足などの末梢に伝えたり、反対に末梢からの信号を脳へ伝える役割を果たしています。"
+      },
+      {
+        "title": "【記者会見】ヒトｉＰＳ細胞から運動神経の束を作製 ～ ＡＬＳ（筋萎縮性側索硬化症）治療に光 ～",
+        "edition": "東京大学生産技術研究所、2017年",
+        "loc": "https://www.iis.u-tokyo.ac.jp/ja/news/2794/",
+        "supports": "運動神経は脊髄から筋肉へ指令を伝える。",
+        "quote": "筋肉を動かす指令を脊髄から筋肉へと伝える運動神経は、束状に集まって機能しています。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "感覚器官→運動神経→せきずい→脳→せきずい→感覚神経→筋肉",
+      "感覚器官→感覚神経→脳→せきずい→脳→運動神経→筋肉",
+      "感覚器官→感覚神経→せきずい→脳→せきずい→運動神経→筋肉",
+      "感覚器官→感覚神経→せきずい→運動神経→せきずい→脳→筋肉"
+    ],
+    "why": "感覚器官→感覚神経→せきずい→脳→せきずい→運動神経→筋肉の順に伝わる。",
+    "distractorNotes": [
+      "感覚神経と運動神経の役割を逆にしている。",
+      "手からの信号は、脳に届く前にせきずいを通る。",
+      "自分の意思で動くときは、脳からの指令が筋肉へ伝わる。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "id": "sci-bio-0320",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-sense",
+    "q": "ある合図を受けてボタンを押すまでの時間を3回測ると、0.10秒、0.14秒、0.21秒だった。3回の平均は何秒か。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "臨床試験登録情報の閲覧（科学的試験名：大学硬式野球選手における方向別全身反応時間を用いた初動動作の評価）",
+        "edition": "UMIN臨床試験登録、発行年不明",
+        "loc": "https://center6.umin.ac.jp/cgi-open-bin/icdr/ctr_view.cgi?recptno=R000070772",
+        "supports": "反応時間を複数回測り平均値を求める。自作値の計算は (0.10＋0.14＋0.21)÷3＝0.15秒。",
+        "quote": "各方向につき5回測定し、最大値および最小値を除く3回の平均値を代表値として用いる。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "0.14秒",
+      "0.15秒",
+      "0.16秒",
+      "0.45秒"
+    ],
+    "why": "3回の平均は、（0.10＋0.14＋0.21）÷3＝0.15秒である。",
+    "distractorNotes": [
+      "3回の値の合計を3で割らず、真ん中の値を選んでいる。",
+      "合計0.45秒を3で割る計算を誤っている。",
+      "3回の値を足した後、3で割っていない。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "id": "sci-bio-0321",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-sense",
+    "q": "ある合図を受けて動き始めるまでの時間を測ると、Aさんは0.19秒、Bさんは0.23秒だった。BさんはAさんより何秒長いか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "大学硬式野球選手における方向別全身反応時間を用いた初動動作の評価",
+        "edition": "UMIN臨床試験登録、発行年不明",
+        "loc": "https://center6.umin.ac.jp/cgi-open-bin/icdr/ctr_view.cgi?recptno=R000070772",
+        "supports": "反応時間は測定できる。自作値の差は 0.23－0.19＝0.04秒。",
+        "quote": "各方向につき5回測定し、最大値および最小値を除く3回の平均値を代表値として用いる。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "0.02秒",
+      "0.04秒",
+      "0.06秒",
+      "0.42秒"
+    ],
+    "why": "差は0.23－0.19＝0.04秒である。",
+    "distractorNotes": [
+      "0.23から0.19を引くとき、小数の引き算を誤っている。",
+      "0.23から0.19を引くとき、くり下がりを誤っている。",
+      "2人の時間を引かずに足している。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-17"
     }
   }
 ]

@@ -221,5 +221,552 @@
       "by": "Claude・Codex独立2系統＋出典全件照合",
       "date": "2026-12-09"
     }
+  },
+  {
+    "id": "sci-press-0007",
+    "unit": "sci-press",
+    "type": "choice",
+    "kind": "normal",
+    "q": "水平な台の上の物体が面積0.04 m²で台に接し、台に垂直にはたらく力が12 Nである。力が一様にはたらくとき、台が受ける圧力は何Paか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "圧力とは",
+        "edition": "日本電気計器検定所、2025年",
+        "loc": "https://www.jemic.go.jp/kousei/technicalcolumn-2025.10.html",
+        "quote": "圧力とは、「単位面積に作用する力の大きさ」",
+        "supports": "12÷0.04＝300 Pa。検算：300×0.04＝12 N。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "120",
+      "300",
+      "600",
+      "900"
+    ],
+    "why": "圧力は力を面積で割るので、12÷0.04＝300 Paである。",
+    "distractorNotes": [
+      "面積を0.1 m²として割ると120 Paになる。",
+      "面積を0.02 m²として割ると600 Paになる。",
+      "面積を約0.0133 m²として割ると約900 Paになる。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "id": "sci-press-0008",
+    "unit": "sci-press",
+    "type": "choice",
+    "kind": "normal",
+    "q": "水平な台の上の物体が台に0.02 m²の面で接し、台に垂直にはたらく力が面全体に一様にかかっている。台の受ける圧力が400 Paのとき、力は何Nか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "圧力とは",
+        "edition": "日本電気計器検定所、2025年",
+        "loc": "https://www.jemic.go.jp/kousei/technicalcolumn-2025.10.html",
+        "quote": "圧力とは、「単位面積に作用する力の大きさ」",
+        "supports": "力＝圧力×面積＝400×0.02＝8 N。検算：8÷0.02＝400 Pa。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "4 N",
+      "8 N",
+      "12 N",
+      "16 N"
+    ],
+    "why": "力は圧力に面積をかけるので、400×0.02＝8 Nである。",
+    "distractorNotes": [
+      "面積を0.01 m²としてかけると4 Nになる。",
+      "面積を0.03 m²としてかけると12 Nになる。",
+      "面積を0.04 m²としてかけると16 Nになる。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "id": "sci-press-0009",
+    "unit": "sci-press",
+    "type": "choice",
+    "kind": "normal",
+    "q": "面に垂直にはたらく力が15 Nで、面全体に一様にはたらくとき、圧力を500 Paにするには面積を何m²にすればよいか。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "圧力とは",
+        "edition": "日本電気計器検定所、2025年",
+        "loc": "https://www.jemic.go.jp/kousei/technicalcolumn-2025.10.html",
+        "quote": "圧力とは、「単位面積に作用する力の大きさ」",
+        "supports": "面積＝力÷圧力＝15÷500＝0.03 m²。検算：15÷0.03＝500 Pa。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "0.003",
+      "0.006",
+      "0.03",
+      "0.06"
+    ],
+    "why": "面積は力を圧力で割るので、15÷500＝0.03 m²である。",
+    "distractorNotes": [
+      "15÷500の小数点を1けた左にずらしている。",
+      "力を3 Nとして500で割ると0.006 m²になる。",
+      "力を30 Nとして500で割ると0.06 m²になる。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "id": "sci-press-0010",
+    "unit": "sci-press",
+    "type": "choice",
+    "kind": "normal",
+    "q": "水平な台に物体を置く。接する面積を変えず、台に垂直にはたらく力を6 Nから24 Nに変えると、台が受ける圧力はもとの何倍か。力は一様にはたらく。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "圧力とは",
+        "edition": "日本電気計器検定所、2025年",
+        "loc": "https://www.jemic.go.jp/kousei/technicalcolumn-2025.10.html",
+        "quote": "圧力とは、「単位面積に作用する力の大きさ」",
+        "supports": "圧力＝力÷面積。力は24÷6＝4倍なので、面積が同じなら圧力も4倍。検算：6×4＝24 N。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "2倍",
+      "3倍",
+      "4倍",
+      "6倍"
+    ],
+    "why": "面積が同じなら、力が24÷6＝4倍になると圧力も4倍になる。",
+    "distractorNotes": [
+      "力の変化を2倍と取り違えている。",
+      "24÷6の計算を誤っている。",
+      "6 Nを倍率と取り違えている。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "id": "sci-press-0011",
+    "unit": "sci-press",
+    "type": "choice",
+    "kind": "normal",
+    "q": "同じ人が雪の上に立つ。雪と接する面の合計が広い板を履くと、普通のくつで立つ場合に比べ、雪が受ける圧力はどうなるか。雪の面に垂直にはたらく力の大きさは同じで、一様にはたらく。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "圧力とは",
+        "edition": "日本電気計器検定所、2025年",
+        "loc": "https://www.jemic.go.jp/kousei/technicalcolumn-2025.10.html",
+        "quote": "圧力とは、「単位面積に作用する力の大きさ」",
+        "supports": "同じ力なら接する面積が大きいほど圧力は小さい。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "大きくなる",
+      "変わらない",
+      "小さくなる",
+      "0になる"
+    ],
+    "why": "同じ力なら、接する面積が広いほど圧力は小さくなる。",
+    "distractorNotes": [
+      "面積が広いと圧力も大きくなると取り違えている。",
+      "面積が変わっても圧力は変化しないと考えている。",
+      "力がはたらいているので、圧力は0にならない。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "id": "sci-press-0012",
+    "unit": "sci-press",
+    "type": "choice",
+    "kind": "normal",
+    "q": "画びょうを押すとき、紙にふれる先端の面積は、指がふれる面積より小さい。両方に等しい力が垂直にはたらくとき、紙が受ける圧力は、指が受ける圧力と比べてどうか。",
+    "answer": 0,
+    "source": [
+      {
+        "title": "圧力とは",
+        "edition": "日本電気計器検定所、2025年",
+        "loc": "https://www.jemic.go.jp/kousei/technicalcolumn-2025.10.html",
+        "quote": "圧力とは、「単位面積に作用する力の大きさ」",
+        "supports": "同じ力なら面積が小さいほど圧力は大きい。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "大きい",
+      "同じだ",
+      "小さい",
+      "0になる"
+    ],
+    "why": "同じ力なら、面積が小さい先端の方が圧力は大きい。",
+    "distractorNotes": [
+      "面積が違っても圧力は同じと考えている。",
+      "面積が小さいほど圧力も小さいと考えている。",
+      "力がはたらいているので、圧力は0にならない。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "id": "sci-press-0013",
+    "unit": "sci-press",
+    "type": "choice",
+    "kind": "normal",
+    "q": "標準的な大気の圧力を1気圧とすると、およそ何hPaか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "高圧の世界",
+        "edition": "熊本大学理学部、発行年不明",
+        "loc": "https://www.sci.kumamoto-u.ac.jp/pure_science/vol13/p03.html",
+        "quote": "1013hPaが1気圧とされている。",
+        "supports": "1気圧は約1013 hPa。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "980",
+      "1013",
+      "1201",
+      "1512"
+    ],
+    "why": "1気圧は約1013 hPaである。",
+    "distractorNotes": [
+      "1気圧の値を約980 hPaと覚え違えている。",
+      "1気圧の値を約1201 hPaと覚え違えている。",
+      "1気圧の値を約1512 hPaと覚え違えている。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "id": "sci-press-0014",
+    "unit": "sci-press",
+    "type": "choice",
+    "kind": "normal",
+    "q": "高い山の頂上では、ふもとと比べて大気圧の大きさはどうなっているか。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "気圧配置 気圧・高気圧・低気圧に関する用語",
+        "edition": "気象庁、発行年不明",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi1.html",
+        "quote": "大気の圧力。通常、ある地点の気圧はその点を中心とする単位面積上でその上の空気柱の総重量が相当する。",
+        "supports": "気圧は、その上にある空気の重さに相当する。高い所ほど上にある空気が少ないので、大気圧は小さい。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "大きい",
+      "同じだ",
+      "小さい",
+      "2倍だ"
+    ],
+    "why": "高い所ほど上にある空気が少ないので、山頂の大気圧はふもとより小さい。",
+    "distractorNotes": [
+      "高い所ほど上にある空気が多いと考えている。",
+      "高さが変わっても上にある空気の量は同じだと考えている。",
+      "高さが上がると大気圧も増えると考えている。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "id": "sci-press-0015",
+    "unit": "sci-press",
+    "type": "choice",
+    "kind": "normal",
+    "q": "吸盤を平らな面に密着させ、中の圧力を外より小さくしたとき、吸盤が面に押しつけられる原因は何か。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "タコの吸盤を模した真空吸着グリッパ",
+        "edition": "関西大学、発行年不明",
+        "loc": "https://www2.itc.kansai-u.ac.jp/~t100051/r_gripper_j.html",
+        "quote": "吸盤把持対象物に密着させ吸盤内部を減圧すると、大気圧との圧力差により対象物を把持できます。",
+        "supports": "吸盤内部を減圧すると外部との圧力差で対象物を保持できる。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "外側と内側の面積の違い",
+      "外側と内側の押す強さの違い",
+      "外側と内側の温度の違い",
+      "外側と内側の体積の違い"
+    ],
+    "why": "外側と内側の押す強さの違いによって、吸盤は面に押しつけられる。",
+    "distractorNotes": [
+      "面積の違いでは、内側の圧力が小さいことの影響を説明できない。",
+      "温度の違いでは、外側から押される原因を説明できない。",
+      "体積の違いだけでは、面に押しつけられることを説明できない。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "id": "sci-press-0016",
+    "unit": "sci-press",
+    "type": "choice",
+    "kind": "normal",
+    "q": "水平な台に物体を置く。台に垂直にはたらく力を10 Nから40 Nにし、台との接触面積を0.04 m²から0.08 m²に変えると、台が受ける圧力はもとの何倍か。力は一様にはたらく。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "圧力とは",
+        "edition": "日本電気計器検定所、2025年",
+        "loc": "https://www.jemic.go.jp/kousei/technicalcolumn-2025.10.html",
+        "quote": "圧力とは、「単位面積に作用する力の大きさ」",
+        "supports": "圧力＝力÷面積。変更前は10÷0.04＝250 Pa、変更後は40÷0.08＝500 Pa。500÷250＝2倍。検算：250×2＝500 Pa。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "0.5倍",
+      "1倍",
+      "2倍",
+      "4倍"
+    ],
+    "why": "変更前は10÷0.04＝250 Pa、変更後は40÷0.08＝500 Paなので、圧力は2倍になる。",
+    "distractorNotes": [
+      "力は変わらず、面積だけが2倍になったと考えている。",
+      "力と面積が同じ倍率で増えたと考えている。",
+      "面積が2倍になったことを考えず、力の倍率だけで答えている。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "id": "sci-press-0017",
+    "unit": "sci-press",
+    "type": "choice",
+    "kind": "normal",
+    "q": "地表付近で、周囲の空気が物体に圧力をおよぼす方向はどれか。",
+    "answer": 3,
+    "source": [
+      {
+        "title": "ア　アの(ア)の㋐の「大気圧」については，空気中にある物体にはあらゆる向きから圧力が働くことにも触れること。",
+        "edition": "中学校学習指導要領（平成29年告示）、Japanese Course of Study LOD",
+        "loc": "https://jp-cos.github.io/en/836/2225610000000",
+        "supports": "大気圧は物体にあらゆる向きからはたらく。",
+        "quote": "空気中にある物体にはあらゆる向きから圧力が働く"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "上からだけ押す",
+      "下からだけ押す",
+      "横からだけ押す",
+      "あらゆる向きから押す"
+    ],
+    "why": "空気中の物体には、大気圧があらゆる向きからはたらく。",
+    "distractorNotes": [
+      "上からの空気の力だけを考えている。",
+      "下からの空気の力だけを考えている。",
+      "横からの空気の力だけを考えている。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "id": "sci-press-0018",
+    "unit": "sci-press",
+    "type": "choice",
+    "kind": "normal",
+    "q": "熱して水蒸気で満たした缶を密閉して室温まで冷やすと、大気圧で缶がへこんだ。冷やされた缶の中の水蒸気はどのように変化したか。",
+    "answer": 0,
+    "source": [
+      {
+        "title": "空き缶つぶしをしよう",
+        "edition": "公益財団法人日本科学協会、発行年不明",
+        "loc": "https://www.proto-ex.com/data/31.html",
+        "supports": "水蒸気の一部が水に戻って内部の圧力が小さくなり、大気圧によって缶がつぶれる。",
+        "quote": "水蒸気が水に戻って内部の圧力が小さくなります。そして，大気圧のために，大きな音を立ててつぶされてしまいます。"
+      },
+      {
+        "title": "8. 水の不思議",
+        "edition": "名古屋大学宇宙地球環境研究所、発行年不明",
+        "loc": "https://www.isee.nagoya-u.ac.jp/50naze/meteorology/8.html",
+        "quote": "水蒸気が周囲の空気で冷やされてできた微小な液体の水（微水滴）です。",
+        "supports": "水蒸気は冷やされると液体の水になる。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "一部が液体になった",
+      "一部が固体になった",
+      "気体のまま量が増えた",
+      "別の気体になった"
+    ],
+    "why": "水蒸気の一部が液体の水になったことで、缶の内部の圧力が小さくなる。",
+    "distractorNotes": [
+      "室温まで冷やすと、水蒸気の一部は氷ではなく液体の水になる。",
+      "冷やすと水蒸気が増えるのではなく、一部が液体の水になる。",
+      "水蒸気は別の気体に変わらず、一部が液体の水になる。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "id": "sci-press-0019",
+    "unit": "sci-press",
+    "type": "choice",
+    "kind": "normal",
+    "q": "ある圧力を760 Paとすると、hPaではいくつか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "過去の高層天気図、特に「AUPA20（アジア太平洋200hPa高度・気温・風・圏界面図）」の探しかたを知りたい。",
+        "edition": "レファレンス協同データベース、2018年",
+        "loc": "https://crd.ndl.go.jp/reference/entry/reference/show?asc=desc&dtltbs=1&fi=5_%E5%80%8B%E4%BA%BA&id=1000281054&ldtl=1&mcmd=25&ndc1=451&ndc_lk=1&page=ref_view&st=update&type=reference",
+        "supports": "1 hPa＝100 Pa。760÷100＝7.6 hPa。検算：7.6×100＝760 Pa。",
+        "quote": "入力値はSI単位（1hPa＝100Pa、0℃=273K）。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "0.76",
+      "7.6",
+      "76.0",
+      "760.0"
+    ],
+    "why": "1 hPaは100 Paなので、760÷100＝7.6 hPaである。",
+    "distractorNotes": [
+      "PaからhPaへ直すとき、1000で割っている。",
+      "PaからhPaへ直すとき、10で割っている。",
+      "PaとhPaを同じ大きさの単位だと考えている。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "id": "sci-press-0020",
+    "unit": "sci-press",
+    "type": "choice",
+    "kind": "normal",
+    "q": "面積240 cm²をm²で表すといくつか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "４年生　算数　1平方メートルつくり",
+        "edition": "京都市立宇多野小学校、発行年不明",
+        "loc": "https://cms.edu.city.kyoto.jp/111102/weblog/132120583",
+        "supports": "1 m²＝10000 cm²なので、240÷10000＝0.024 m²。検算：0.024×10000＝240 cm²。",
+        "quote": "1平方メートル＝１００００平方センチメートル"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "0.0024",
+      "0.024",
+      "0.24",
+      "2.4"
+    ],
+    "why": "1 m²は10000 cm²なので、240÷10000＝0.024 m²である。",
+    "distractorNotes": [
+      "100000で割ると0.0024 m²になる。",
+      "1000で割ると0.24 m²になる。",
+      "100で割ると2.4 m²になる。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "id": "sci-press-0021",
+    "unit": "sci-press",
+    "type": "choice",
+    "kind": "normal",
+    "q": "1 Pa（パスカル）と同じ圧力はどれか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "圧力とは",
+        "edition": "日本電気計器検定所、2025年",
+        "loc": "https://www.jemic.go.jp/kousei/technicalcolumn-2025.10.html",
+        "supports": "1 Paは1 m²の面積に1 Nの力がかかる圧力である。",
+        "quote": "その基本単位である1 Pa（パスカル）は、1 m 2 （平方メートル）の面積に対して1 N （ニュートン）の力がかかっている状態を表します。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "1平方メートルに10ニュートン",
+      "1平方メートルに1ニュートン",
+      "10平方メートルに1ニュートン",
+      "1平方センチメートルに1ニュートン"
+    ],
+    "why": "1 Paは、1平方メートルの面積に1ニュートンの力がはたらく圧力である。",
+    "distractorNotes": [
+      "1平方メートルに10ニュートンでは10 Paになる。",
+      "10平方メートルに1ニュートンでは0.1 Paになる。",
+      "1平方センチメートルに1ニュートンでは10000 Paになる。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-17"
+    }
   }
 ]
