@@ -96,10 +96,15 @@ function showNext() {
 }
 function renderCards(items, intro = false) {
   const content = items.map(card => `<article class="card"><h3>${esc(card.title)}</h3><p>${esc(card.rule)}</p><p>${esc(card.example)}</p></article>`).join('');
-  root.innerHTML = `<h2>見方カード</h2>${content}<div class="row">${intro ? button('始める', 'cards-start', 'primary') + button('あとで見る（飛ばす）', 'cards-start') : button('閉じる', 'cards-close', 'primary')}</div>`;
+  root.innerHTML = `<h2>見方カード</h2>${content}<div class="row">${intro ? button('始める', 'cards-start', 'primary') : button('閉じる', 'cards-close', 'primary')}</div>`;
+}
+// 単元名が科目名で始まる場合は、科目名を重ねて出さない。
+function headingName(question) {
+  const subject = names[question.subject], unit = unitName(unitNames, question.unit);
+  return unit.startsWith(`${subject}：`) ? unit : `${subject}・${unit}`;
 }
 function renderQuestion(open = true, feedback = '') {
-  root.innerHTML = `<p>${progressLabel(session.count, answered, session.total)}　${esc(names[current.subject])}・${esc(unitName(unitNames, current.unit))}</p>${isRetry ? '<p class="retry-label">もう一度</p>' : ''}<h2>${esc(current.q)}</h2>${current.ja ? `<p>${esc(current.ja)}</p>` : ''}<div id="answers">${open ? answers() : button('候補を開く', 'open', 'primary')}</div>${feedback}<p>${button('ホームへ戻る', 'home')}</p>`;
+  root.innerHTML = `<p>${progressLabel(session.count, answered, session.total)}　${esc(headingName(current))}</p>${isRetry ? '<p class="retry-label">もう一度</p>' : ''}<h2>${esc(current.q)}</h2>${current.ja ? `<p>${esc(current.ja)}</p>` : ''}<div id="answers">${open ? answers() : button('候補を開く', 'open', 'primary')}</div>${feedback}<p>${button('ホームへ戻る', 'home')}</p>`;
 }
 function answers() {
   if (current.type === 'choice') {
