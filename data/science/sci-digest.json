@@ -451,5 +451,482 @@
       "by": "Claude・Codex独立2系統＋出典全件照合",
       "date": "2026-12-09"
     }
+  },
+  {
+    "id": "sci-bio-0113",
+    "type": "choice",
+    "kind": "normal",
+    "q": "ヒトの口から肛門まで続き、食物が通る長い管を何というか。",
+    "answer": 0,
+    "source": [
+      {
+        "title": "はたらく消化管の世界　ー小腸を中心に考える体内ロジスティクスー",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.dwc.doshisha.ac.jp/research/doujo-connect/22890",
+        "supports": "口から肛門まで続く管を消化管という。",
+        "quote": "消化管は口から肛門まで続く、１本の長い管です。"
+      },
+      {
+        "title": "気管",
+        "edition": "コトバンク",
+        "loc": "https://kotobank.jp/word/%E6%B0%97%E7%AE%A1",
+        "supports": "呼吸の際の空気の通路で、 食道 の前を下がり",
+        "quote": "呼吸の際の空気の通路で、 食道 の前を下がり"
+      },
+      {
+        "title": "血管",
+        "edition": "コトバンク",
+        "loc": "https://kotobank.jp/word/%E8%A1%80%E7%AE%A1",
+        "supports": "体内各部に 血液 を送る管。",
+        "quote": "体内各部に 血液 を送る管。"
+      },
+      {
+        "title": "尿管",
+        "edition": "デジタル大辞泉（コトバンク）",
+        "loc": "https://kotobank.jp/word/%E5%B0%BF%E7%AE%A1",
+        "supports": "尿管は腎臓から膀胱へ尿を送る。",
+        "quote": "尿を 腎臓 から   膀胱  ぼうこう   に送る管。"
+      }
+    ],
+    "unit": "sci-digest",
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "消化管",
+      "気管",
+      "尿管",
+      "血管"
+    ],
+    "why": "消化管は、口から肛門まで続く管である。",
+    "distractorNotes": [
+      "気管は空気の通り道である。",
+      "尿管は尿を膀胱に運ぶ。",
+      "血管は血液の通り道である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-20"
+    }
+  },
+  {
+    "id": "sci-bio-0114",
+    "type": "choice",
+    "kind": "normal",
+    "q": "ヒトが飲み込んだ食物を、筋肉を収縮させて胃へ送る器官は何か。",
+    "answer": 3,
+    "source": [
+      {
+        "title": "はたらく消化管の世界　ー小腸を中心に考える体内ロジスティクスー",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.dwc.doshisha.ac.jp/research/doujo-connect/22890",
+        "supports": "食道は食物を胃に送る。",
+        "quote": "続いては食道です。食道には消化や吸収の機能はなく、胃に送り届けるための蠕動運動を行なっています。"
+      },
+      {
+        "title": "気管",
+        "edition": "コトバンク",
+        "loc": "https://kotobank.jp/word/%E6%B0%97%E7%AE%A1",
+        "supports": "呼吸の際の空気の通路で、 食道 の前を下がり",
+        "quote": "呼吸の際の空気の通路で、 食道 の前を下がり"
+      },
+      {
+        "title": "動物生理学",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/dct/aphy-j.html",
+        "supports": "大腸は水分を吸収する。",
+        "quote": "水分は主に大腸で吸収"
+      },
+      {
+        "title": "尿管",
+        "edition": "デジタル大辞泉（コトバンク）",
+        "loc": "https://kotobank.jp/word/%E5%B0%BF%E7%AE%A1",
+        "supports": "尿管は腎臓から膀胱へ尿を送る。",
+        "quote": "尿を 腎臓 から   膀胱  ぼうこう   に送る管。"
+      }
+    ],
+    "unit": "sci-digest",
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "気管",
+      "尿管",
+      "大腸",
+      "食道"
+    ],
+    "why": "食道は、収縮によって食物を胃に送る。",
+    "distractorNotes": [
+      "気管は空気の通り道である。",
+      "尿管は尿を膀胱に運ぶ。",
+      "大腸は水分を吸収する。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-20"
+    }
+  },
+  {
+    "id": "sci-bio-0115",
+    "type": "choice",
+    "kind": "normal",
+    "q": "ヒトの胃液にふくまれ、胃の中を強い酸性にしている酸は何か。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "はたらく消化管の世界　ー小腸を中心に考える体内ロジスティクスー",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.dwc.doshisha.ac.jp/research/doujo-connect/22890",
+        "supports": "空腹時の胃液は酸性を示す。",
+        "quote": "塩酸を主成分とする胃液は、空腹時には pH1〜2 という強い酸性を示します"
+      },
+      {
+        "title": "硫酸",
+        "edition": "コトバンク",
+        "loc": "https://kotobank.jp/word/%E7%A1%AB%E9%85%B8",
+        "supports": "蓄電池用、殺菌剤、殺虫剤、防腐剤、化学分析試薬",
+        "quote": "蓄電池用、殺菌剤、殺虫剤、防腐剤、化学分析試薬"
+      },
+      {
+        "title": "酢酸",
+        "edition": "コトバンク",
+        "loc": "https://kotobank.jp/word/%E9%85%A2%E9%85%B8",
+        "supports": "食酢の主成分。",
+        "quote": "食酢の主成分。"
+      },
+      {
+        "title": "炭酸",
+        "edition": "コトバンク",
+        "loc": "https://kotobank.jp/word/%E7%82%AD%E9%85%B8",
+        "supports": "二酸化炭素 が水に溶けて生じる弱い酸。",
+        "quote": "二酸化炭素 が水に溶けて生じる弱い酸。"
+      }
+    ],
+    "unit": "sci-digest",
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "硫酸",
+      "塩酸",
+      "酢酸",
+      "炭酸"
+    ],
+    "why": "塩酸は、胃液に含まれ胃の中を強い酸性にする。",
+    "distractorNotes": [
+      "硫酸は蓄電池に使われる。",
+      "酢酸は食酢の成分である。",
+      "炭酸は二酸化炭素が水に溶けて生じる。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-20"
+    }
+  },
+  {
+    "id": "sci-bio-0116",
+    "type": "choice",
+    "kind": "normal",
+    "q": "ヒトの胃液に含まれ、食物中のタンパク質を分解する酵素は何か。",
+    "answer": 0,
+    "source": [
+      {
+        "title": "胃腸は忙しい消化酵素も多種多様",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.nodai.ac.jp/research/teacher-column/0042/",
+        "supports": "胃液中のペプシンはタンパク質に作用する。",
+        "quote": "胃液の中には、タンパク質成分だけに作用するペプシンとよばれる消化酵素が含まれています。"
+      },
+      {
+        "title": "消化酵素",
+        "edition": "日本大百科全書（コトバンク）",
+        "loc": "https://kotobank.jp/word/%E6%B6%88%E5%8C%96%E9%85%B5%E7%B4%A0-78922",
+        "supports": "アミラーゼはデンプンを分解する。",
+        "quote": "デンプンおよび グリコーゲン をオリゴ糖（少糖）に分解し"
+      },
+      {
+        "title": "消化酵素",
+        "edition": "日本大百科全書（コトバンク）",
+        "loc": "https://kotobank.jp/word/%E6%B6%88%E5%8C%96%E9%85%B5%E7%B4%A0-78922",
+        "supports": "リパーゼは脂肪を分解する。",
+        "quote": "これをグリセリンと脂肪酸とに加水分解するのが脂質分解酵素で、リパーゼがある。"
+      },
+      {
+        "title": "胃腸は忙しい消化酵素も多種多様",
+        "edition": "東京農業大学",
+        "loc": "https://www.nodai.ac.jp/research/teacher-column/0042/",
+        "supports": "トリプシンは膵液に含まれタンパク質を分解する。",
+        "quote": "膵液中には、トリプシンとキモトリプシンというタンパク質を分解する消化酵素が含まれています。"
+      }
+    ],
+    "unit": "sci-digest",
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "ペプシン",
+      "アミラーゼ",
+      "リパーゼ",
+      "トリプシン"
+    ],
+    "why": "ペプシンは胃液に含まれタンパク質を分解する酵素である。",
+    "distractorNotes": [
+      "アミラーゼはデンプンを分解する酵素である。",
+      "リパーゼは脂肪を分解する酵素である。",
+      "トリプシンは膵液に含まれるタンパク質分解酵素である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-20"
+    }
+  },
+  {
+    "id": "sci-bio-0117",
+    "type": "choice",
+    "kind": "normal",
+    "q": "ヒトの胃や腸などの壁の筋肉が順に縮み、食物を肛門の方へ送る動きを何というか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "動物生理学",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/dct/aphy-j.html",
+        "supports": "ぜん動運動は食物を移動させる。",
+        "quote": "蠕動運動 : 食物を移動させる = 食道、胃、小腸、大腸"
+      },
+      {
+        "title": "動物生理学",
+        "edition": "北海道大学",
+        "loc": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/dct/aphy-j.html",
+        "supports": "そしゃく運動は食物を砕く。",
+        "quote": "咀嚼運動 : 食物を小さく砕く = 口腔(歯)"
+      },
+      {
+        "title": "呼吸運動",
+        "edition": "九州大学",
+        "loc": "https://guides.lib.kyushu-u.ac.jp/c.php?g=775121&p=5560254",
+        "supports": "呼吸運動は肺の空気を入れ替える運動である。",
+        "quote": "空気の入れ替えを行う運動のことです。"
+      },
+      {
+        "title": "嘔吐",
+        "edition": "日本大百科全書（コトバンク）",
+        "loc": "https://kotobank.jp/word/%E5%98%94%E5%90%90-38802",
+        "supports": "嘔吐では胃内容物が口に吐き出される。",
+        "quote": "食道の逆蠕動(ぜんどう)により口腔へ吐出される。"
+      },
+      {
+        "title": "胃とは",
+        "edition": "アリナミン製薬",
+        "loc": "https://alinamin-kenko.jp/navi/book/itsuu/about.html",
+        "supports": "ぜん動運動は消化管の筋肉の収縮による。",
+        "quote": "消化管の筋肉の収縮によるくびれが波のように伝わり、ふくらんだり縮んだりしながら食べ物を先へ先へと送っていくのです。"
+      },
+      {
+        "title": "健康増進コラムVol.66 食道と胃と腸の運動",
+        "edition": "日本メディセル療法協会",
+        "loc": "https://www.medicell.or.jp/news/column_vol066/",
+        "supports": "ぜん動は食物を口から肛門まで運ぶ波状の運動である。",
+        "quote": "食べ物を口から肛門まで運ぶための波状の運動です。"
+      }
+    ],
+    "unit": "sci-digest",
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "そしゃく運動",
+      "ぜん動運動",
+      "呼吸運動",
+      "おう吐運動"
+    ],
+    "why": "ぜん動運動は消化管の内容物を先へ送る運動である。",
+    "distractorNotes": [
+      "そしゃく運動は口の中で食物を砕く。",
+      "呼吸運動は肺の空気を入れ替える運動である。",
+      "おう吐では胃の内容物が口へ押し出される。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-20"
+    }
+  },
+  {
+    "id": "sci-bio-0118",
+    "type": "choice",
+    "kind": "normal",
+    "q": "ヒトの体で、食物の残りが小腸を通ったあと、おもに水分を吸収する器官は何か。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "栄養に関する基礎知識",
+        "edition": "国立循環器病研究センター",
+        "loc": "https://www.ncvc.go.jp/hospital/pub/knowledge/diet/diet01/",
+        "supports": "大腸は小腸で吸収されなかった水分を吸収する。",
+        "quote": "大腸では小腸で吸収されなかった水分とミネラルが吸収されます。"
+      },
+      {
+        "title": "はたらく消化管の世界　ー小腸を中心に考える体内ロジスティクスー",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.dwc.doshisha.ac.jp/research/doujo-connect/22890",
+        "supports": "食道は食物を胃に送る。",
+        "quote": "続いては食道です。食道には消化や吸収の機能はなく、胃に送り届けるための蠕動運動を行なっています。"
+      },
+      {
+        "title": "動物生理学",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/dct/aphy-j.html",
+        "supports": "肝臓は解毒作用を行う。",
+        "quote": "解毒作用: 有害物質を無害な形に変える"
+      },
+      {
+        "title": "消化",
+        "edition": "コトバンク",
+        "loc": "https://kotobank.jp/word/%E6%B6%88%E5%8C%96",
+        "supports": "食物中の栄養素を吸収できる形に分解する過程を消化という。",
+        "quote": "食物中の栄養素を吸収できる形に分解する過程を消化という。"
+      },
+      {
+        "title": "はたらく消化管の世界　ー小腸を中心に考える体内ロジスティクスー",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.dwc.doshisha.ac.jp/research/doujo-connect/22890",
+        "supports": "胃はタンパク質の消化を行う。",
+        "quote": "胃はタンパク質の消化を得意としており、その仕組みは複雑です。"
+      }
+    ],
+    "unit": "sci-digest",
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "胃",
+      "食道",
+      "大腸",
+      "肝臓"
+    ],
+    "why": "大腸は、食物の残りから水分を吸収する。",
+    "distractorNotes": [
+      "胃は食物を消化する。",
+      "食道は食物を胃に送る。",
+      "肝臓は解毒作用を行う。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-20"
+    }
+  },
+  {
+    "id": "sci-bio-0119",
+    "type": "choice",
+    "kind": "normal",
+    "q": "ヒトの肝臓が有害物質を害の少ない形に変えるはたらきを何というか。",
+    "answer": 3,
+    "source": [
+      {
+        "title": "動物生理学",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/dct/aphy-j.html",
+        "supports": "肝臓は解毒作用を行う。",
+        "quote": "解毒作用: 有害物質を無害な形に変える"
+      },
+      {
+        "title": "消化",
+        "edition": "コトバンク",
+        "loc": "https://kotobank.jp/word/%E6%B6%88%E5%8C%96",
+        "supports": "食物中の栄養素を吸収できる形に分解する過程を消化という。",
+        "quote": "食物中の栄養素を吸収できる形に分解する過程を消化という。"
+      },
+      {
+        "title": "吸収",
+        "edition": "コトバンク",
+        "loc": "https://kotobank.jp/word/%E5%90%B8%E5%8F%8E",
+        "supports": "栄養素を消化管壁の細胞膜を通して血管・リンパ管中に取り入れることをいい",
+        "quote": "栄養素を消化管壁の細胞膜を通して血管・リンパ管中に取り入れることをいい"
+      },
+      {
+        "title": "ろ過",
+        "edition": "コトバンク",
+        "loc": "https://kotobank.jp/word/%E3%82%8D%E9%81%8E",
+        "supports": "固体 粒子と 液体 との 混合物 を 多孔質 のろ質（ろ材）に通して 両者 を 分離 する 操作 。",
+        "quote": "固体 粒子と 液体 との 混合物 を 多孔質 のろ質（ろ材）に通して 両者 を 分離 する 操作 。"
+      }
+    ],
+    "unit": "sci-digest",
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "消化作用",
+      "吸収作用",
+      "ろ過作用",
+      "解毒作用"
+    ],
+    "why": "解毒作用は、有害物質を害の少ない形に変える働きである。",
+    "distractorNotes": [
+      "消化作用は食物を吸収できる形に分解する。",
+      "吸収作用は栄養素を体内へ取り入れる。",
+      "ろ過作用は固体と液体の混合物を分離する。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-20"
+    }
+  },
+  {
+    "id": "sci-bio-0120",
+    "type": "choice",
+    "kind": "normal",
+    "q": "ヒトが口の中で歯を使って食物を細かくかみくだく動きを何というか。",
+    "answer": 0,
+    "source": [
+      {
+        "title": "動物生理学",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/dct/aphy-j.html",
+        "supports": "そしゃくは口の歯で食物を小さく砕く運動である。",
+        "quote": "咀嚼運動 : 食物を小さく砕く = 口腔(歯)"
+      },
+      {
+        "title": "吸収",
+        "edition": "コトバンク",
+        "loc": "https://kotobank.jp/word/%E5%90%B8%E5%8F%8E",
+        "supports": "栄養素を消化管壁の細胞膜を通して血管・リンパ管中に取り入れることをいい",
+        "quote": "栄養素を消化管壁の細胞膜を通して血管・リンパ管中に取り入れることをいい"
+      },
+      {
+        "title": "嚥下",
+        "edition": "コトバンク",
+        "loc": "https://kotobank.jp/word/%E5%9A%A5%E4%B8%8B",
+        "supports": "口の中の物を飲み下すこと。",
+        "quote": "口の中の物を飲み下すこと。"
+      },
+      {
+        "title": "動物生理学",
+        "edition": "北海道大学",
+        "loc": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/dct/aphy-j.html",
+        "supports": "ぜん動運動は食物を移動させる。",
+        "quote": "蠕動運動 : 食物を移動させる = 食道、胃、小腸、大腸"
+      }
+    ],
+    "unit": "sci-digest",
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "そしゃく",
+      "えん下",
+      "ぜん動",
+      "吸収"
+    ],
+    "why": "そしゃくは、歯で食物を細かく砕くことである。",
+    "distractorNotes": [
+      "えん下は食物を飲み込むことである。",
+      "ぜん動は食物を消化管内で移動させる運動である。",
+      "吸収は栄養分を体内に取り込むことである。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-20"
+    }
   }
 ]

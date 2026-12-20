@@ -487,5 +487,474 @@
       "by": "Claude・Codex独立2系統＋出典全件照合",
       "date": "2026-12-09"
     }
+  },
+  {
+    "id": "sci-bio-0214",
+    "unit": "sci-blood",
+    "type": "choice",
+    "kind": "normal",
+    "q": "ヒトの血液の固形の成分のうち、侵入した細菌などを取りこんで分解するものは何か。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "血液の基礎知識",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.jrc.or.jp/donation/first/knowledge/",
+        "supports": "白血球の顆粒球は侵入した細菌などを捕らえて処理し、防衛に関わる。",
+        "quote": "顆粒球は細菌その他の異物が侵入した時、貪食作用によりこれを捕らえ、消化・殺菌・溶解させるなど生体の防衛機構＝免疫に関係しています。"
+      },
+      {
+        "title": "血液の基礎知識",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.jrc.or.jp/donation/first/knowledge/",
+        "supports": "赤血球の中にあるヘモグロビンは、肺で酸素を取り込み、体の各部へ運搬します。",
+        "quote": "赤血球の中にあるヘモグロビンは、肺で酸素を取り込み、体の各部へ運搬します。"
+      },
+      {
+        "title": "血液の基礎知識",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.jrc.or.jp/donation/first/knowledge/",
+        "supports": "血管の損傷部位に血栓をつくり止血する作用をもっています。",
+        "quote": "血管の損傷部位に血栓をつくり止血する作用をもっています。"
+      },
+      {
+        "title": "血液の基礎知識",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.jrc.or.jp/donation/first/knowledge/",
+        "supports": "顆粒球は細菌その他の異物が侵入した時、貪食作用によりこれを捕らえ、消化・殺菌・溶解させるなど生体の防衛機構＝免疫に関係しています。",
+        "quote": "顆粒球は細菌その他の異物が侵入した時、貪食作用によりこれを捕らえ、消化・殺菌・溶解させるなど生体の防衛機構＝免疫に関係しています。"
+      },
+      {
+        "title": "血液の基礎知識",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.jrc.or.jp/donation/first/knowledge/",
+        "supports": "上層に浮かんでくる液体が血漿で、栄養分を各組織に運んだり、組織呼吸の結果できた炭酸ガスや老廃物を排出したりする働きなどがあります。",
+        "quote": "上層に浮かんでくる液体が血漿で、栄養分を各組織に運んだり、組織呼吸の結果できた炭酸ガスや老廃物を排出したりする働きなどがあります。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "赤血球",
+      "白血球",
+      "血小板",
+      "血しょう"
+    ],
+    "why": "白血球は、細菌などから体を守る。",
+    "distractorNotes": [
+      "赤血球は酸素を運ぶ。",
+      "血小板は止血に関わる。",
+      "血しょうは栄養分を運ぶ。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-20"
+    }
+  },
+  {
+    "id": "sci-bio-0215",
+    "unit": "sci-blood",
+    "type": "choice",
+    "kind": "normal",
+    "q": "ヒトの血液の固形の成分のうち、傷口に集まって血液を固めるはたらきをするものは何か。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "血液の基礎知識",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.jrc.or.jp/donation/first/knowledge/",
+        "supports": "血小板は血管の損傷部位に血栓をつくり止血する。",
+        "quote": "血管の損傷部位に血栓をつくり止血する作用をもっています。"
+      },
+      {
+        "title": "血液の基礎知識",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.jrc.or.jp/donation/first/knowledge/",
+        "supports": "赤血球の中にあるヘモグロビンは、肺で酸素を取り込み、体の各部へ運搬します。",
+        "quote": "赤血球の中にあるヘモグロビンは、肺で酸素を取り込み、体の各部へ運搬します。"
+      },
+      {
+        "title": "血液の基礎知識",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.jrc.or.jp/donation/first/knowledge/",
+        "supports": "血管の損傷部位に血栓をつくり止血する作用をもっています。",
+        "quote": "血管の損傷部位に血栓をつくり止血する作用をもっています。"
+      },
+      {
+        "title": "血液の基礎知識",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.jrc.or.jp/donation/first/knowledge/",
+        "supports": "顆粒球は細菌その他の異物が侵入した時、貪食作用によりこれを捕らえ、消化・殺菌・溶解させるなど生体の防衛機構＝免疫に関係しています。",
+        "quote": "顆粒球は細菌その他の異物が侵入した時、貪食作用によりこれを捕らえ、消化・殺菌・溶解させるなど生体の防衛機構＝免疫に関係しています。"
+      },
+      {
+        "title": "血液の基礎知識",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.jrc.or.jp/donation/first/knowledge/",
+        "supports": "上層に浮かんでくる液体が血漿で、栄養分を各組織に運んだり、組織呼吸の結果できた炭酸ガスや老廃物を排出したりする働きなどがあります。",
+        "quote": "上層に浮かんでくる液体が血漿で、栄養分を各組織に運んだり、組織呼吸の結果できた炭酸ガスや老廃物を排出したりする働きなどがあります。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "血しょう",
+      "赤血球",
+      "血小板",
+      "白血球"
+    ],
+    "why": "血小板は、血管の傷からの出血を止める。",
+    "distractorNotes": [
+      "血しょうは栄養分を運ぶ。",
+      "赤血球は酸素を運ぶ。",
+      "白血球は体の防衛に関わる。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-20"
+    }
+  },
+  {
+    "id": "sci-bio-0216",
+    "unit": "sci-blood",
+    "type": "choice",
+    "kind": "normal",
+    "q": "ヒトの血液の液体成分で、栄養分や老廃物などを運ぶものを何というか。",
+    "answer": 0,
+    "source": [
+      {
+        "title": "血液の基礎知識",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.jrc.or.jp/donation/first/knowledge/",
+        "supports": "血漿は血液の液体成分で栄養分や老廃物を運ぶ。",
+        "quote": "上層に浮かんでくる液体が血漿で、栄養分を各組織に運んだり、組織呼吸の結果できた炭酸ガスや老廃物を排出したりする働きなどがあります。"
+      },
+      {
+        "title": "動物生理学",
+        "edition": "北海道大学",
+        "loc": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/dct/aphy-j.html",
+        "supports": "血清 = 血漿 - フィブリノーゲン",
+        "quote": "血清 = 血漿 - フィブリノーゲン"
+      },
+      {
+        "title": "動物生理学",
+        "edition": "北海道大学",
+        "loc": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/dct/aphy-j.html",
+        "supports": "毛細血管から染出た血漿成分(組織液)を再び血管内に戻す",
+        "quote": "毛細血管から染出た血漿成分(組織液)を再び血管内に戻す"
+      },
+      {
+        "title": "液胞",
+        "edition": "コトバンク",
+        "loc": "https://kotobank.jp/word/%E6%B6%B2%E8%83%9E",
+        "supports": "植物細胞にみられる構造で，細胞質の間に大きな腔所ができ，膜で包まれ，中には細胞液が入っている。",
+        "quote": "植物細胞にみられる構造で，細胞質の間に大きな腔所ができ，膜で包まれ，中には細胞液が入っている。"
+      },
+      {
+        "title": "血液の基礎知識",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.jrc.or.jp/donation/first/knowledge/",
+        "supports": "赤血球の中にあるヘモグロビンは、肺で酸素を取り込み、体の各部へ運搬します。",
+        "quote": "赤血球の中にあるヘモグロビンは、肺で酸素を取り込み、体の各部へ運搬します。"
+      },
+      {
+        "title": "血液の基礎知識",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.jrc.or.jp/donation/first/knowledge/",
+        "supports": "血管の損傷部位に血栓をつくり止血する作用をもっています。",
+        "quote": "血管の損傷部位に血栓をつくり止血する作用をもっています。"
+      },
+      {
+        "title": "血液の基礎知識",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.jrc.or.jp/donation/first/knowledge/",
+        "supports": "顆粒球は細菌その他の異物が侵入した時、貪食作用によりこれを捕らえ、消化・殺菌・溶解させるなど生体の防衛機構＝免疫に関係しています。",
+        "quote": "顆粒球は細菌その他の異物が侵入した時、貪食作用によりこれを捕らえ、消化・殺菌・溶解させるなど生体の防衛機構＝免疫に関係しています。"
+      },
+      {
+        "title": "血液の基礎知識",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.jrc.or.jp/donation/first/knowledge/",
+        "supports": "上層に浮かんでくる液体が血漿で、栄養分を各組織に運んだり、組織呼吸の結果できた炭酸ガスや老廃物を排出したりする働きなどがあります。",
+        "quote": "上層に浮かんでくる液体が血漿で、栄養分を各組織に運んだり、組織呼吸の結果できた炭酸ガスや老廃物を排出したりする働きなどがあります。"
+      },
+      {
+        "title": "間質液",
+        "edition": "ブリタニカ国際大百科事典 小項目事典（コトバンク）",
+        "loc": "https://kotobank.jp/word/%E9%96%93%E8%B3%AA%E6%B6%B2-48853",
+        "supports": "組織液は細胞間のすきまを満たす。",
+        "quote": "組織間液 または組織液ともいわれる。種々の生体組織において，血管外の細胞間のすきまを満たし，組織の 新陳代謝 ，栄養物の供給，排泄物の運搬などの役目をする液体成分。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "血しょう",
+      "血清",
+      "組織液",
+      "細胞液"
+    ],
+    "why": "血しょうは、血液の液体成分で栄養分や老廃物を運ぶ。",
+    "distractorNotes": [
+      "血清は血しょうからフィブリノーゲンを除いた液である。",
+      "組織液は細胞の間を満たす液体である。",
+      "細胞液は植物の液胞内の液体である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-20"
+    }
+  },
+  {
+    "id": "sci-bio-0217",
+    "unit": "sci-blood",
+    "type": "choice",
+    "kind": "normal",
+    "q": "ヒトの血球に含まれ、肺から取り込まれる気体と結びついて体の各部へ運ぶ赤い色素は何か。",
+    "answer": 3,
+    "source": [
+      {
+        "title": "血液の基礎知識",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.jrc.or.jp/donation/first/knowledge/",
+        "supports": "ヘモグロビンは肺で酸素を取り込み、体の各部へ運ぶ。",
+        "quote": "赤血球の中にあるヘモグロビンは、肺で酸素を取り込み、体の各部へ運搬します。"
+      },
+      {
+        "title": "葉緑体",
+        "edition": "コトバンク",
+        "loc": "https://kotobank.jp/word/%E8%91%89%E7%B7%91%E4%BD%93-145331",
+        "supports": "クロロフィル（葉緑素）を含んで緑色をなしている",
+        "quote": "クロロフィル（葉緑素）を含んで緑色をなしている"
+      },
+      {
+        "title": "メラニン",
+        "edition": "コトバンク",
+        "loc": "https://kotobank.jp/word/%E3%82%81%E3%82%89%E3%81%AB%E3%82%93-3173017",
+        "supports": "動物の皮膚や毛、目の結膜などに存在する黒色の色素。",
+        "quote": "動物の皮膚や毛、目の結膜などに存在する黒色の色素。"
+      },
+      {
+        "title": "ビリルビン",
+        "edition": "コトバンク",
+        "loc": "https://kotobank.jp/word/%E3%81%B3%E3%82%8A%E3%82%8B%E3%81%B3%E3%82%93-3166009",
+        "supports": "胆汁 に含まれる 黄褐色 の 色素 。",
+        "quote": "胆汁 に含まれる 黄褐色 の 色素 。"
+      },
+      {
+        "title": "中央検査部 よくあるご質問",
+        "edition": "東京医科大学茨城医療センター",
+        "loc": "https://ksm.tokyo-med.ac.jp/shinryou/QA/chuou.html",
+        "supports": "ヘモグロビンは赤い色素である。",
+        "quote": "人間の血が赤いのは、鉄分を含むヘモグロビンという赤い色素のせいです。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "クロロフィル",
+      "メラニン",
+      "ビリルビン",
+      "ヘモグロビン"
+    ],
+    "why": "ヘモグロビンは、肺で酸素と結びつき全身へ運ぶ。",
+    "distractorNotes": [
+      "クロロフィルは植物の緑色の色素である。",
+      "メラニンは皮膚などの色素である。",
+      "ビリルビンは胆汁色素である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-20"
+    }
+  },
+  {
+    "id": "sci-bio-0218",
+    "unit": "sci-blood",
+    "type": "choice",
+    "kind": "normal",
+    "q": "ヒトの血液が、心臓から全身を通って心臓へ戻る経路を何というか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "ヒト病態循環シミュレータ班",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.iwasaki.mmech.waseda.ac.jp/thema/thema1/",
+        "supports": "体循環は左心室から大動脈、静脈を経て右心房へ戻る経路である。",
+        "quote": "体循環（左心室→大動脈→静脈→右心房）"
+      },
+      {
+        "title": "肺循環",
+        "edition": "コトバンク",
+        "loc": "https://kotobank.jp/word/%E8%82%BA%E5%BE%AA%E7%92%B0",
+        "supports": "血液 が 心臓 から肺を経て心臓へ戻る 循環 。",
+        "quote": "血液 が 心臓 から肺を経て心臓へ戻る 循環 。"
+      },
+      {
+        "title": "門脈循環",
+        "edition": "栄養・生化学辞典（コトバンク）",
+        "loc": "https://kotobank.jp/word/%E9%96%80%E8%84%88%E5%BE%AA%E7%92%B0",
+        "supports": "門脈循環は消化管などの臓器を通って肝臓へ至る血液の経路。",
+        "quote": "消化管 を 中心 とする 臓器 を通って 肝臓 へ至る 血液"
+      },
+      {
+        "title": "冠循環",
+        "edition": "コトバンク",
+        "loc": "https://kotobank.jp/word/%E5%86%A0%E5%BE%AA%E7%92%B0",
+        "supports": "心臓 を灌流する 血管系",
+        "quote": "心臓 を灌流する 血管系"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "肺循環",
+      "体循環",
+      "門脈循環",
+      "冠循環"
+    ],
+    "why": "体循環は、心臓から全身を通り心臓へ戻る血液の経路である。",
+    "distractorNotes": [
+      "肺循環は心臓と肺の間の循環である。",
+      "門脈循環は消化管から肝臓へ血液を運ぶ。",
+      "冠循環は心臓を流れる血管系である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-20"
+    }
+  },
+  {
+    "id": "sci-bio-0219",
+    "unit": "sci-blood",
+    "type": "choice",
+    "kind": "normal",
+    "q": "ヒトの胸と腹の間にあり、息を吸うときに下がる筋肉を何というか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "《公開講座記録》【ウェルネスライフのすすめ】第１回 呼吸筋運動で息切れ防止",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.tenri-u.ac.jp/news/73499/",
+        "supports": "横隔膜は呼吸筋で、息を吸うときに下がる。",
+        "quote": "息を吸うときには、横隔膜が下がり、胸が広がることで肺に空気が入ります。"
+      },
+      {
+        "title": "胸膜",
+        "edition": "コトバンク",
+        "loc": "https://kotobank.jp/word/胸膜",
+        "supports": "肺を 二重 に包む膜。",
+        "quote": "肺を 二重 に包む膜。"
+      },
+      {
+        "title": "腹膜",
+        "edition": "コトバンク",
+        "loc": "https://kotobank.jp/word/腹膜",
+        "supports": "腹腔 内のほとんどの 内臓 と 腹壁 の 一部 を覆っている薄い",
+        "quote": "腹腔 内のほとんどの 内臓 と 腹壁 の 一部 を覆っている薄い"
+      },
+      {
+        "title": "鼓膜",
+        "edition": "コトバンク",
+        "loc": "https://kotobank.jp/word/鼓膜",
+        "supports": "外耳 と 中耳 との境にあるほぼ 円形 の薄い膜。",
+        "quote": "外耳 と 中耳 との境にあるほぼ 円形 の薄い膜。"
+      },
+      {
+        "title": "横隔膜は、どのように立体的に形づくられるのか",
+        "edition": "京都大学大学院医学研究科",
+        "loc": "https://pathology.hs.med.kyoto-u.ac.jp/?p=10440",
+        "supports": "横隔膜は胸腔と腹腔を隔てる。",
+        "quote": "横隔膜は、胸腔と腹腔を隔てる ドーム状の筋腱性シート で、呼吸運動に不可欠な器官です。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "胸膜",
+      "横隔膜",
+      "腹膜",
+      "鼓膜"
+    ],
+    "why": "横隔膜は、息を吸うときに下がる筋肉である。",
+    "distractorNotes": [
+      "胸膜は肺を包む膜である。",
+      "腹膜は腹腔内の臓器などを覆う膜である。",
+      "鼓膜は外耳と中耳の境にある膜である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-20"
+    }
+  },
+  {
+    "id": "sci-bio-0220",
+    "unit": "sci-blood",
+    "type": "choice",
+    "kind": "normal",
+    "q": "ヒトの血液の液体の部分の一部が、細い血管の外へしみ出て、細胞の間を満たしているとき、この液体を何というか。",
+    "answer": 3,
+    "source": [
+      {
+        "title": "動物生理学",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/dct/aphy-j.html",
+        "supports": "毛細血管からしみ出た血漿成分を組織液という。",
+        "quote": "毛細血管から染出た血漿成分(組織液)を再び血管内に戻す"
+      },
+      {
+        "title": "検体の種類",
+        "edition": "鳥取大学医学部附属病院",
+        "loc": "https://www2.hosp.med.tottori-u.ac.jp/departments/establishment/inspection/biochemistry/specimen-type.html",
+        "supports": "抗凝固剤入りの採血管で採取した血液を遠心分離した上澄みが血漿である。",
+        "quote": "その上澄みを「血漿」といいます。"
+      },
+      {
+        "title": "動物生理学",
+        "edition": "北海道大学",
+        "loc": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/dct/aphy-j.html",
+        "supports": "血清は血漿からフィブリノーゲンを除いたもの。",
+        "quote": "血清 = 血漿 - フィブリノーゲン"
+      },
+      {
+        "title": "細胞液",
+        "edition": "デジタル大辞泉（コトバンク）",
+        "loc": "https://kotobank.jp/word/細胞液-68217",
+        "supports": "細胞液は植物細胞の液胞内の液である。",
+        "quote": "植物 細胞 の 液胞 をみたしている液。"
+      },
+      {
+        "title": "間質液",
+        "edition": "ブリタニカ国際大百科事典 小項目事典（コトバンク）",
+        "loc": "https://kotobank.jp/word/%E9%96%93%E8%B3%AA%E6%B6%B2-48853",
+        "supports": "組織液は細胞間のすきまを満たす。",
+        "quote": "組織間液 または組織液ともいわれる。種々の生体組織において，血管外の細胞間のすきまを満たし，組織の 新陳代謝 ，栄養物の供給，排泄物の運搬などの役目をする液体成分。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "血しょう",
+      "血清",
+      "細胞液",
+      "組織液"
+    ],
+    "why": "組織液は血液の液体成分が細い血管からしみ出た液である。",
+    "distractorNotes": [
+      "血しょうは血液中の液体成分である。",
+      "血清は血しょうからフィブリノーゲンが除かれた液体である。",
+      "細胞液は植物の液胞の中の液体である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-20"
+    }
   }
 ]

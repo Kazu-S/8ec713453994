@@ -465,5 +465,503 @@
       "by": "Claude・Codex独立2系統＋出典全件照合",
       "date": "2026-12-09"
     }
+  },
+  {
+    "id": "sci-bio-0013",
+    "unit": "sci-plant",
+    "type": "choice",
+    "kind": "normal",
+    "q": "植物の根の先端付近に多数あり、水を吸収する細い突起を何というか。",
+    "answer": 3,
+    "source": [
+      {
+        "title": "豆苗での色水吸い上げ実験",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://jspp.org/hiroba/q_and_a/detail.html?id=2723",
+        "supports": "根の先端付近に根毛があり、水の吸収に大切である。",
+        "quote": "根の先端の部分とその近くの表面に生えている細かい毛のような根（根毛：コンモウといいます）が大切です。"
+      },
+      {
+        "title": "3. 根",
+        "edition": "福岡教育大学",
+        "loc": "https://staff.fukuoka-edu.ac.jp/fukuhara/keitai_nofig/3-1.html",
+        "supports": "主根・側根の区別。",
+        "quote": "主根や不定根から分かれた根、あるいは側根からさらに分かれた根"
+      },
+      {
+        "title": "3. 根",
+        "edition": "福岡教育大学",
+        "loc": "https://staff.fukuoka-edu.ac.jp/fukuhara/keitai_nofig/3-1.html",
+        "supports": "根冠は根の先端を覆う。",
+        "quote": "根冠: 根の先端を冠形に覆う組織"
+      },
+      {
+        "title": "植物の根について",
+        "edition": "日本植物生理学会",
+        "loc": "https://jspp.org/hiroba/q_and_a/detail.html?id=4124",
+        "supports": "主根は主根型の根系で中心となる。",
+        "quote": "どちらも主根が中心となって根茎ができあがるので主根型と呼んでいます。"
+      }
+    ],
+    "choices": [
+      "主根",
+      "側根",
+      "根冠",
+      "根毛"
+    ],
+    "why": "根毛は根の先端付近にあり、水の吸収に役立つ。",
+    "distractorNotes": [
+      "主根は根系の中心となる根である。",
+      "側根は主根などから枝分かれする根である。",
+      "根冠は根の先端をおおう組織である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-20"
+    },
+    "subject": "science",
+    "tags": [],
+    "rev": 1
+  },
+  {
+    "id": "sci-bio-0014",
+    "unit": "sci-plant",
+    "type": "choice",
+    "kind": "normal",
+    "q": "イネに見られる、同じくらいの太さの細い根が多数生えるつくりを何というか。",
+    "answer": 0,
+    "source": [
+      {
+        "title": "３年生のみなさんへ　理科担当　上田より",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.tahara-c.ed.jp/tobucyu-j/blogs/blog_entries/year_month/52/year_month:2020-04?frame_id=116",
+        "supports": "単子葉類の根はひげ根である。",
+        "quote": "種子植物で平行脈＝単子葉類，ひげ根，茎の断面は維管束がバラバラ"
+      },
+      {
+        "title": "植物系統分類学分科・年報（2024年度）",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.biol.sci.kyoto-u.ac.jp/botany/annual/b3_keitou_2024/",
+        "supports": "イネは単子葉植物のイネ科に含まれる。",
+        "quote": "世界三大作物のコムギ、トウモロコシ、イネは全て単子葉植物のイネ科に含まれる。"
+      },
+      {
+        "title": "豆苗での色水吸い上げ実験",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://jspp.org/hiroba/q_and_a/detail.html?id=2723",
+        "supports": "根の先端付近に根毛があり、水の吸収に大切である。",
+        "quote": "根の先端の部分とその近くの表面に生えている細かい毛のような根（根毛：コンモウといいます）が大切です。"
+      },
+      {
+        "title": "3. 根",
+        "edition": "福岡教育大学",
+        "loc": "https://staff.fukuoka-edu.ac.jp/fukuhara/keitai_nofig/3-1.html",
+        "supports": "主根・側根の区別。",
+        "quote": "主根や不定根から分かれた根、あるいは側根からさらに分かれた根"
+      },
+      {
+        "title": "3. 根",
+        "edition": "福岡教育大学",
+        "loc": "https://staff.fukuoka-edu.ac.jp/fukuhara/keitai_nofig/3-1.html",
+        "supports": "主根は胚の根端分裂組織が作った根である。",
+        "quote": "胚の根端分裂組織が作った根"
+      },
+      {
+        "title": "3. 根",
+        "edition": "福岡教育大学",
+        "loc": "https://staff.fukuoka-edu.ac.jp/fukuhara/keitai_nofig/3-1.html",
+        "supports": "長さや太さに大差がない多数の根があるとき、ひげ根状になる。",
+        "quote": "長さや太さに大差がない多数の根があるときには、根系は「ひげ根状」になる。"
+      }
+    ],
+    "choices": [
+      "ひげ根",
+      "主根",
+      "側根",
+      "根毛"
+    ],
+    "why": "イネは細い根が多数集まるひげ根をもつ。",
+    "distractorNotes": [
+      "主根は胚の根端分裂組織が作った根である。",
+      "側根は主根などから分かれた根である。",
+      "根毛は水の吸収に役立つ細い突起である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-20"
+    },
+    "subject": "science",
+    "tags": [],
+    "rev": 1
+  },
+  {
+    "id": "sci-bio-0015",
+    "unit": "sci-plant",
+    "type": "choice",
+    "kind": "normal",
+    "q": "イネの葉で、葉脈が互いにほぼ同じ向きに並んで走るつくりを何というか。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "植物系統分類学分科・年報（2024年度）",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.biol.sci.kyoto-u.ac.jp/botany/annual/b3_keitou_2024/",
+        "supports": "イネは単子葉植物のイネ科に含まれる。",
+        "quote": "世界三大作物のコムギ、トウモロコシ、イネは全て単子葉植物のイネ科に含まれる。"
+      },
+      {
+        "title": "植物形態",
+        "edition": "北海道大学",
+        "loc": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/dct/morph-j.html",
+        "supports": "網状脈は葉脈が網目様に結ばれる。",
+        "quote": "網状脈 /網目状脈 reticulate venation: 葉脈が網目様に結ばる"
+      },
+      {
+        "title": "植物形態",
+        "edition": "北海道大学",
+        "loc": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/dct/morph-j.html",
+        "supports": "羽状脈は主脈の両側に側脈が走る。",
+        "quote": "羽状脈 : 葉中央に太い主(中央)脈あり、その両側に側脈が走る"
+      },
+      {
+        "title": "植物形態",
+        "edition": "北海道大学",
+        "loc": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/dct/morph-j.html",
+        "supports": "二又脈は二叉分岐を繰り返す。",
+        "quote": "叉状脈 (二又脈) dichotomous venation: 二叉分岐繰返す"
+      },
+      {
+        "title": "葉脈（ようみゃく）。",
+        "edition": "東山動植物園",
+        "loc": "https://www.higashiyama.city.nagoya.jp/blog/2020/08/post-4289.html",
+        "supports": "イネの葉脈は平行脈である。",
+        "quote": "単子葉植物（イネ、ササ、ユリ、アヤメなど）は平行脈（へいこうみゃく）となっています。"
+      },
+      {
+        "title": "植物形態",
+        "edition": "北海道大学",
+        "loc": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/dct/morph-j.html",
+        "supports": "平行脈は葉基部から数条の葉脈が平行して走る。",
+        "quote": "平行脈  parallel venation: (原則)葉基部から数条の葉脈が平行し走る"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "網状脈",
+      "羽状脈",
+      "平行脈",
+      "二又脈"
+    ],
+    "why": "イネの葉の筋は、ほぼ同じ向きに並ぶ平行脈である。",
+    "distractorNotes": [
+      "網状脈は筋が網目のようにつながる。",
+      "羽状脈は主脈から側脈が羽のように分かれる。",
+      "二又脈は脈が二つに枝分かれすることを繰り返す。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-20"
+    }
+  },
+  {
+    "id": "sci-bio-0016",
+    "unit": "sci-plant",
+    "type": "choice",
+    "kind": "normal",
+    "q": "植物の根で、中心となる太い根から枝分かれして伸びる細い根を何というか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "イネの側根の形が決まるしくみを時系列で明らかに ～養水分の吸収効率を改良する育種への応用に期待～",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.nagoya-u.ac.jp/researchinfo/result/2023/10/post-579.html",
+        "supports": "主根などから枝分かれして伸びる比較的細い根を側根という。",
+        "quote": "主根や不定根（冠根）、種子根などから枝分かれして側方に伸長する比較的細い根を側根と呼ぶ。"
+      },
+      {
+        "title": "3. 根",
+        "edition": "福岡教育大学",
+        "loc": "https://staff.fukuoka-edu.ac.jp/fukuhara/keitai_nofig/3-1.html",
+        "supports": "主根・側根の区別。",
+        "quote": "主根や不定根から分かれた根、あるいは側根からさらに分かれた根"
+      },
+      {
+        "title": "3. 根",
+        "edition": "福岡教育大学",
+        "loc": "https://staff.fukuoka-edu.ac.jp/fukuhara/keitai_nofig/3-1.html",
+        "supports": "根冠は根の先端を覆う。",
+        "quote": "根冠: 根の先端を冠形に覆う組織"
+      },
+      {
+        "title": "ホウセンカの根は，ひげ根？",
+        "edition": "日本植物生理学会",
+        "loc": "https://jspp.org/hiroba/q_and_a/detail.html?id=3757",
+        "supports": "イネの冠根は茎から出る不定根である。",
+        "quote": "ひげ根は不定根（根以外―茎や葉―から出る根）です。イネやトウモロコシでは冠根と呼ばれています。"
+      },
+      {
+        "title": "豆苗での色水吸い上げ実験",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://jspp.org/hiroba/q_and_a/detail.html?id=2723",
+        "supports": "根の先端付近に根毛があり、水の吸収に大切である。",
+        "quote": "根の先端の部分とその近くの表面に生えている細かい毛のような根（根毛：コンモウといいます）が大切です。"
+      },
+      {
+        "title": "植物の根について",
+        "edition": "日本植物生理学会",
+        "loc": "https://jspp.org/hiroba/q_and_a/detail.html?id=4124",
+        "supports": "主根は主根型の根系で中心となる。",
+        "quote": "どちらも主根が中心となって根茎ができあがるので主根型と呼んでいます。"
+      },
+      {
+        "title": "3. 根",
+        "edition": "福岡教育大学",
+        "loc": "https://staff.fukuoka-edu.ac.jp/fukuhara/keitai_nofig/3-1.html",
+        "supports": "タンポポなどでは主根が側根より長く太い。",
+        "quote": "タンポポ・ダイコン・ニンジンなどでは主根が側根よりもはっきりと長くて太い。"
+      }
+    ],
+    "choices": [
+      "主根",
+      "側根",
+      "根毛",
+      "冠根"
+    ],
+    "why": "側根は主根から枝分かれして伸びる根である。",
+    "distractorNotes": [
+      "主根は中心となる太い根である。",
+      "根毛は水を吸収する細い突起である。",
+      "冠根は茎から生じる根である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-20"
+    },
+    "subject": "science",
+    "tags": [],
+    "rev": 1
+  },
+  {
+    "id": "sci-bio-0017",
+    "unit": "sci-plant",
+    "type": "choice",
+    "kind": "normal",
+    "q": "トウモロコシの茎の横断面で、水や養分を運ぶ管の束はどのように並ぶか。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "３年生のみなさんへ　理科担当　上田より",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.tahara-c.ed.jp/tobucyu-j/blogs/blog_entries/year_month/52/year_month:2020-04?frame_id=116",
+        "supports": "単子葉類の茎の断面では管の束が散らばっている。",
+        "quote": "単子葉類，ひげ根，茎の断面は維管束がバラバラ"
+      },
+      {
+        "title": "植物系統分類学分科・年報（2024年度）",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.biol.sci.kyoto-u.ac.jp/botany/annual/b3_keitou_2024/",
+        "supports": "トウモロコシは単子葉植物のイネ科に含まれる。",
+        "quote": "世界三大作物のコムギ、トウモロコシ、イネは全て単子葉植物のイネ科に含まれる。"
+      }
+    ],
+    "choices": [
+      "輪になって並ぶ",
+      "中央に集まる",
+      "散らばっている",
+      "放射状に並ぶ"
+    ],
+    "why": "トウモロコシは単子葉類で、茎の維管束は散らばっている。",
+    "distractorNotes": [
+      "輪になって並ぶ配置ではなく、散らばっている。",
+      "中央に集まる配置ではなく、散らばっている。",
+      "放射状に並ぶ配置ではなく、散らばっている。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-20"
+    },
+    "subject": "science",
+    "tags": [],
+    "rev": 1
+  },
+  {
+    "id": "sci-bio-0018",
+    "unit": "sci-plant",
+    "type": "choice",
+    "kind": "normal",
+    "q": "葉の細い筋が、網の目のように広がっているつくりを何というか。",
+    "answer": 3,
+    "source": [
+      {
+        "title": "植物形態",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/dct/morph-j.html",
+        "supports": "網状脈は、葉脈が網目のように結ばれたつくりである。",
+        "quote": "網状脈 /網目状脈 reticulate venation: 葉脈が網目様に結ばる"
+      },
+      {
+        "title": "植物形態",
+        "edition": "北海道大学",
+        "loc": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/dct/morph-j.html",
+        "supports": "平行脈は葉脈が平行に走る。",
+        "quote": "(原則)葉基部から数条の葉脈が平行し走る"
+      },
+      {
+        "title": "植物形態",
+        "edition": "北海道大学",
+        "loc": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/dct/morph-j.html",
+        "supports": "二又脈は二又分岐を繰り返す。",
+        "quote": "叉状脈 (二又脈) dichotomous venation: 二叉分岐繰返す"
+      },
+      {
+        "title": "植物形態",
+        "edition": "北海道大学",
+        "loc": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/dct/morph-j.html",
+        "supports": "単一脈は脈が1本で分岐しない。",
+        "quote": "単一脈  simple venation: 中央に脈1本のみ = 分岐しない"
+      }
+    ],
+    "choices": [
+      "平行脈",
+      "二又脈",
+      "単一脈",
+      "網状脈"
+    ],
+    "why": "網状脈は葉脈が網目状に結ばれたつくりである。",
+    "distractorNotes": [
+      "平行脈は葉脈がほぼ平行に走る。",
+      "二又脈は脈が二つに分かれることを繰り返す。",
+      "単一脈は葉脈が1本だけ通る。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-20"
+    },
+    "subject": "science",
+    "tags": [],
+    "rev": 1
+  },
+  {
+    "id": "sci-bio-0019",
+    "unit": "sci-plant",
+    "type": "choice",
+    "kind": "normal",
+    "q": "ある条件の影響を調べるために、調べる条件以外を同じにして比べる方法を何というか。",
+    "answer": 0,
+    "source": [
+      {
+        "title": "群馬大学GX推進プロジェクトの用語解説【は行】",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://gxpj.events.gunma-u.ac.jp/TF_contents/terminology_ha.html",
+        "supports": "対照実験では、比べたい要素を一つだけ変え、他の要素を同じにして比較する。",
+        "quote": "このような「対照実験」で「正しく比べる実験」をするためには、\n        「変えるのは比べたい要素をひとつだけで、他の要素は同じにしなくてはならない」というルールがあります。"
+      },
+      {
+        "title": "専門演習Ⅲ",
+        "edition": "法政大学",
+        "loc": "https://syllabus.hosei.ac.jp/web/preview.php?gakubueng=AS&nendo=2024&no_id=2408798&radd=&t_mode=sp",
+        "supports": "予備実験は本実験に先立つ。",
+        "quote": "予備実験を振り返り、本実験へ向けた最終的な検討の上、実験計画を完成させる。"
+      },
+      {
+        "title": "追試",
+        "edition": "精選版 日本国語大辞典",
+        "loc": "https://kotobank.jp/word/追試-570232",
+        "supports": "追試は他人の実験を後から確かめる。",
+        "quote": "他人が行なった実験などをあとからその 通り にやって確かめること。"
+      },
+      {
+        "title": "京都大学における動物実験の実施に関する規程",
+        "edition": "京都大学",
+        "loc": "https://www.kyoto-u.ac.jp/uni_int/kitei/reiki_honbun/w002RG00001169.html",
+        "supports": "動物実験は動物を研究などに用いる。",
+        "quote": "「動物実験」とは、動物を教育、研究、試験又は生物学的製剤の製造の用その他の科学上の利用に供することをいう。"
+      }
+    ],
+    "choices": [
+      "対照実験",
+      "予備実験",
+      "追試実験",
+      "動物実験"
+    ],
+    "why": "対照実験は調べる条件だけを変えて比べる実験である。",
+    "distractorNotes": [
+      "予備実験は本実験に先立つ。",
+      "追試は他人の実験を後から同様に試みる。",
+      "動物実験は動物を研究などに利用するものである。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-20"
+    },
+    "subject": "science",
+    "tags": [],
+    "rev": 1
+  },
+  {
+    "id": "sci-bio-0020",
+    "unit": "sci-plant",
+    "type": "choice",
+    "kind": "normal",
+    "q": "日光に当てた葉のデンプンを調べる実験で、葉を脱色するために使う液体は何か。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "簡単なでんぷん反応実験",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://ise-rika.cf.ocha.ac.jp/981",
+        "supports": "葉をエタノールに入れ、温めて色を抜く。",
+        "quote": "エタノールの入ったチャック付き袋に入れ、お湯の入ったトレイに5～10 分間おく。"
+      },
+      {
+        "title": "葉のデンプン調べについて",
+        "edition": "日本植物生理学会",
+        "loc": "https://jspp.org/hiroba/q_and_a/detail.html?id=2886",
+        "supports": "エタノールは脱色に、ヨウ素液はデンプン染色に使う。",
+        "quote": "葉をエタノールで処理してクロロフィルを抽出する、あるいは漂白剤で処理するなどして脱色しておくと、デンプンの染色を観察しやすい。"
+      },
+      {
+        "title": "だ液による消化実験",
+        "edition": "お茶の水女子大学",
+        "loc": "https://ise-rika.cf.ocha.ac.jp/2320",
+        "supports": "ヨウ素液はデンプン検出に使う。",
+        "quote": "ヨウ素液でのデンプンの検出まで行いました。"
+      },
+      {
+        "title": "6A石灰水で水よう液を分類しよう",
+        "edition": "和歌山大学教育学部附属小学校",
+        "loc": "https://www.aes.wakayama-u.ac.jp/study/kenkyu-6672/",
+        "supports": "石灰水は二酸化炭素で白く濁る。",
+        "quote": "石灰水に二酸化炭素がまざると白くにごる"
+      },
+      {
+        "title": "生理食塩水",
+        "edition": "山形大学",
+        "loc": "https://edu.yz.yamagata-u.ac.jp/developer/Asp/Youzan/Sample/%40Specimen.asp?id=3023",
+        "supports": "食塩水は食塩を水に溶かした液である。",
+        "quote": "水  に  ，    塩化ナトリウム    （  食塩  ）    を  溶かした  溶液"
+      }
+    ],
+    "choices": [
+      "ヨウ素液",
+      "エタノール",
+      "石灰水",
+      "食塩水"
+    ],
+    "why": "エタノールは葉の色を抜くために使う。",
+    "distractorNotes": [
+      "ヨウ素液はデンプンの検出に使う。",
+      "石灰水は二酸化炭素の検出に使う。",
+      "食塩水は食塩を水に溶かしたものである。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-20"
+    },
+    "subject": "science",
+    "tags": [],
+    "rev": 1
   }
 ]

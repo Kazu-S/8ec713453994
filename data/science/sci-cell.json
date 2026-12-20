@@ -1,0 +1,1121 @@
+[
+  {
+    "id": "sci-bio-0401",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "酢酸カーミン液で赤く染まる、細胞の中のつくりを何というか。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "酢酸カーミン",
+        "edition": "デジタル大辞泉（コトバンク）",
+        "loc": "https://kotobank.jp/word/%E9%85%A2%E9%85%B8%E3%81%8B%E3%83%BC%E3%81%BF%E3%82%93-1819150",
+        "supports": "酢酸カーミンは細胞核を赤く染める染色液である。",
+        "quote": "細胞核 や 染色体 を 赤色 に 染色 ・固定する 染色液 の一。"
+      },
+      {
+        "title": "葉緑体",
+        "edition": "日本大百科全書（コトバンク）",
+        "loc": "https://kotobank.jp/word/%E8%91%89%E7%B7%91%E4%BD%93-145331",
+        "supports": "緑色植物の緑色部分の細胞に特有の構造体。大きさが光学顕微鏡で見える水準にあるうえ、クロロフィル（葉緑素）を含んで緑色をなしているのでよく目だつ。",
+        "quote": "緑色植物の緑色部分の細胞に特有の構造体。大きさが光学顕微鏡で見える水準にあるうえ、クロロフィル（葉緑素）を含んで緑色をなしているのでよく目だつ。"
+      },
+      {
+        "title": "細胞膜",
+        "edition": "東邦大学",
+        "loc": "https://www.toho-u.ac.jp/sci/biomol/glossary/bio/cell_membrane.html",
+        "supports": "動物を含むすべての生物の細胞に細胞膜がある。",
+        "quote": "細胞をつつむ膜。原形質膜ともいい、すべての生物の細胞にある。"
+      },
+      {
+        "title": "液胞",
+        "edition": "世界大百科事典（コトバンク）",
+        "loc": "https://kotobank.jp/word/%E6%B6%B2%E8%83%9E",
+        "supports": "液胞は植物細胞に見られ、膜で包まれ細胞液を含む。",
+        "quote": "植物細胞にみられる構造で，細胞質の間に大きな腔所ができ，膜で包まれ，中には細胞液が入っている。若い細胞には小さな液胞が 多数 できる"
+      }
+    ],
+    "unit": "sci-cell",
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "葉緑体",
+      "細胞膜",
+      "核",
+      "液胞"
+    ],
+    "why": "核は染色液によく染まる。",
+    "distractorNotes": [
+      "葉緑体は植物の細胞にある緑色のつくりである。",
+      "細胞膜は細胞を包む膜である。",
+      "液胞は植物の細胞にある袋状のつくりである。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-20"
+    }
+  },
+  {
+    "id": "sci-bio-0402",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "動物の細胞で、核のまわりにある部分をまとめて何というか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "細胞質",
+        "edition": "日本大百科全書（コトバンク）",
+        "loc": "https://kotobank.jp/word/%E7%B4%B0%E8%83%9E%E8%B3%AA-68224",
+        "supports": "細胞体を構成する原形質のうち核質以外の部分をいう。",
+        "quote": "細胞体を構成する原形質のうち核質以外の部分をいう。"
+      },
+      {
+        "title": "細胞質",
+        "edition": "日本大百科全書（コトバンク）",
+        "loc": "https://kotobank.jp/word/%E7%B4%B0%E8%83%9E%E8%B3%AA-68224",
+        "supports": "細胞質の最外層は細胞膜（形質膜）に分化している。",
+        "quote": "細胞質の最外層は細胞膜（形質膜）に分化している。"
+      },
+      {
+        "title": "細胞壁",
+        "edition": "精選版 日本国語大辞典（コトバンク）",
+        "loc": "https://kotobank.jp/word/%E7%B4%B0%E8%83%9E%E5%A3%81",
+        "supports": "植物細胞の最外層をおおい形を保たせる。",
+        "quote": "植物細胞の最外層をおおう多糖質の膜。細胞を保護し、その形を保たせる役割を持つ。"
+      },
+      {
+        "title": "液胞",
+        "edition": "日本大百科全書（コトバンク）",
+        "loc": "https://kotobank.jp/word/%E6%B6%B2%E8%83%9E",
+        "supports": "液胞は液胞膜で囲まれ内部の液体は細胞液である。",
+        "quote": "厚さ7ナノメートルほどの膜（液胞膜）で囲まれていて、内部の 液体 は細胞液とよばれる。"
+      }
+    ],
+    "unit": "sci-cell",
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "細胞壁",
+      "細胞質",
+      "細胞液",
+      "細胞核"
+    ],
+    "why": "細胞質は核質以外の原形質をいう。",
+    "distractorNotes": [
+      "細胞壁は植物細胞の外側を覆う。",
+      "細胞液は液胞の中にある液体である。",
+      "細胞核は細胞質とは区別される。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-20"
+    }
+  },
+  {
+    "id": "sci-bio-0403",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "動物の細胞の表面をおおう、うすい膜を何というか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "細胞質",
+        "edition": "日本大百科全書（コトバンク）",
+        "loc": "https://kotobank.jp/word/%E7%B4%B0%E8%83%9E%E8%B3%AA-68224",
+        "supports": "細胞質の最外層は細胞膜（形質膜）に分化している。",
+        "quote": "細胞質の最外層は細胞膜（形質膜）に分化している。"
+      },
+      {
+        "title": "第７章 細胞の構造",
+        "edition": "東京医科歯科大学",
+        "loc": "https://www.tmd.ac.jp/artsci/biol/pdf3/Chapt7.pdf",
+        "supports": "細胞壁は植物細胞の細胞膜の外側を覆う。",
+        "quote": "植物細胞では細胞膜の外側を硬い細胞壁が覆っていること"
+      },
+      {
+        "title": "細胞質",
+        "edition": "日本大百科全書（コトバンク）",
+        "loc": "https://kotobank.jp/word/%E7%B4%B0%E8%83%9E%E8%B3%AA-68224",
+        "supports": "細胞質は細胞体の核質以外の部分である。",
+        "quote": "細胞体を構成する原形質のうち核質以外の部分をいう。"
+      },
+      {
+        "title": "液胞",
+        "edition": "日本大百科全書（コトバンク）",
+        "loc": "https://kotobank.jp/word/%E6%B6%B2%E8%83%9E",
+        "supports": "液胞は液胞膜で囲まれ内部の液体は細胞液である。",
+        "quote": "厚さ7ナノメートルほどの膜（液胞膜）で囲まれていて、内部の 液体 は細胞液とよばれる。"
+      },
+      {
+        "title": "細胞膜",
+        "edition": "東邦大学",
+        "loc": "https://www.toho-u.ac.jp/sci/biomol/glossary/bio/cell_membrane.html",
+        "supports": "動物を含むすべての生物の細胞に細胞膜がある。",
+        "quote": "細胞をつつむ膜。原形質膜ともいい、すべての生物の細胞にある。"
+      }
+    ],
+    "unit": "sci-cell",
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "細胞壁",
+      "細胞膜",
+      "細胞質",
+      "細胞液"
+    ],
+    "why": "細胞膜は、動物の細胞の外側を包む薄い膜である。",
+    "distractorNotes": [
+      "細胞壁は植物の細胞膜の外側にある。",
+      "細胞質は核を除く細胞の内部の部分である。",
+      "細胞液は植物の液胞の中の液体である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-20"
+    }
+  },
+  {
+    "id": "sci-bio-0404",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "植物の細胞に見られる緑色の粒状のつくりを何というか。",
+    "answer": 3,
+    "source": [
+      {
+        "title": "葉緑体",
+        "edition": "日本大百科全書（コトバンク）",
+        "loc": "https://kotobank.jp/word/%E8%91%89%E7%B7%91%E4%BD%93-145331",
+        "supports": "緑色植物の緑色部分の細胞に特有の構造体。大きさが光学顕微鏡で見える水準にあるうえ、クロロフィル（葉緑素）を含んで緑色をなしているのでよく目だつ。",
+        "quote": "緑色植物の緑色部分の細胞に特有の構造体。大きさが光学顕微鏡で見える水準にあるうえ、クロロフィル（葉緑素）を含んで緑色をなしているのでよく目だつ。"
+      },
+      {
+        "title": "液胞",
+        "edition": "世界大百科事典（コトバンク）",
+        "loc": "https://kotobank.jp/word/%E6%B6%B2%E8%83%9E",
+        "supports": "液胞は植物細胞に見られ、膜で包まれ細胞液を含む。",
+        "quote": "植物細胞にみられる構造で，細胞質の間に大きな腔所ができ，膜で包まれ，中には細胞液が入っている。若い細胞には小さな液胞が 多数 できる"
+      },
+      {
+        "title": "細胞膜",
+        "edition": "東邦大学",
+        "loc": "https://www.toho-u.ac.jp/sci/biomol/glossary/bio/cell_membrane.html",
+        "supports": "動物を含むすべての生物の細胞に細胞膜がある。",
+        "quote": "細胞をつつむ膜。原形質膜ともいい、すべての生物の細胞にある。"
+      },
+      {
+        "title": "細胞壁",
+        "edition": "精選版 日本国語大辞典（コトバンク）",
+        "loc": "https://kotobank.jp/word/%E7%B4%B0%E8%83%9E%E5%A3%81",
+        "supports": "植物細胞の最外層をおおい形を保たせる。",
+        "quote": "植物細胞の最外層をおおう多糖質の膜。細胞を保護し、その形を保たせる役割を持つ。"
+      }
+    ],
+    "unit": "sci-cell",
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "液胞",
+      "細胞膜",
+      "細胞壁",
+      "葉緑体"
+    ],
+    "why": "葉緑体は植物の細胞に見られる緑色のつくりである。",
+    "distractorNotes": [
+      "液胞は細胞液を含む袋状のつくりである。",
+      "細胞膜は細胞を包む膜である。",
+      "細胞壁は植物細胞の外側を覆う。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-20"
+    }
+  },
+  {
+    "id": "sci-bio-0405",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "植物の細胞に見られる、液体のつまった袋状のつくりを何というか。",
+    "answer": 0,
+    "source": [
+      {
+        "title": "液胞",
+        "edition": "世界大百科事典（コトバンク）",
+        "loc": "https://kotobank.jp/word/%E6%B6%B2%E8%83%9E",
+        "supports": "液胞は植物細胞に見られ、膜で包まれ細胞液を含む。",
+        "quote": "植物細胞にみられる構造で，細胞質の間に大きな腔所ができ，膜で包まれ，中には細胞液が入っている。若い細胞には小さな液胞が 多数 できる"
+      },
+      {
+        "title": "葉緑体",
+        "edition": "日本大百科全書（コトバンク）",
+        "loc": "https://kotobank.jp/word/%E8%91%89%E7%B7%91%E4%BD%93-145331",
+        "supports": "緑色植物の緑色部分の細胞に特有の構造体。大きさが光学顕微鏡で見える水準にあるうえ、クロロフィル（葉緑素）を含んで緑色をなしているのでよく目だつ。",
+        "quote": "緑色植物の緑色部分の細胞に特有の構造体。大きさが光学顕微鏡で見える水準にあるうえ、クロロフィル（葉緑素）を含んで緑色をなしているのでよく目だつ。"
+      },
+      {
+        "title": "細胞壁",
+        "edition": "精選版 日本国語大辞典（コトバンク）",
+        "loc": "https://kotobank.jp/word/%E7%B4%B0%E8%83%9E%E5%A3%81",
+        "supports": "植物細胞の最外層をおおい形を保たせる。",
+        "quote": "植物細胞の最外層をおおう多糖質の膜。細胞を保護し、その形を保たせる役割を持つ。"
+      },
+      {
+        "title": "細胞膜",
+        "edition": "東邦大学",
+        "loc": "https://www.toho-u.ac.jp/sci/biomol/glossary/bio/cell_membrane.html",
+        "supports": "動物を含むすべての生物の細胞に細胞膜がある。",
+        "quote": "細胞をつつむ膜。原形質膜ともいい、すべての生物の細胞にある。"
+      }
+    ],
+    "unit": "sci-cell",
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "液胞",
+      "葉緑体",
+      "細胞壁",
+      "細胞膜"
+    ],
+    "why": "液胞は細胞液を含む袋状のつくりである。",
+    "distractorNotes": [
+      "葉緑体は植物の細胞にある緑色のつくりである。",
+      "細胞壁は植物細胞の外側を覆う。",
+      "細胞膜は細胞を包む膜である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-20"
+    }
+  },
+  {
+    "id": "sci-bio-0406",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "植物の細胞の最外層をおおい、その形を保たせるつくりを何というか。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "細胞壁",
+        "edition": "精選版 日本国語大辞典（コトバンク）",
+        "loc": "https://kotobank.jp/word/%E7%B4%B0%E8%83%9E%E5%A3%81",
+        "supports": "植物細胞の最外層をおおい形を保たせる。",
+        "quote": "植物細胞の最外層をおおう多糖質の膜。細胞を保護し、その形を保たせる役割を持つ。"
+      },
+      {
+        "title": "細胞質",
+        "edition": "日本大百科全書（コトバンク）",
+        "loc": "https://kotobank.jp/word/%E7%B4%B0%E8%83%9E%E8%B3%AA-68224",
+        "supports": "細胞質は細胞体の核質以外の部分である。",
+        "quote": "細胞体を構成する原形質のうち核質以外の部分をいう。"
+      },
+      {
+        "title": "液胞",
+        "edition": "日本大百科全書（コトバンク）",
+        "loc": "https://kotobank.jp/word/%E6%B6%B2%E8%83%9E",
+        "supports": "液胞は液胞膜で囲まれ内部の液体は細胞液である。",
+        "quote": "厚さ7ナノメートルほどの膜（液胞膜）で囲まれていて、内部の 液体 は細胞液とよばれる。"
+      },
+      {
+        "title": "細胞膜",
+        "edition": "東邦大学",
+        "loc": "https://www.toho-u.ac.jp/sci/biomol/glossary/bio/cell_membrane.html",
+        "supports": "動物を含むすべての生物の細胞に細胞膜がある。",
+        "quote": "細胞をつつむ膜。原形質膜ともいい、すべての生物の細胞にある。"
+      }
+    ],
+    "unit": "sci-cell",
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "細胞質",
+      "細胞液",
+      "細胞壁",
+      "細胞膜"
+    ],
+    "why": "細胞壁は植物の細胞を覆い、形を保たせる。",
+    "distractorNotes": [
+      "細胞質は核質以外の原形質である。",
+      "細胞液は液胞の中にある液体である。",
+      "細胞膜は細胞を包む膜である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-20"
+    }
+  },
+  {
+    "id": "sci-bio-0407",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "植物の細胞と動物の細胞に、共通して見られるつくりの組み合わせはどれか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "中学校学習指導要領（平成29年告示）解説 理科編",
+        "edition": "文部科学省",
+        "loc": "https://www.mext.go.jp/kaigisiryo/content/000241772.pdf",
+        "supports": "共通点としては，植物と動物の細胞に核，細胞質があること",
+        "quote": "共通点としては，植物と動物の細胞に核，細胞質があること"
+      },
+      {
+        "title": "細胞質",
+        "edition": "日本大百科全書（コトバンク）",
+        "loc": "https://kotobank.jp/word/%E7%B4%B0%E8%83%9E%E8%B3%AA-68224",
+        "supports": "細胞質の最外層は細胞膜（形質膜）に分化している。",
+        "quote": "細胞質の最外層は細胞膜（形質膜）に分化している。"
+      },
+      {
+        "title": "細胞壁",
+        "edition": "精選版 日本国語大辞典（コトバンク）",
+        "loc": "https://kotobank.jp/word/%E7%B4%B0%E8%83%9E%E5%A3%81",
+        "supports": "植物細胞の最外層をおおい形を保たせる。",
+        "quote": "植物細胞の最外層をおおう多糖質の膜。細胞を保護し、その形を保たせる役割を持つ。"
+      },
+      {
+        "title": "葉緑体",
+        "edition": "日本大百科全書（コトバンク）",
+        "loc": "https://kotobank.jp/word/%E8%91%89%E7%B7%91%E4%BD%93-145331",
+        "supports": "緑色植物の緑色部分の細胞に特有の構造体。大きさが光学顕微鏡で見える水準にあるうえ、クロロフィル（葉緑素）を含んで緑色をなしているのでよく目だつ。",
+        "quote": "緑色植物の緑色部分の細胞に特有の構造体。大きさが光学顕微鏡で見える水準にあるうえ、クロロフィル（葉緑素）を含んで緑色をなしているのでよく目だつ。"
+      },
+      {
+        "title": "細胞膜",
+        "edition": "東邦大学",
+        "loc": "https://www.toho-u.ac.jp/sci/biomol/glossary/bio/cell_membrane.html",
+        "supports": "動物を含むすべての生物の細胞に細胞膜がある。",
+        "quote": "細胞をつつむ膜。原形質膜ともいい、すべての生物の細胞にある。"
+      },
+      {
+        "title": "第７章 細胞の構造",
+        "edition": "東京医科歯科大学",
+        "loc": "https://www.tmd.ac.jp/artsci/biol/pdf3/Chapt7.pdf",
+        "supports": "植物細胞には細胞壁と葉緑体があり、動物細胞と異なる。",
+        "quote": "植物細胞では細胞膜の外側を硬い細胞壁が覆っていること、葉緑体を細胞内に含んでい\nることが、動物細胞と異なる点である。"
+      }
+    ],
+    "unit": "sci-cell",
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "核と細胞壁",
+      "核と細胞膜",
+      "葉緑体と細胞壁",
+      "葉緑体と細胞膜"
+    ],
+    "why": "核と細胞膜は植物と動物の細胞に共通する。",
+    "distractorNotes": [
+      "細胞壁は植物細胞にある。",
+      "葉緑体と細胞壁は植物細胞に見られる。",
+      "葉緑体は植物細胞に見られる。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-20"
+    }
+  },
+  {
+    "id": "sci-bio-0408",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "植物の葉にある緑色の細胞には見られるが、動物の細胞には見られないつくりの組み合わせはどれか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "第７章 細胞の構造",
+        "edition": "東京医科歯科大学",
+        "loc": "https://www.tmd.ac.jp/artsci/biol/pdf3/Chapt7.pdf",
+        "supports": "植物細胞には細胞壁と葉緑体があり、動物細胞と異なる。",
+        "quote": "植物細胞では細胞膜の外側を硬い細胞壁が覆っていること、葉緑体を細胞内に含んでい\nることが、動物細胞と異なる点である。"
+      },
+      {
+        "title": "第７章 細胞の構造",
+        "edition": "東京医科歯科大学",
+        "loc": "https://www.tmd.ac.jp/artsci/biol/pdf3/Chapt7.pdf",
+        "supports": "動物細胞には核と細胞質がある。",
+        "quote": "動物細胞と植物細胞は真核細胞と呼ばれ、核膜によって核と細胞質が分けられている。"
+      },
+      {
+        "title": "細胞膜",
+        "edition": "東邦大学",
+        "loc": "https://www.toho-u.ac.jp/sci/biomol/glossary/bio/cell_membrane.html",
+        "supports": "細胞膜は生物の細胞にある。",
+        "quote": "すべての生物の細胞にある。"
+      }
+    ],
+    "unit": "sci-cell",
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "細胞膜と核",
+      "細胞壁と葉緑体",
+      "細胞膜と細胞質",
+      "核と細胞質"
+    ],
+    "why": "植物の葉にある緑色の細胞には細胞壁と葉緑体があり、動物の細胞にはない。",
+    "distractorNotes": [
+      "細胞膜と核は動物の細胞にもある。",
+      "細胞膜と細胞質は動物の細胞にもある。",
+      "核と細胞質は動物の細胞にもある。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-20"
+    }
+  },
+  {
+    "id": "sci-bio-0409",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "細胞の観察で、核を赤く染めて見やすくする液はどれか。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "酢酸カーミン",
+        "edition": "デジタル大辞泉（コトバンク）",
+        "loc": "https://kotobank.jp/word/%E9%85%A2%E9%85%B8%E3%81%8B%E3%83%BC%E3%81%BF%E3%82%93-1819150",
+        "supports": "酢酸カーミンは細胞核を赤く染める染色液である。",
+        "quote": "細胞核 や 染色体 を 赤色 に 染色 ・固定する 染色液 の一。"
+      },
+      {
+        "title": "だ液による消化実験",
+        "edition": "お茶の水女子大学",
+        "loc": "https://ise-rika.cf.ocha.ac.jp/2320",
+        "supports": "ヨウ素液はデンプンの検出に使う。",
+        "quote": "ヨウ素液でのデンプンの検出まで行いました。"
+      },
+      {
+        "title": "だ液による消化実験",
+        "edition": "お茶の水女子大学",
+        "loc": "https://ise-rika.cf.ocha.ac.jp/2320",
+        "supports": "ベネジクト液は糖の検出に使う。",
+        "quote": "教科書では糖の検出にベネジクト液を用いている"
+      },
+      {
+        "title": "BTB",
+        "edition": "愛知県立とよた中学校",
+        "loc": "https://toyota-njh.aichi-c.ed.jp/cms/2026/10/btb.html",
+        "supports": "BTB溶液は水溶液が酸性・中性・アルカリ性のどれかを調べる指示薬である。",
+        "quote": "BTB溶液は水溶液が酸性・中性・アルカリ性のどれなのかを調べるための指示薬であることを学びました。"
+      }
+    ],
+    "unit": "sci-cell",
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "ヨウ素液",
+      "ベネジクト液",
+      "酢酸カーミン液",
+      "BTB溶液"
+    ],
+    "why": "酢酸カーミン液は細胞の核を赤く染める。",
+    "distractorNotes": [
+      "ヨウ素液はデンプンの検出に使う。",
+      "ベネジクト液は糖の検出に使う。",
+      "BTB溶液は酸性・中性・アルカリ性を調べる液である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-20"
+    }
+  },
+  {
+    "id": "sci-bio-0410",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "細胞が酸素を使って養分を分解し、エネルギーを取り出すときにできる物質の組み合わせはどれか。",
+    "answer": 3,
+    "source": [
+      {
+        "title": "細胞呼吸",
+        "edition": "精選版 日本国語大辞典（コトバンク）",
+        "loc": "https://kotobank.jp/word/%E7%B4%B0%E8%83%9E%E5%91%BC%E5%90%B8-508455",
+        "supports": "細胞が酸素を取り入れて養分を分解し、二酸化炭素と水を生じてエネルギーを発生させる。",
+        "quote": "細胞が外部から酸素をとりいれ、 養物 を 二酸化炭素 と水とに分解してエネルギーを発生させる現象。"
+      },
+      {
+        "title": "細胞呼吸",
+        "edition": "精選版 日本国語大辞典（コトバンク）",
+        "loc": "https://kotobank.jp/word/%E7%B4%B0%E8%83%9E%E5%91%BC%E5%90%B8-508455",
+        "supports": "酸素を取り入れ養分を分解するため、酸素や養分を含む組み合わせは生成物の組み合わせではない。",
+        "quote": "細胞が外部から酸素をとりいれ、 養物 を 二酸化炭素 と水とに分解してエネルギーを発生させる現象。"
+      }
+    ],
+    "unit": "sci-cell",
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "酸素と養分",
+      "酸素と二酸化炭素",
+      "養分と水",
+      "二酸化炭素と水"
+    ],
+    "why": "呼吸では養分を分解し、二酸化炭素と水が生じる。",
+    "distractorNotes": [
+      "酸素と養分は呼吸で使われる物質である。",
+      "酸素は呼吸で使われる物質である。",
+      "養分は呼吸で分解される物質である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-20"
+    }
+  },
+  {
+    "id": "sci-bio-0411",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "体をつくる基本単位が多数集まってできているものを、その単位の数によって分類すると何というか。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "生物",
+        "edition": "改訂新版 世界大百科事典（コトバンク）",
+        "loc": "https://kotobank.jp/word/生物-546254",
+        "supports": "複数の細胞からなる個体は多細胞生物と呼ばれる。",
+        "quote": "個体が複数の細胞からなるものは 多細胞生物 と呼ばれる。"
+      },
+      {
+        "title": "生物",
+        "edition": "改訂新版 世界大百科事典（コトバンク）",
+        "loc": "https://kotobank.jp/word/生物-546254",
+        "supports": "単細胞生物は個体が1個の細胞からなる。",
+        "quote": "個体が1個の細胞からなっているものを 単細胞生物 と呼ぶ"
+      },
+      {
+        "title": "原核生物",
+        "edition": "百科事典マイペディア（コトバンク）",
+        "loc": "https://kotobank.jp/word/%E5%8E%9F%E6%A0%B8%E7%94%9F%E7%89%A9-60331",
+        "supports": "原核生物は核膜を欠く。",
+        "quote": "核膜、 染色体 、仁などの構造を欠くだけでなく"
+      },
+      {
+        "title": "原核生物",
+        "edition": "最新 地学事典（コトバンク）",
+        "loc": "https://kotobank.jp/word/%E5%8E%9F%E6%A0%B8%E7%94%9F%E7%89%A9-60331",
+        "supports": "真核細胞は核膜に囲まれた核をもつ。",
+        "quote": "真核細胞が 細胞内小器官 ・核膜に囲まれた核をもつのに対し，それらをもたない細菌・ラン藻"
+      },
+      {
+        "title": "真核細胞",
+        "edition": "ブリタニカ国際大百科事典 小項目事典（コトバンク）",
+        "loc": "https://kotobank.jp/word/%E7%9C%9F%E6%A0%B8%E7%B4%B0%E8%83%9E-81381",
+        "supports": "真核生物は真核細胞で構成される。",
+        "quote": "真核細胞で構成されている生物体を 真核生物   eucaryote という"
+      }
+    ],
+    "unit": "sci-cell",
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "単細胞生物",
+      "原核生物",
+      "多細胞生物",
+      "真核生物"
+    ],
+    "why": "多細胞生物は複数の細胞からなる生物である。",
+    "distractorNotes": [
+      "単細胞生物は一つの細胞からなる。",
+      "原核生物は核膜をもたない生物である。",
+      "真核生物という分類は核のつくりによる。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-20"
+    }
+  },
+  {
+    "id": "sci-bio-0412",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "生物の体で、同じはたらきをもつ多数の細胞が集まったものを何というか。",
+    "answer": 0,
+    "source": [
+      {
+        "title": "器官",
+        "edition": "ブリタニカ国際大百科事典 小項目事典（コトバンク）",
+        "loc": "https://kotobank.jp/word/器官-50048",
+        "supports": "類似する細胞が集まり同様の働きをするものは組織である。",
+        "quote": "類似の細胞が集って同じような働きをしているとき，これを 組織 といい"
+      },
+      {
+        "title": "器官",
+        "edition": "ブリタニカ国際大百科事典 小項目事典（コトバンク）",
+        "loc": "https://kotobank.jp/word/器官-50048",
+        "supports": "器官は組織の集まりである。",
+        "quote": "この組織が集って目的をもった共同の仕事をするとき器官という。"
+      },
+      {
+        "title": "個体",
+        "edition": "世界大百科事典（コトバンク）",
+        "loc": "https://kotobank.jp/word/%E5%80%8B%E4%BD%93-502042",
+        "supports": "個体は一つの生物体である。",
+        "quote": "空間的にまわりから明確に区別され，生存と生殖の単位として不可分の生物体をいう。"
+      },
+      {
+        "title": "器官",
+        "edition": "ブリタニカ国際大百科事典 小項目事典（コトバンク）",
+        "loc": "https://kotobank.jp/word/器官-50048",
+        "supports": "組織は細胞の集まりである。",
+        "quote": "類似の細胞が集って同じような働きをしているとき，これを 組織 といい"
+      }
+    ],
+    "unit": "sci-cell",
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "組織",
+      "器官",
+      "個体",
+      "細胞"
+    ],
+    "why": "組織は、同じような働きをする細胞の集まりである。",
+    "distractorNotes": [
+      "器官は複数の組織から構成される。",
+      "個体は生物の体そのものである。",
+      "細胞は組織を構成する単位である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-20"
+    }
+  },
+  {
+    "id": "sci-bio-0413",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "顕微鏡で対物レンズを別の倍率のものに切り替えるために回す部分を何というか。",
+    "answer": 0,
+    "source": [
+      {
+        "title": "観察実験アシスタント実技研修会",
+        "edition": "富山県総合教育センター、令和6年度、生物2〜3ページ",
+        "loc": "https://www.digirika.tym.ed.jp/wp-content/uploads/R06_01assistent_text.pdf",
+        "supports": "対物レンズを切り替えるとき、レボルバーを回す。",
+        "quote": "レボルバーを回して、対物レンズを倍率の高いものに変える。"
+      },
+      {
+        "title": "顕微鏡についての一般的知識と手入れの仕方",
+        "edition": "兵庫県高等学校教育研究会 理化部会",
+        "loc": "https://dmzcms.hyogo-c.ed.jp/kagakubukai/NC3/jjmanual/general/labware/microscope",
+        "supports": "レボルバーは対物レンズの交換器である。",
+        "quote": "レボルバー‥‥回転式の対物レンズ交換器"
+      },
+      {
+        "title": "顕微鏡についての一般的知識と手入れの仕方",
+        "edition": "兵庫県高等学校教育研究会 理化部会",
+        "loc": "https://dmzcms.hyogo-c.ed.jp/kagakubukai/NC3/jjmanual/general/labware/microscope",
+        "supports": "調節ねじはピント合わせに使う。",
+        "quote": "調節ねじ（粗動ねじ・微動ねじ）‥‥鏡筒またはステージを上下してピントを合わせる装置。"
+      },
+      {
+        "title": "顕微鏡についての一般的知識と手入れの仕方",
+        "edition": "兵庫県高等学校教育研究会 理化部会",
+        "loc": "https://dmzcms.hyogo-c.ed.jp/kagakubukai/NC3/jjmanual/general/labware/microscope",
+        "supports": "接眼レンズは対物レンズの像を拡大する。",
+        "quote": "接眼レンズ‥‥鏡筒の上に差しこむ。対物レンズによって生じた物体の拡大実像をさらに拡大して虚像をつくる。"
+      },
+      {
+        "title": "顕微鏡についての一般的知識と手入れの仕方",
+        "edition": "兵庫県高等学校教育研究会 理化部会",
+        "loc": "https://dmzcms.hyogo-c.ed.jp/kagakubukai/NC3/jjmanual/general/labware/microscope",
+        "supports": "反射鏡は光を反射する鏡である。",
+        "quote": "反射鏡（ミラー）‥‥一面は凹面鏡（高倍率用）、一面は平面鏡（低倍率用）になっていて"
+      }
+    ],
+    "unit": "sci-cell",
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "レボルバー",
+      "調節ねじ",
+      "接眼レンズ",
+      "反射鏡"
+    ],
+    "why": "レボルバーを回して対物レンズを切り替える。",
+    "distractorNotes": [
+      "調節ねじはピントの調節に使う。",
+      "接眼レンズは対物レンズによる像をさらに拡大する。",
+      "反射鏡は光を取り入れる。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-20"
+    }
+  },
+  {
+    "id": "sci-bio-0414",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "生物を数えるとき、例えば一匹のイヌのような、独立した生き物の一つ一つを何というか。",
+    "answer": 3,
+    "source": [
+      {
+        "title": "個体",
+        "edition": "改訂新版 世界大百科事典（コトバンク）",
+        "loc": "https://kotobank.jp/word/個体-502042",
+        "supports": "イヌの一匹一匹は個体として存在する。",
+        "quote": "たとえばイヌ，ネコ，小鳥，ヘビ， カエル ，魚，昆虫，エビ，カニ，クモ，カタツムリ，ミミズ，ヒトデ，カイチュウなどは，いずれも個体として存在している。"
+      },
+      {
+        "title": "器官",
+        "edition": "ブリタニカ国際大百科事典 小項目事典（コトバンク）",
+        "loc": "https://kotobank.jp/word/器官-50048",
+        "supports": "類似する細胞が集まり同様の働きをするものは組織である。",
+        "quote": "類似の細胞が集って同じような働きをしているとき，これを 組織 といい"
+      },
+      {
+        "title": "器官",
+        "edition": "ブリタニカ国際大百科事典 小項目事典（コトバンク）",
+        "loc": "https://kotobank.jp/word/器官-50048",
+        "supports": "器官は組織の集まりである。",
+        "quote": "この組織が集って目的をもった共同の仕事をするとき器官という。"
+      },
+      {
+        "title": "細胞質",
+        "edition": "日本大百科全書（コトバンク）",
+        "loc": "https://kotobank.jp/word/%E7%B4%B0%E8%83%9E%E8%B3%AA-68224",
+        "supports": "細胞質は細胞体の核質以外の部分である。",
+        "quote": "細胞体を構成する原形質のうち核質以外の部分をいう。"
+      }
+    ],
+    "unit": "sci-cell",
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "組織",
+      "器官",
+      "細胞",
+      "個体"
+    ],
+    "why": "例えば、一匹のイヌは一つの個体である。",
+    "distractorNotes": [
+      "組織は同じような働きをする細胞の集まりである。",
+      "器官は組織が集まり共同の仕事をする体の部分である。",
+      "細胞には細胞質がある。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-20"
+    }
+  },
+  {
+    "id": "sci-bio-0415",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "顕微鏡で、接眼レンズの表示が15×、対物レンズの表示が4×のとき、全体では何倍か。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "観察実験アシスタント実技研修会",
+        "edition": "富山県総合教育センター、令和6年度、生物2〜3ページ",
+        "loc": "https://www.digirika.tym.ed.jp/wp-content/uploads/R06_01assistent_text.pdf",
+        "supports": "倍率は接眼レンズと対物レンズの倍率を掛けて求める。",
+        "quote": "接眼レンズの倍率と対物レンズの倍率をかけた値が拡大した倍率になる。"
+      },
+      {
+        "title": "観察実験アシスタント実技研修会",
+        "edition": "富山県総合教育センター、令和6年度、生物2〜3ページ",
+        "loc": "https://www.digirika.tym.ed.jp/wp-content/uploads/R06_01assistent_text.pdf",
+        "supports": "倍率は15×4で求めるので、19倍・45倍・75倍ではない。",
+        "quote": "接眼レンズの倍率と対物レンズの倍率をかけた値が拡大した倍率になる。"
+      }
+    ],
+    "unit": "sci-cell",
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "19倍",
+      "60倍",
+      "45倍",
+      "75倍"
+    ],
+    "why": "全体の倍率は15倍と4倍を掛けた60倍である。",
+    "distractorNotes": [
+      "19倍は15と4を足した値である。",
+      "45倍は15と3を掛けた値である。",
+      "75倍は15と5を掛けた値である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-20"
+    }
+  },
+  {
+    "id": "sci-bio-0416",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "顕微鏡で観察を始めるとき、対物レンズはどの程度の拡大率にするか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "観察実験アシスタント実技研修会",
+        "edition": "富山県総合教育センター、令和6年度、生物2〜3ページ",
+        "loc": "https://www.digirika.tym.ed.jp/wp-content/uploads/R06_01assistent_text.pdf",
+        "supports": "観察を始める際は、最も低倍率の対物レンズを使う。",
+        "quote": "レボルバーを回し最も低倍率の対物レンズをセットする。"
+      }
+    ],
+    "unit": "sci-cell",
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "一番高い倍率",
+      "一番低い倍率",
+      "中間の倍率",
+      "直前に使った倍率"
+    ],
+    "why": "観察を始めるときは一番低い倍率にする。",
+    "distractorNotes": [
+      "一番高い倍率は観察を始めるときには使わない。",
+      "中間の倍率は最も低い倍率ではない。",
+      "直前に使った倍率が最も低いとは限らない。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-20"
+    }
+  },
+  {
+    "id": "sci-bio-0417",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "顕微鏡で、対物レンズとプレパラートを近づける操作は、どのように行うか。",
+    "answer": 0,
+    "source": [
+      {
+        "title": "観察実験アシスタント実技研修会",
+        "edition": "富山県総合教育センター、令和6年度、生物2〜3ページ",
+        "loc": "https://www.digirika.tym.ed.jp/wp-content/uploads/R06_01assistent_text.pdf",
+        "supports": "対物レンズをプレパラートに近づけるときは横から見る。",
+        "quote": "横から見ながら、調節ねじを回し、対物レンズをプレパラートに"
+      },
+      {
+        "title": "顕微鏡についての一般的知識と手入れの仕方",
+        "edition": "兵庫県高等学校教育研究会",
+        "loc": "https://dmzcms.hyogo-c.ed.jp/kagakubukai/NC3/jjmanual/general/labware/microscope",
+        "supports": "近づける際はレンズがプレパラートに当たらないよう側面から見る。",
+        "quote": "この時、レンズがプレパラートに当たらないように、顕微鏡の側面から見ながら注意して近づける。"
+      },
+      {
+        "title": "顕微鏡についての一般的知識と手入れの仕方",
+        "edition": "兵庫県高等学校教育研究会",
+        "loc": "https://dmzcms.hyogo-c.ed.jp/kagakubukai/NC3/jjmanual/general/labware/microscope",
+        "supports": "のぞきながらピントを合わせるときはレンズとプレパラートを遠ざける。",
+        "quote": "ピントを合わす時は、顕微鏡をのぞきながら粗動ねじを回してレンズとプレパラートを少しずつ遠ざける。"
+      },
+      {
+        "title": "顕微鏡についての一般的知識と手入れの仕方",
+        "edition": "兵庫県高等学校教育研究会",
+        "loc": "https://dmzcms.hyogo-c.ed.jp/kagakubukai/NC3/jjmanual/general/labware/microscope",
+        "supports": "反射鏡は光を反射する。",
+        "quote": "反射鏡で反射した光を集光器レンズを用いて集める。"
+      }
+    ],
+    "unit": "sci-cell",
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "横から見ながら",
+      "接眼レンズをのぞきながら",
+      "真上から見ながら",
+      "反射鏡をのぞきながら"
+    ],
+    "why": "横から見ながら、対物レンズとプレパラートの間隔を確認して近づける。",
+    "distractorNotes": [
+      "顕微鏡をのぞきながらピントを合わせるときは、レンズとプレパラートを少しずつ遠ざける。",
+      "レンズがプレパラートに当たらないように、側面から見ながら近づける。",
+      "反射鏡は光を反射するためのものである。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-20"
+    }
+  },
+  {
+    "id": "sci-bio-0418",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "胃や葉のように、いくつかの種類の細胞の集まりが組み合わさって、決まった形とはたらきをもつ部分を何というか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "器官",
+        "edition": "百科事典マイペディア（コトバンク）",
+        "loc": "https://kotobank.jp/word/器官-50048",
+        "supports": "胃は、決まった形と働きを持ち、一般にいくつかの組織から構成される器官である。",
+        "quote": "多細胞生物の体の中で，肺や胃などのように，あるきまった形と働きをもった部分をいい，一般にいくつかの組織から構成される。"
+      },
+      {
+        "title": "器官",
+        "edition": "百科事典マイペディア（コトバンク）",
+        "loc": "https://kotobank.jp/word/器官-50048",
+        "supports": "高等植物では葉が器官の一つである。",
+        "quote": "高等植物では茎，葉，花，根などの器官が区別され"
+      },
+      {
+        "title": "器官",
+        "edition": "ブリタニカ国際大百科事典 小項目事典",
+        "loc": "https://kotobank.jp/word/器官-50048",
+        "supports": "組織は類似する細胞の集まりである。",
+        "quote": "類似の細胞が集って同じような働きをしているとき，これを 組織 といい"
+      },
+      {
+        "title": "個体",
+        "edition": "世界大百科事典",
+        "loc": "https://kotobank.jp/word/個体-502042",
+        "supports": "個体は一つの生物体である。",
+        "quote": "空間的にまわりから明確に区別され，生存と生殖の単位として不可分の生物体をいう。"
+      }
+    ],
+    "choices": [
+      "組織",
+      "器官",
+      "個体",
+      "細胞"
+    ],
+    "why": "器官は複数の組織が組み合わさった部分である。",
+    "distractorNotes": [
+      "組織は似た細胞の集まりである。",
+      "個体は一つの生物体である。",
+      "細胞は組織を構成する。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-20"
+    },
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "unit": "sci-cell"
+  },
+  {
+    "id": "sci-bio-0419",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "顕微鏡で視野の明るさを調節する部分は何か。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "顕微鏡についての一般的知識と手入れの仕方",
+        "edition": "兵庫県高等学校教育研究会",
+        "loc": "https://dmzcms.hyogo-c.ed.jp/kagakubukai/NC3/jjmanual/general/labware/microscope",
+        "supports": "しぼりは光束の太さを調節する。",
+        "quote": "しぼり‥‥光束の太さを調節する。"
+      },
+      {
+        "title": "顕微鏡についての一般的知識と手入れの仕方",
+        "edition": "兵庫県高等学校教育研究会",
+        "loc": "https://dmzcms.hyogo-c.ed.jp/kagakubukai/NC3/jjmanual/general/labware/microscope",
+        "supports": "対物レンズ、接眼レンズ、調節ねじの役割。",
+        "quote": "鏡筒またはステージを上下してピントを合わせる装置。ピントを正確に合わせるには微動ねじを用いる。"
+      },
+      {
+        "title": "顕微鏡についての一般的知識と手入れの仕方",
+        "edition": "兵庫県高等学校教育研究会",
+        "loc": "https://dmzcms.hyogo-c.ed.jp/kagakubukai/NC3/jjmanual/general/labware/microscope",
+        "supports": "対物レンズと接眼レンズで拡大像を作る。",
+        "quote": "対物レンズによって生じた物体の拡大実像をさらに拡大して虚像をつくる。"
+      },
+      {
+        "title": "観察実験アシスタント実技研修会",
+        "edition": "富山県総合教育センター、令和6年度、生物2〜3ページ",
+        "loc": "https://www.digirika.tym.ed.jp/wp-content/uploads/R06_01assistent_text.pdf",
+        "supports": "しぼりは光を通す穴の大きさを変え、光量を調節する。",
+        "quote": "「しぼり」は光を通す穴の大きさを変えることで、光量を調節する。"
+      }
+    ],
+    "choices": [
+      "対物レンズ",
+      "接眼レンズ",
+      "しぼり",
+      "調節ねじ"
+    ],
+    "why": "しぼりで視野の明るさを調節する。",
+    "distractorNotes": [
+      "対物レンズは観察物を拡大する。",
+      "接眼レンズは像を拡大する。",
+      "調節ねじはピントを合わせる。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-20"
+    },
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "unit": "sci-cell"
+  },
+  {
+    "id": "sci-bio-0420",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "アメーバやゾウリムシを、体を構成する基本単位の数に注目して分類した呼び名は何か。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "単細胞生物",
+        "edition": "ブリタニカ国際大百科事典 小項目事典（コトバンク）",
+        "loc": "https://kotobank.jp/word/単細胞生物-95029",
+        "supports": "アメーバ、ゾウリムシは単細胞生物に分類される。",
+        "quote": "単細胞で生活している生物の総称。細菌，原生動物 (アメーバ，ゾウリムシなど)"
+      },
+      {
+        "title": "生物",
+        "edition": "改訂新版 世界大百科事典（コトバンク）",
+        "loc": "https://kotobank.jp/word/生物-546254",
+        "supports": "多細胞生物は複数の細胞からなる。",
+        "quote": "個体が複数の細胞からなるものは 多細胞生物 と呼ばれる。"
+      },
+      {
+        "title": "原核生物",
+        "edition": "百科事典マイペディア（コトバンク）",
+        "loc": "https://kotobank.jp/word/%E5%8E%9F%E6%A0%B8%E7%94%9F%E7%89%A9-60331",
+        "supports": "原核生物は核膜を欠く。",
+        "quote": "核膜、 染色体 、仁などの構造を欠くだけでなく"
+      },
+      {
+        "title": "血管",
+        "edition": "日本大百科全書（コトバンク）",
+        "loc": "https://kotobank.jp/word/%E8%A1%80%E7%AE%A1",
+        "supports": "無脊椎動物には、体液が体腔中を流れるものがある。",
+        "quote": "無脊椎動物は、脊椎動物に比較しうる血管はもたず、血液は、体腔(たいこう)細胞やときには上皮筋細胞によって囲まれた管の内部を通るか、あるいは開放血管系の動物では体腔中を体液とともに流れる。"
+      }
+    ],
+    "choices": [
+      "多細胞生物",
+      "単細胞生物",
+      "原核生物",
+      "無脊椎動物"
+    ],
+    "why": "単細胞生物は一つの細胞でできた生物である。",
+    "distractorNotes": [
+      "多細胞生物は複数の細胞からなる。",
+      "原核生物は核膜をもたない。",
+      "無脊椎動物には、体液が体腔を流れるものがある。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-20"
+    },
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "unit": "sci-cell"
+  }
+]
