@@ -707,5 +707,233 @@
       "by": "Claude・Codex独立2系統＋出典全件照合",
       "date": "2026-12-08"
     }
+  },
+  {
+    "id": "sci-chem2-0015",
+    "type": "choice",
+    "kind": "normal",
+    "q": "酸素と、ほかの1種類の元素が結びついてできた物質を、まとめて何というか。",
+    "answer": 1,
+    "unit": "sci-chem2",
+    "rev": 1,
+    "subject": "science",
+    "tags": [],
+    "choices": [
+      "硫化物",
+      "酸化物",
+      "塩化物",
+      "窒化物"
+    ],
+    "why": "酸素とほかの1種類の元素からなる二元化合物を酸化物というため。",
+    "distractorNotes": [
+      "硫化物は硫黄と陽性元素の化合物である。",
+      "塩化物は塩素と塩素より陽性な元素の化合物である。",
+      "窒化物は窒素と他の元素の化合物である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    },
+    "source": [
+      {
+        "title": "酸化物",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E9%85%B8%E5%8C%96%E7%89%A9-70458",
+        "supports": "酸素と他元素との二元化合物を酸化物という。",
+        "quote": "酸素と他元素との二元化合物の総称。"
+      },
+      {
+        "title": "硫化物",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E7%A1%AB%E5%8C%96%E7%89%A9-149832",
+        "supports": "硫化物は硫黄と陽性元素の化合物である。",
+        "quote": "硫黄と 陽性元素 との化合物。"
+      },
+      {
+        "title": "塩化物",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E5%A1%A9%E5%8C%96%E7%89%A9-38003",
+        "supports": "塩化物は塩素と塩素より陽性な元素との化合物である。",
+        "quote": "塩素と、塩素より陽性な元素との化合物の 総称 。"
+      },
+      {
+        "title": "窒化物",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E7%AA%92%E5%8C%96%E7%89%A9-96290",
+        "supports": "窒化物は窒素と他の元素の化合物である。",
+        "quote": "窒素と他の元素との化合物。"
+      }
+    ]
+  },
+  {
+    "id": "sci-chem2-0016",
+    "type": "choice",
+    "kind": "normal",
+    "q": "ろうそくのろうを、酸素が十分にある状態で完全に燃やすと、主に何ができるか。",
+    "answer": 0,
+    "unit": "sci-chem2",
+    "rev": 1,
+    "subject": "science",
+    "tags": [],
+    "choices": [
+      "二酸化炭素と水",
+      "二酸化硫黄と水",
+      "一酸化炭素と水",
+      "二酸化窒素と水"
+    ],
+    "why": "ろうの成分のパラフィンは炭素と水素からなり、完全燃焼すると二酸化炭素と水ができるため。",
+    "distractorNotes": [
+      "二酸化硫黄は主な生成物ではなく、ろうの完全燃焼では二酸化炭素と水ができる。",
+      "一酸化炭素はガスの不完全燃焼で生じることがあり、ろうの完全燃焼では二酸化炭素が主にできる。",
+      "二酸化窒素は主な生成物ではなく、ろうの完全燃焼では二酸化炭素と水ができる。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    },
+    "source": [
+      {
+        "title": "ろうそくの火にビーカーをかぶせると？",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://nrifd.fdma.go.jp/public_info/kids/p6_combustion/review/index.html",
+        "supports": "ろうそくの炎で水蒸気と二酸化炭素が発生する。",
+        "quote": "火の中で発生した 高温の水蒸気（すいじょうき）と二酸化炭素"
+      },
+      {
+        "title": "産業界の省エネルギー／環境負荷低減に大きく貢献する高性能工業炉",
+        "edition": "NEDO、確認日：2026-12-22",
+        "loc": "https://www.nedo.go.jp/media/practical-realization/201203jifma.html",
+        "supports": "ろうそくのろうの成分であるパラフィンは炭素と水素からできている。",
+        "quote": "炭素と水素でできたロウの成分であるパラフィン"
+      },
+      {
+        "title": "完全燃焼",
+        "edition": "日本機械学会、確認日：2026-12-22",
+        "loc": "https://www.jsme.or.jp/jsme-medwiki/doku.php?id=10%3A1002491",
+        "supports": "炭化水素系燃料の完全燃焼で水と二酸化炭素ができ、燃焼中間生成物は含まれない。",
+        "quote": "水または水蒸気，および二酸化炭素よりなり，残留燃料あるいは燃焼中間生成物を含まない"
+      },
+      {
+        "title": "16.LPガスを安全に使う為のポイント6",
+        "edition": "消防庁、確認日：2026-12-22",
+        "loc": "https://www.fdma.go.jp/relocation/e-college/cat67/cat50/cat48/16lp6.html",
+        "supports": "ガスの不完全燃焼によって一酸化炭素が発生することがある。",
+        "quote": "ガスは不完全燃焼を起こし、その結果一酸化炭素が発生するのです。"
+      }
+    ]
+  },
+  {
+    "id": "sci-chem2-0017",
+    "type": "choice",
+    "kind": "normal",
+    "q": "鉄が空気中で長い時間をかけてさびる変化は、酸素との結びつき方に着目するとどのような変化か。",
+    "answer": 2,
+    "unit": "sci-chem2",
+    "rev": 1,
+    "subject": "science",
+    "tags": [],
+    "choices": [
+      "急激な酸化",
+      "ゆるやかな還元",
+      "ゆるやかな酸化",
+      "急激な還元"
+    ],
+    "why": "鉄は酸素と長い時間をかけて結びつくので、ゆるやかな酸化である。",
+    "distractorNotes": [
+      "鉄のさびは長い時間をかけて進む。",
+      "鉄のさびは酸素と結びつく酸化である。",
+      "鉄のさびは長い時間をかけて進む酸化である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    },
+    "source": [
+      {
+        "title": "酸化と還元について",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2011/01/05/1234912_006.pdf#p50",
+        "supports": "金属がさびることは酸化の例である。",
+        "quote": "酸化では金属がさびることなど"
+      },
+      {
+        "title": "鉄のさびであったまろう？！",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://site.ngk.co.jp/lab/no43/",
+        "supports": "鉄が酸素と結合し酸化鉄へ変化する。",
+        "quote": "これは、酸化という化学反応によるもので、鉄が空気中の酸素と結合して酸化鉄に変化するためです。"
+      },
+      {
+        "title": "鉄のさびであったまろう？！",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://site.ngk.co.jp/lab/no43/",
+        "supports": "鉄の酸化反応はゆっくり進む。",
+        "quote": "鉄の酸化反応はゆっくりと進みますから、ふつうの状態ではさびた鉄から熱を感じることができないのです。"
+      }
+    ]
+  },
+  {
+    "id": "sci-chem2-0018",
+    "type": "choice",
+    "kind": "normal",
+    "q": "製鉄所の高炉で、鉄鉱石にふくまれる酸素を取り除くために、一緒に入れるものは何か。",
+    "answer": 0,
+    "unit": "sci-chem2",
+    "rev": 1,
+    "subject": "science",
+    "tags": [],
+    "choices": [
+      "コークス",
+      "石灰石",
+      "けい砂",
+      "ボーキサイト"
+    ],
+    "why": "コークスに由来する炭素などが鉄鉱石から酸素を取り除き、鉄を取り出すため。",
+    "distractorNotes": [
+      "石灰石は不純物と結びついてスラグを作る。",
+      "けい砂はガラスの主な原料である。",
+      "ボーキサイトはアルミニウムの主要原料である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    },
+    "source": [
+      {
+        "title": "水素を使った CO 2  排出量実質ゼロの革新的な製鉄プロセスの実現へ",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://green-innovation.nedo.go.jp/article/iron-steelmaking/",
+        "supports": "高炉法では鉄鉱石とコークスを高炉に入れる。",
+        "quote": "鉄鉱石とコークスを高炉に投入し、高炉の中で鉄鉱石を溶解して作る。"
+      },
+      {
+        "title": "石灰石鉱業とは",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://www.limestone.gr.jp/introduction/about/",
+        "supports": "石灰石は高炉で不純物と化合しスラグを作る。",
+        "quote": "石灰石は製鉄所の高炉に鉄鉱石やコークスと共に投入され、鉄原料中の不純物と化合してスラグをつくる働きをします"
+      },
+      {
+        "title": "製銑工程",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://www.nipponsteel.com/company/tour/process01.html",
+        "supports": "鉄鉱石はコークスにより還元される。",
+        "quote": "第1に鉄鉱石を炭素で還元して鉄分を取り出すこと"
+      },
+      {
+        "title": "ガラスの原料",
+        "edition": "日本硝子製品工業会、確認日：2026-12-22",
+        "loc": "https://www.glassman.or.jp/know_05.html",
+        "supports": "けい砂は普通のガラスの主な原料である。",
+        "quote": "普通のガラスは、珪砂・ソーダ灰・石灰が主な原料で"
+      },
+      {
+        "title": "インドネシア、ボーキサイト鉱石の輸出禁止を実施",
+        "edition": "日本貿易振興機構、確認日：2026-12-22",
+        "loc": "https://www.jetro.go.jp/biznews/2023/06/2ebd7d304bb8166a.html",
+        "supports": "ボーキサイトはアルミニウムの主要原料である。",
+        "quote": "ボーキサイトは、主にアルミニウムの主要原料として使用される。"
+      }
+    ]
   }
 ]

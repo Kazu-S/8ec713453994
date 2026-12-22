@@ -1,0 +1,906 @@
+[
+  {
+    "id": "soc-geo-kinki-0001",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "滋賀県にあり、瀬田川が直接流れ出る湖は？",
+    "answer": 1,
+    "source": [
+      {
+        "title": "琵琶湖・淀川流域の概要",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://www.mlit.go.jp/river/toukei_chousa/kasen/jiten/nihon_kawa/0608_setagawa/0608_setagawa_00.html",
+        "supports": "琵琶湖から瀬田川へ水が流出する。",
+        "quote": "唯一の自然流出河川の瀬田川から宇治川を通り"
+      },
+      {
+        "title": "余呉湖",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E4%BD%99%E5%91%89%E6%B9%96",
+        "supports": "余呉湖は琵琶湖の北にある。",
+        "quote": "滋賀県 長浜市 、 琵琶湖 の北にある"
+      },
+      {
+        "title": "知明湖",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E7%9F%A5%E6%98%8E%E6%B9%96",
+        "supports": "知明湖は兵庫県川西市のダム湖である。",
+        "quote": "兵庫県川西市一庫(ひとくら)の淀川水系猪名川支川一庫大路次川にある 一庫ダム の ダム湖"
+      },
+      {
+        "title": "青蓮寺湖",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E9%9D%92%E8%93%AE%E5%AF%BA%E6%B9%96",
+        "supports": "青蓮寺湖は三重県名張市にある。",
+        "quote": "三重県名張市"
+      }
+    ],
+    "unit": "geo-kinki",
+    "subject": "social",
+    "choices": [
+      "余呉湖",
+      "琵琶湖",
+      "知明湖",
+      "青蓮寺湖"
+    ],
+    "why": "琵琶湖は瀬田川を通して水を流し出す。",
+    "distractorNotes": [
+      "余呉湖は琵琶湖の北に位置する。",
+      "知明湖は兵庫県川西市のダム湖である。",
+      "青蓮寺湖は三重県名張市にある。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "id": "soc-geo-kinki-0002",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "滋賀県から流れ出た水が、京都府内で支流と合流した後、大阪湾に注ぐ川は？",
+    "answer": 2,
+    "source": [
+      {
+        "title": "琵琶湖・淀川流域の概要",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://www.mlit.go.jp/river/toukei_chousa/kasen/jiten/nihon_kawa/0608_setagawa/0608_setagawa_00.html",
+        "supports": "瀬田川から宇治川を経た水は合流後、淀川となり大阪湾に注ぐ。",
+        "quote": "木津川、桂川と合流し、淀川となって大阪湾に注いでいます。"
+      },
+      {
+        "title": "由良川",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E7%94%B1%E8%89%AF%E5%B7%9D",
+        "supports": "由良川は若狭湾に注ぐ。",
+        "quote": "若狭湾 に注ぐ"
+      },
+      {
+        "title": "紀ノ川",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E7%B4%80%E3%81%AE%E5%B7%9D",
+        "supports": "紀ノ川は紀淡海峡に注ぐ。",
+        "quote": "和歌山県北部を西流して 紀淡海峡 に注ぐ"
+      },
+      {
+        "title": "熊野川",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E7%86%8A%E9%87%8E%E5%B7%9D",
+        "supports": "熊野川は熊野灘に注ぐ。",
+        "quote": "熊野灘  くまのなだ   に注ぐ"
+      }
+    ],
+    "unit": "geo-kinki",
+    "subject": "social",
+    "choices": [
+      "由良川",
+      "紀の川",
+      "淀川",
+      "熊野川"
+    ],
+    "why": "淀川は湖から流れ出た水が支流と合流して大阪湾に注ぐ川である。",
+    "distractorNotes": [
+      "由良川は若狭湾に注ぐ。",
+      "紀の川は紀淡海峡に注ぐ。",
+      "熊野川は熊野灘に注ぐ。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "id": "soc-geo-kinki-0003",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "近畿地方の南に突き出た半島の大部分を占め、奈良県・和歌山県・三重県にまたがる、けわしい山々の連なりを何というか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "紀伊山地（精選版 日本国語大辞典）",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E7%B4%80%E4%BC%8A%E5%B1%B1%E5%9C%B0-49847",
+        "supports": "紀伊山地は紀伊半島の大部分を占める山地である。",
+        "quote": "紀伊半島の大部分を占める山地。"
+      },
+      {
+        "title": "吉野熊野国立公園（日本大百科全書）",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E5%90%89%E9%87%8E%E7%86%8A%E9%87%8E%E5%9B%BD%E7%AB%8B%E5%85%AC%E5%9C%92-146204",
+        "supports": "奈良・和歌山・三重の3県にまたがる公園は、紀伊山地の一部の山岳地などを含む。",
+        "quote": "紀伊半島南東部、奈良、和歌山、三重の3県にまたがる国立公園。"
+      },
+      {
+        "title": "生駒山地",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/生駒山地-30354",
+        "supports": "デジタル大辞泉：生駒山地は大阪府と奈良県の境にある。",
+        "quote": "大阪府 と 奈良県 の境にある 山地"
+      },
+      {
+        "title": "比良山地",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/比良山地-121546",
+        "supports": "日本歴史地名大系：比良山地は琵琶湖の西にある。",
+        "quote": "湖西の中央部から北部にかけての約三〇キロにわたって南北に連なる山地。"
+      },
+      {
+        "title": "六甲山地",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/六甲山地-153064",
+        "supports": "デジタル大辞泉：六甲山地は兵庫県南東部にある。",
+        "quote": "兵庫県南東部、神戸市 市街地 の背後に 東西 に広がる 山地"
+      },
+      {
+        "title": "紀伊山地",
+        "edition": "ブリタニカ国際大百科事典、確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E7%B4%80%E4%BC%8A%E5%B1%B1%E5%9C%B0-49847?r6=1",
+        "supports": "紀伊山地は和歌山県・三重県・奈良県にまたがる。",
+        "quote": "和歌山 県，三重県，奈良県にまたがる。"
+      }
+    ],
+    "unit": "geo-kinki",
+    "subject": "social",
+    "choices": [
+      "生駒山地",
+      "紀伊山地",
+      "比良山地",
+      "六甲山地"
+    ],
+    "why": "紀伊山地は近畿地方の南に突き出た紀伊半島の大部分を占めるため。",
+    "distractorNotes": [
+      "生駒山地は大阪府と奈良県の境にある。",
+      "比良山地は琵琶湖の西にある。",
+      "六甲山地は兵庫県南東部にある。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "id": "soc-geo-kinki-0004",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "奈良県の吉野地域で古くから営まれ、苗木を狭い間隔で植えて育てる産業は？",
+    "answer": 0,
+    "source": [
+      {
+        "title": "奈良の木のストーリー",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://www.pref.nara.jp/site/naranoki/story/index.html",
+        "supports": "吉野地域では密集して苗木を植える林業が営まれる。",
+        "quote": "しかし吉野林業では、1haあたり8,000〜12,000本。"
+      },
+      {
+        "title": "漁業",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E6%BC%81%E6%A5%AD",
+        "supports": "漁業は魚介類を捕獲する産業である。",
+        "quote": "魚介類の捕獲・採取や養殖などを行う産業。"
+      },
+      {
+        "title": "鉱業",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E9%89%B1%E6%A5%AD",
+        "supports": "鉱業は鉱物を採掘する産業である。",
+        "quote": "有用鉱物を探査・採掘し、それらを原料として加工・処理し、社会に供給する産業。"
+      },
+      {
+        "title": "製塩",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E8%A3%BD%E5%A1%A9",
+        "supports": "製塩は海水などから食塩を製造する。",
+        "quote": "海水 や 岩塩 などから 食塩 を 製造 すること。"
+      }
+    ],
+    "unit": "geo-kinki",
+    "subject": "social",
+    "choices": [
+      "林業",
+      "漁業",
+      "鉱業",
+      "製塩"
+    ],
+    "why": "吉野の林業では苗木を密に植えて育て、木材を生産するため。",
+    "distractorNotes": [
+      "漁業は魚介類などをとる産業である。",
+      "鉱業は鉱物資源を採掘する産業である。",
+      "製塩は海水などから塩を製造する。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "id": "soc-geo-kinki-0005",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "和歌山県のみなべ町や田辺市が産地で、果実を塩漬けにして干す加工でも知られる果樹は？",
+    "answer": 3,
+    "source": [
+      {
+        "title": "【特集】nostalgic emotions 〜古き良き和歌山〜 -世界農業遺産、四百年以上続く和歌山の里山-",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://www.pref.wakayama.lg.jp/prefg/000200/nagomi/w60/06_07/index.html",
+        "supports": "和歌山県のみなべ・田辺は梅の産地である。",
+        "quote": "和歌山県の梅の産地、みなべ・田辺。"
+      },
+      {
+        "title": "柿",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E6%9F%BF",
+        "supports": "柿には甘柿がある。",
+        "quote": "甘柿には 富有 ・ 次郎 ・ 御所 など"
+      },
+      {
+        "title": "桃",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E6%A1%83",
+        "supports": "桃の果実は球形で核がある。",
+        "quote": "果実は球形で大きく、核がある。"
+      },
+      {
+        "title": "栗",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E6%A0%97",
+        "supports": "栗の果実はいがに包まれる。",
+        "quote": "果実は熟すと裂開する扁球形のいがに包まれており"
+      },
+      {
+        "title": "みなべ町の特産物",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://www.town.minabe.lg.jp/tyousei/01/tokusan.html",
+        "supports": "梅は梅干しに加工される。",
+        "quote": "梅干は、白干梅やしそ梅など伝統の味わい"
+      },
+      {
+        "title": "世界農業遺産「みなべ・田辺の梅システム」に関する Q&A",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://www.giahs-minabetanabe.jp/faq/",
+        "supports": "収穫した梅を塩漬けして天日干しする。",
+        "quote": "農家が、収穫した梅の塩漬け、天日干し（白干し）を行っている"
+      }
+    ],
+    "unit": "geo-kinki",
+    "subject": "social",
+    "choices": [
+      "柿",
+      "桃",
+      "栗",
+      "梅"
+    ],
+    "why": "梅はみなべ町や田辺市で栽培され、果実を塩漬けにして干す梅干しに加工されるため。",
+    "distractorNotes": [
+      "柿は甘柿や渋柿に分かれる。",
+      "桃の果実は球形で核がある。",
+      "栗の果実はいがに包まれる。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "id": "soc-geo-kinki-0006",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "福井県南部から京都府北部にかけて、入り組んだ海岸線が続く日本海側の大きな湾を何というか。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "若狭湾（日本大百科全書）",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E8%8B%A5%E7%8B%AD%E6%B9%BE-153877",
+        "supports": "若狭湾は福井県側から京都府側に及ぶ日本海側の湾で、リアス海岸を示す。",
+        "quote": "日本海側の大湾。本州島の長軸の折れ曲がりと関係する陥没性の湾入で、典型的なリアス海岸を示し"
+      },
+      {
+        "title": "大阪湾",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/大阪湾",
+        "supports": "精選版 日本国語大辞典：大阪湾は瀬戸内海東端にある。",
+        "quote": "瀬戸内海東端、淡路島の東側の海域。"
+      },
+      {
+        "title": "伊勢湾",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/伊勢湾-30983",
+        "supports": "精選版 日本国語大辞典：伊勢湾は愛知県と三重県にまたがる。",
+        "quote": "愛知県と三重県にまたがる太平洋岸の内海。"
+      },
+      {
+        "title": "英虞湾",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/英虞湾-24761",
+        "supports": "精選版 日本国語大辞典：英虞湾は三重県の志摩半島南部にある。",
+        "quote": "三重県、志摩半島南部にある湾。"
+      },
+      {
+        "title": "若狭湾、舞鶴湾、宮津湾及び阿蘇海流域",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://www.pref.kyoto.jp/suishitu/jyoujikanshi/wakasawan.html",
+        "supports": "若狭湾は福井県から京都府にかけての湾である。",
+        "quote": "若狭湾は、福井県から京都府にかけての海岸を形成する"
+      }
+    ],
+    "unit": "geo-kinki",
+    "subject": "social",
+    "choices": [
+      "大阪湾",
+      "伊勢湾",
+      "若狭湾",
+      "英虞湾"
+    ],
+    "why": "若狭湾は福井県から京都府にかけて広がり、入り組んだ海岸をもつ。",
+    "distractorNotes": [
+      "大阪湾は瀬戸内海の東部にある。",
+      "伊勢湾は三重県と愛知県に面する。",
+      "英虞湾は三重県の志摩半島にある。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "id": "soc-geo-kinki-0007",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "三重県南部の波の穏やかな入り組んだ海岸で、アコヤガイを使って養殖する宝石は？",
+    "answer": 1,
+    "source": [
+      {
+        "title": "真珠貝（アコヤガイ）の貝柱",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://www.pref.mie.lg.jp/suigi/hp/78567017349.htm",
+        "supports": "三重県南部ではアコヤガイを用いた真珠養殖が盛んである。",
+        "quote": "アコヤガイを用いた真珠養殖が盛んです。"
+      },
+      {
+        "title": "珊瑚",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E7%8F%8A%E7%91%9A",
+        "supports": "珊瑚はサンゴの骨軸を装飾用に使う。",
+        "quote": "個虫が死んで 石灰質 の硬い骨軸が残ったものを装飾用に利用。"
+      },
+      {
+        "title": "琥珀",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E7%90%A5%E7%8F%80",
+        "supports": "琥珀は樹脂の化石である。",
+        "quote": "地質時代 の 樹脂 の 化石"
+      },
+      {
+        "title": "瑪瑙",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E7%91%AA%E7%91%99",
+        "supports": "瑪瑙は石英の結晶の集合体である。",
+        "quote": "石英 の 結晶 の 集合体"
+      }
+    ],
+    "unit": "geo-kinki",
+    "subject": "social",
+    "choices": [
+      "珊瑚",
+      "真珠",
+      "琥珀",
+      "瑪瑙"
+    ],
+    "why": "真珠はアコヤガイを用い、穏やかな入り江で養殖される。",
+    "distractorNotes": [
+      "珊瑚はサンゴの骨軸を装飾用に使う。",
+      "琥珀は樹脂の化石である。",
+      "瑪瑙は石英の結晶の集合体である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "id": "soc-geo-kinki-0008",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "瀬戸内海で最も大きな島で、たまねぎの産地として知られるのはどこか。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "兵庫県　JAあわじ島 ～伝統を引き継ぎ、進化し続ける「淡路島たまねぎ」～",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://vegetable.alic.go.jp/yasaijoho/santi/2303_santi1.html",
+        "supports": "淡路島は瀬戸内海最大の島で、たまねぎの産地である。",
+        "quote": "四国とは鳴門海峡で隔てられた瀬戸内海最大の島である。"
+      },
+      {
+        "title": "兵庫県　JAあわじ島 ～伝統を引き継ぎ、進化し続ける「淡路島たまねぎ」～",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://vegetable.alic.go.jp/yasaijoho/santi/2303_santi1.html",
+        "supports": "淡路島はたまねぎの大産地である。",
+        "quote": "淡路島に適した品種改良が行われ、淡路島内で栽培が広がった。"
+      },
+      {
+        "title": "家島",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E5%AE%B6%E5%B3%B6",
+        "supports": "家島は家島諸島の主島である。",
+        "quote": "家島諸島 の主島"
+      },
+      {
+        "title": "沼島",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E6%B2%BC%E5%B3%B6",
+        "supports": "沼島は淡路島の南にある。",
+        "quote": "淡路島 の 南方 にある島"
+      },
+      {
+        "title": "男鹿島",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E7%94%B7%E9%B9%BF%E5%B3%B6",
+        "supports": "男鹿島は姫路市に属する。",
+        "quote": "姫路市 (ひめじし)に属す。"
+      }
+    ],
+    "unit": "geo-kinki",
+    "subject": "social",
+    "choices": [
+      "家島",
+      "沼島",
+      "淡路島",
+      "男鹿島"
+    ],
+    "why": "淡路島は瀬戸内海で最大の島で、たまねぎの栽培が広がった。",
+    "distractorNotes": [
+      "家島は家島諸島の主島である。",
+      "沼島は淡路島の南にある。",
+      "男鹿島は姫路市に属する。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "id": "soc-geo-kinki-0009",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "大阪湾の沿岸を中心に重化学の工場が集まって発達した地域は、何とよばれるか。",
+    "answer": 0,
+    "source": [
+      {
+        "title": "阪神工業地帯",
+        "edition": "精選版 日本国語大辞典、確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E9%98%AA%E7%A5%9E%E5%B7%A5%E6%A5%AD%E5%9C%B0%E5%B8%AF-118141",
+        "supports": "阪神工業地帯は大阪湾沿岸で発達し、重化学工業地帯となった。",
+        "quote": "大阪・神戸の両市を中核として大阪湾沿岸に発達している 工業地帯"
+      },
+      {
+        "title": "京浜工業地帯",
+        "edition": "日本大百科全書、確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/京浜工業地帯-59134",
+        "supports": "京浜工業地帯は東京・川崎・横浜を中心に広がる。",
+        "quote": "東京、川崎、横浜を中心として東京湾西岸の臨海地域から内陸部に広がる"
+      },
+      {
+        "title": "中京工業地帯",
+        "edition": "デジタル大辞泉、確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/中京工業地帯-97139",
+        "supports": "中京工業地帯は名古屋市を中心とする。",
+        "quote": "名古屋市 を中心に、愛知・岐阜・三重の3県にまたがる 工業地帯"
+      },
+      {
+        "title": "瀬戸内工業地域",
+        "edition": "百科事典マイペディア、確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/瀬戸内工業地域-1179722",
+        "supports": "瀬戸内工業地域は瀬戸内海沿岸に分布する。",
+        "quote": "瀬戸内海沿岸に分布する工業地域。"
+      }
+    ],
+    "unit": "geo-kinki",
+    "subject": "social",
+    "choices": [
+      "阪神工業地帯",
+      "京浜工業地帯",
+      "中京工業地帯",
+      "瀬戸内工業地域"
+    ],
+    "why": "阪神工業地帯は大阪・神戸を中心に大阪湾沿岸で発達し、重化学工業が集まるため。",
+    "distractorNotes": [
+      "京浜工業地帯は東京・川崎・横浜を中心に広がる。",
+      "中京工業地帯は名古屋市を中心に広がる。",
+      "瀬戸内工業地域は瀬戸内海沿岸に分布する。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "id": "soc-geo-kinki-0010",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "滋賀県の大きな湖で赤潮が発生したことをきっかけに、住民がりんをふくむ合成洗剤の使用をやめようと広げた取り組みを何というか。",
+    "answer": 0,
+    "source": [
+      {
+        "title": "県民の声ひろば（合成洗剤の使用、販売などについて）",
+        "edition": "滋賀県、確認日：2026-12-22",
+        "loc": "https://www.pref.shiga.lg.jp/ab00/9957.html",
+        "supports": "淡水赤潮の発生を機に、りんを含む洗剤をやめ粉石けんを使う運動が始まった。",
+        "quote": "りんを含む洗剤の使用をやめて粉石けんを使おうという、いわゆる「石けん運動」が始まりました。"
+      },
+      {
+        "title": "針江地区",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://www.env.go.jp/nature/satoyama/satonavi/initiative/kokunai/310.html",
+        "supports": "琵琶湖周辺ではヨシ群落の維持管理のためヨシ刈りを行う。",
+        "quote": "ヨシ群落の維持管理には毎年ボランティアを募集して、ヨシ刈りからヨシ焼きまでを行い"
+      },
+      {
+        "title": "7月1日「びわ湖の日」",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://www.pref.shiga.lg.jp/de00/2886.html",
+        "supports": "琵琶湖の湖岸などで清掃活動が行われる。",
+        "quote": "県内全域で湖岸や河川の清掃活動"
+      },
+      {
+        "title": "第1節　地域循環共生圏の実践・実装",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://www.env.go.jp/policy/hakusyo/r06/html/hj24010301.html",
+        "supports": "滋賀県の菜の花エコプロジェクトでは菜の花を栽培する。",
+        "quote": "菜の花栽培を含む菜たね油の製造"
+      },
+      {
+        "title": "白王・円山",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://www.env.go.jp/nature/satoyama/25_shiga/no25-7.html",
+        "supports": "西の湖ではヨシ刈り運動が行われる。",
+        "quote": "企業メセナとしてのヨシ刈り運動"
+      }
+    ],
+    "unit": "geo-kinki",
+    "subject": "social",
+    "choices": [
+      "石けん運動",
+      "ヨシ刈り運動",
+      "湖岸清掃活動",
+      "菜の花栽培活動"
+    ],
+    "why": "石けん運動は赤潮の発生を機に、りんを含む洗剤から粉石けんへの切り替えを広げた。",
+    "distractorNotes": [
+      "ヨシ刈り運動はヨシ群落の維持管理に取り組む。",
+      "湖岸清掃活動は湖岸の清掃に取り組む。",
+      "菜の花栽培活動は菜の花を育てる取り組みである。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "id": "soc-geo-kinki-0011",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "京都市の上京区を中心に発展し、色糸を使った華やかな帯などが作られる伝統的な織物は？",
+    "answer": 0,
+    "source": [
+      {
+        "title": "国指定伝統的工芸品（染織）",
+        "edition": "京都市、確認日：2026-12-22",
+        "loc": "https://www.city.kyoto.lg.jp/sankan/page/0000041367.html",
+        "supports": "上京区を中心に発展した西陣織には色糸を使ったものがあり、帯などを生産する。",
+        "quote": "西陣織には，多くの種類があり，色糸を使った絢爛豪華なものがたくさんあります。"
+      },
+      {
+        "title": "丹後ちりめん",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E4%B8%B9%E5%BE%8C%E3%81%A1%E3%82%8A%E3%82%81%E3%82%93",
+        "supports": "丹後ちりめんは丹後地方が産地である。",
+        "quote": "丹後地方 に 産地 が形成された"
+      },
+      {
+        "title": "近江上布",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E8%BF%91%E6%B1%9F%E4%B8%8A%E5%B8%83",
+        "supports": "近江上布は麻織物である。",
+        "quote": "鎌倉時代 から 発展 した 麻織物"
+      },
+      {
+        "title": "播州織",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E6%92%AD%E5%B7%9E%E7%B9%94",
+        "supports": "播州織は兵庫県の織物である。",
+        "quote": "兵庫県西脇市・ 加西市 ・ 加東市 ・ 丹波市 及び多可郡多可町で生産される先染め 織物"
+      }
+    ],
+    "unit": "geo-kinki",
+    "subject": "social",
+    "choices": [
+      "西陣織",
+      "丹後ちりめん",
+      "近江上布",
+      "播州織"
+    ],
+    "why": "西陣織は京都市の西陣で発展し、色糸を使う帯などを生産する。",
+    "distractorNotes": [
+      "丹後ちりめんは京都府北部で作られる絹織物である。",
+      "近江上布は滋賀県で作られる麻織物である。",
+      "播州織は兵庫県で作られる織物である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "id": "soc-geo-kinki-0012",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "大阪府の吹田市と豊中市にまたがる、日本で初めての大規模な計画的住宅都市は？",
+    "answer": 3,
+    "source": [
+      {
+        "title": "千里ニュータウン",
+        "edition": "ブリタニカ国際大百科事典 小項目事典、確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E5%8D%83%E9%87%8C%E3%81%AB%E3%82%85%E3%83%BC%E3%81%9F%E3%81%86%E3%82%93-3182590",
+        "supports": "吹田市と豊中市にまたがる日本最初の大規模な住宅都市である。",
+        "quote": "大阪府吹田市，豊中市にまたがる千里丘陵中央部の住宅地区。"
+      },
+      {
+        "title": "堺市",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E5%A0%BA%E5%B8%82",
+        "supports": "堺市に泉北ニュータウンが建設された。",
+        "quote": "泉北ニュータウン が建設され"
+      },
+      {
+        "title": "須磨ニュータウンの歴史",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://www.city.kobe.lg.jp/i73375/kuyakusho/sumaku/syokaitorikumi/sumanewtown/nthistory.html",
+        "supports": "須磨ニュータウンは神戸市にある。",
+        "quote": "須磨ニュータウンは、神戸の都心「三宮」の西方約10kmの須磨区と垂水区の境界に位置し"
+      },
+      {
+        "title": "須磨ニュータウンの歴史",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://www.city.kobe.lg.jp/i73375/kuyakusho/sumaku/syokaitorikumi/sumanewtown/nthistory.html",
+        "supports": "神戸市に西神ニュータウンが造成された。",
+        "quote": "西神ニュータウンの造成や六甲アイランドの埋め立てにも利用されました。"
+      }
+    ],
+    "unit": "geo-kinki",
+    "subject": "social",
+    "choices": [
+      "泉北ニュータウン",
+      "須磨ニュータウン",
+      "西神ニュータウン",
+      "千里ニュータウン"
+    ],
+    "why": "千里ニュータウンは吹田市と豊中市にまたがり、計画的に建設された住宅都市である。",
+    "distractorNotes": [
+      "泉北ニュータウンは堺市にある。",
+      "須磨ニュータウンは神戸市にある。",
+      "西神ニュータウンは神戸市にある。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "id": "soc-geo-kinki-0013",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "全国高校ラグビー大会が開かれる花園ラグビー場があり、ものづくりの中小企業が集まることで知られる市は？",
+    "answer": 2,
+    "source": [
+      {
+        "title": "65歳からもぐいぐい進もう！社会参加とコミュニティー形成で、「楽しい」が合言葉の地域づくり",
+        "edition": "大阪府、確認日：2026-12-22",
+        "loc": "https://eemachi.pref.osaka.lg.jp/activity/higashiosaka/",
+        "supports": "東大阪市は技術力の高い中小企業が集積するものづくりのまちとして知られる。",
+        "quote": "技術力が高い中小企業が集積する「モノづくりのまち」としても知られています。"
+      },
+      {
+        "title": "施設案内　ベイコム陸上競技場(尼崎市記念公園)",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://www.city.amagasaki.hyogo.jp/map/1000379/1000417/1000819.html",
+        "supports": "尼崎市にベイコム陸上競技場がある。",
+        "quote": "ベイコム陸上競技場(尼崎市記念公園)"
+      },
+      {
+        "title": "堺市",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/堺市",
+        "supports": "日本歴史地名大系：堺市は大阪湾に面する。",
+        "quote": "大阪府のほぼ中央部、大阪湾に臨んで位置する。"
+      },
+      {
+        "title": "八尾市",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/八尾市-143412",
+        "supports": "日本歴史地名大系：八尾市の北は東大阪市である。",
+        "quote": "大阪平野東部に位置。北は東大阪市"
+      },
+      {
+        "title": "今年度の『OSAKA FUNtast!c SPORTS PROJECT』キックオフイベントを開催します",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://www.pref.osaka.lg.jp/hodo/fumin/o070110/prs_51188.html",
+        "supports": "花園ラグビー場は東大阪市にある。",
+        "quote": "東大阪市花園ラグビー場(東大阪市松原南1丁目1-1)"
+      },
+      {
+        "title": "全国高等学校ラグビーフットボール大会とは",
+        "edition": "J SPORTS、確認日：2026-12-22",
+        "loc": "https://www.jsports.co.jp/rugby/allhighschool/about/",
+        "supports": "全国高等学校ラグビーフットボール大会は東大阪市花園ラグビー場で開催される。",
+        "quote": "大阪府の「東大阪市花園ラグビー場」で開催される高校チャンピオンを決める大会で、正式名称は「全国高等学校ラグビーフットボール大会」"
+      }
+    ],
+    "unit": "geo-kinki",
+    "subject": "social",
+    "choices": [
+      "尼崎市",
+      "堺市",
+      "東大阪市",
+      "八尾市"
+    ],
+    "why": "東大阪市には花園ラグビー場があり、中小企業が集まるものづくりのまちとして知られるため。",
+    "distractorNotes": [
+      "尼崎市にはベイコム陸上競技場がある。",
+      "堺市は大阪湾に面する。",
+      "八尾市は東大阪市の南に接する。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "id": "soc-geo-kinki-0014",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "京都市が市街地の建物の高さに上限を設けたり、屋外の看板を規制したりして守ろうとしているものは何か。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "京都らしい美しい景観を保全・継承する取組",
+        "edition": "京都市、確認日：2026-12-22",
+        "loc": "https://www.city.kyoto.lg.jp/sogo/page/0000305161.html",
+        "supports": "京都市は建築物の高さと屋外広告物を規制して景観を守る。",
+        "quote": "市内中心部の建築物に高さ規制を設け、建築物や屋外広告物に対し、周囲の自然環境や歴史的な町並みとの調和したデザインを求め"
+      }
+    ],
+    "unit": "geo-kinki",
+    "subject": "social",
+    "choices": [
+      "地下水の水質",
+      "歴史的な景観",
+      "里山の生態系",
+      "漁場の資源"
+    ],
+    "why": "京都市は建物の高さや屋外広告物の規制によって、歴史的な景観を守ろうとしているため。",
+    "distractorNotes": [
+      "地下水の水質は建物や看板の景観規制が守ろうとする対象ではない。",
+      "この規制は里山の生態系ではなく、歴史的な景観を守るためのものである。",
+      "この規制は漁場の資源ではなく、歴史的な景観を守るためのものである。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "id": "soc-geo-kinki-0015",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "堺泉北港の周辺に見られるような、石油精製や石油化学などの工場が集まり、互いに関連して生産する工場群を何というか。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "堺泉北港の概要",
+        "edition": "国土交通省、確認日：2026-12-22",
+        "loc": "https://www.pa.kkr.mlit.go.jp/osakaport/sea/senboku_outline.html",
+        "supports": "堺泉北港には石油精製・石油化学などの工場がコンビナートを形成している。",
+        "quote": "石油精製・石油化学・都市ガス製造工場等がコンビナートを形成し"
+      },
+      {
+        "title": "コンビナート",
+        "edition": "世界大百科事典、確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E3%81%93%E3%82%93%E3%81%B3%E3%81%AA%E3%83%BC%E3%81%A8-3152332",
+        "supports": "技術的に関連する複数の工場が隣接し生産を行う形態をコンビナートという。",
+        "quote": "技術的に相互に連関する複数の工場，あるいは製造工程のうえで前後関係にある複数の工場が"
+      },
+      {
+        "title": "テクノポリス",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E3%81%A6%E3%81%8F%E3%81%AE%E3%81%BD%E3%82%8A%E3%81%99-3159822",
+        "supports": "先端技術産業や研究機関を中核とする都市。",
+        "quote": "先端技術産業 や 大学 ・研究機関を 中核 として 地域経済 の 発展 を目ざす高度技術集積 都市"
+      },
+      {
+        "title": "ニュータウン",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E3%81%AB%E3%82%85%E3%83%BC%E3%81%9F%E3%81%86%E3%82%93-3162483",
+        "supports": "大都市周辺に計画的に建設された住宅団地など。",
+        "quote": "大都市 周辺に 計画 的に建設した 衛星都市 や 住宅団地"
+      },
+      {
+        "title": "ターミナル",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E3%81%9F%E3%83%BC%E3%81%BF%E3%81%AA%E3%82%8B-3213522",
+        "supports": "交通機関が集中する場所。",
+        "quote": "多くの交通機関が集中する所。"
+      }
+    ],
+    "unit": "geo-kinki",
+    "subject": "social",
+    "choices": [
+      "テクノポリス",
+      "ニュータウン",
+      "コンビナート",
+      "ターミナル"
+    ],
+    "why": "コンビナートは関連する複数の工場が集まり、生産を行う工場群であるため。",
+    "distractorNotes": [
+      "テクノポリスは先端技術産業や研究機関などを中核とする都市である。",
+      "ニュータウンは大都市周辺に計画的に建設された住宅団地などである。",
+      "ターミナルは多くの交通機関が集中する場所である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    }
+  }
+]

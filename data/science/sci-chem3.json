@@ -500,5 +500,256 @@
     "cards": [
       "card-sci-0006"
     ]
+  },
+  {
+    "id": "sci-chem3-0013",
+    "type": "choice",
+    "kind": "normal",
+    "q": "銅1.6 gを十分な空気中で加熱し、完全にCuOにした。できたCuOは何gか。結びつく銅と酸素の質量の比は、銅：酸素＝4：1とする。",
+    "answer": 2,
+    "unit": "sci-chem3",
+    "rev": 1,
+    "subject": "science",
+    "tags": [],
+    "choices": [
+      "1.6 g",
+      "1.8 g",
+      "2.0 g",
+      "2.4 g"
+    ],
+    "why": "銅1.6 gに結びつく酸素は0.4 gなので、合わせて2.0 gになる。",
+    "distractorNotes": [
+      "銅に結びつく酸素の質量を加えていない。",
+      "結びつく酸素は0.2 gではなく0.4 gである。",
+      "結びつく酸素は0.8 gではなく0.4 gである。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    },
+    "source": [
+      {
+        "title": "理科 2 化学変化と原子・分子(質量変化の規則性) ＜基本問題①＞",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/yaruki/rika/documents/14r02.pdf#p4",
+        "supports": "銅2.0 gと酸素0.5 gが化合する。",
+        "quote": "表から銅粉が 2.0ｇの時に化合する酸素の量は 0.5ｇ"
+      }
+    ]
+  },
+  {
+    "id": "sci-chem3-0014",
+    "type": "choice",
+    "kind": "normal",
+    "q": "銅3.0 gを空気中で加熱したところ、酸素が0.5 g結びついてできたものは酸化銅（CuO）だけで、銅の一部は反応せずに残った。反応しなかった銅は何gか。結びつく銅と酸素の質量の比は、銅：酸素＝4：1とする。",
+    "answer": 3,
+    "unit": "sci-chem3",
+    "rev": 1,
+    "subject": "science",
+    "tags": [],
+    "choices": [
+      "0.5 g",
+      "1.5 g",
+      "2.0 g",
+      "1.0 g"
+    ],
+    "why": "酸素0.5 gに銅2.0 gが結びつくので、残りは3.0−2.0＝1.0 gである。",
+    "distractorNotes": [
+      "反応する銅は0.5 gではなく2.0 gである。",
+      "残った銅は1.5 gではなく1.0 gである。",
+      "2.0 gは反応した銅の質量である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    },
+    "source": [
+      {
+        "title": "理科 2 化学変化と原子・分子(質量変化の規則性) ＜応用問題＞・解答",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/yaruki/rika/documents/14r02.pdf#p4",
+        "supports": "銅2.0 gと酸素0.5 gが化合する。",
+        "quote": "表から銅粉が 2.0ｇの時に化合する酸素の量は 0.5ｇ"
+      }
+    ]
+  },
+  {
+    "id": "sci-chem3-0015",
+    "type": "choice",
+    "kind": "normal",
+    "q": "マグネシウム1.8 gを十分な空気中で加熱し、完全にMgOにした。できたMgOは何gか。結びつくマグネシウムと酸素の質量の比は、マグネシウム：酸素＝3：2とする。",
+    "answer": 0,
+    "unit": "sci-chem3",
+    "rev": 1,
+    "subject": "science",
+    "tags": [],
+    "choices": [
+      "3.0 g",
+      "2.4 g",
+      "2.7 g",
+      "3.6 g"
+    ],
+    "why": "マグネシウム1.8 gに酸素1.2 gが結びつくので、合わせて3.0 gである。",
+    "distractorNotes": [
+      "結びつく酸素は0.6 gではなく1.2 gである。",
+      "結びつく酸素は0.9 gではなく1.2 gである。",
+      "結びつく酸素は1.8 gではなく1.2 gである。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    },
+    "source": [
+      {
+        "title": "78期生 冬休みの宿題パワポ ～化学編～",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://www.sakai.ed.jp/sakai100/download/document/10003575?tm=20251209161736",
+        "supports": "マグネシウムと酸素の質量比は3：2である。",
+        "quote": "マグネシウム：酸素＝3：2も重要"
+      }
+    ]
+  },
+  {
+    "id": "sci-chem3-0016",
+    "type": "choice",
+    "kind": "normal",
+    "q": "密閉した容器内で物質を反応させたところ、反応前の物質全体の質量は11 gだった。反応前の物質は完全に反応した。反応後にできた物質が2種類だけで、一方が4.5 gのとき、もう一方は何gか。",
+    "answer": 1,
+    "unit": "sci-chem3",
+    "rev": 1,
+    "subject": "science",
+    "tags": [],
+    "choices": [
+      "5.5 g",
+      "6.5 g",
+      "7.5 g",
+      "8.5 g"
+    ],
+    "why": "反応前後の質量の総和は等しいので、11−4.5＝6.5 gである。",
+    "distractorNotes": [
+      "反応後の質量の総和は10 gではなく11 gである。",
+      "反応後の質量の総和は12 gではなく11 gである。",
+      "反応後の質量の総和は13 gではなく11 gである。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    },
+    "source": [
+      {
+        "title": "第2章　各教科　第4節　理科",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://www.mext.go.jp/a_menu/shotou/new-cs/youryou/chu/ri.htm",
+        "supports": "反応物と生成物のそれぞれの質量の総和は等しい。",
+        "quote": "反応物の質量の総和と生成物の質量の総和が等しい"
+      }
+    ]
+  },
+  {
+    "id": "sci-chem3-0017",
+    "type": "choice",
+    "kind": "normal",
+    "q": "弁当を温める発熱剤に使われ、水と反応して熱を出す物質はどれか。",
+    "answer": 3,
+    "unit": "sci-chem3",
+    "rev": 1,
+    "subject": "science",
+    "tags": [],
+    "choices": [
+      "炭酸カルシウム",
+      "リン酸カルシウム",
+      "硫酸バリウム",
+      "酸化カルシウム"
+    ],
+    "why": "酸化カルシウムは水と反応すると熱を出すため、容器を温められる。",
+    "distractorNotes": [
+      "炭酸カルシウムは石灰石の成分で、生石灰とは異なる。",
+      "リン酸カルシウムは骨や歯の成分である。",
+      "硫酸バリウムは水にほとんど溶けない。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    },
+    "source": [
+      {
+        "title": "石灰について",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://www.ktr.mlit.go.jp/sinaki/sinaki00014.html",
+        "supports": "生石灰の主成分は酸化カルシウムで、水と反応し高熱を発する。",
+        "quote": "CaO（酸化カルシウム）を主成分とし、白色の塊または粉状です。"
+      },
+      {
+        "title": "石灰について",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://www.ktr.mlit.go.jp/sinaki/sinaki00014.html",
+        "supports": "生石灰は水と反応し発熱する性質を利用し弁当などを温める容器に使う。",
+        "quote": "水と反応して発熱する性質を利用して、酒・コーヒー、スープや弁当、おでんなどを温める容器に使用されています。"
+      },
+      {
+        "title": "石灰について",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://www.ktr.mlit.go.jp/sinaki/sinaki00014.html",
+        "supports": "石灰石は炭酸カルシウムである。",
+        "quote": "天然に産出するCaCO3（炭酸カルシウム）のことをいいます。"
+      },
+      {
+        "title": "リン酸カルシウム",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E3%82%8A%E3%82%93%E9%85%B8%E3%81%8B%E3%82%8B%E3%81%97%E3%81%86%E3%82%80-3175441",
+        "supports": "リン酸カルシウムは骨や歯の主成分である。",
+        "quote": "脊椎動物 の骨や歯の 主成分 にもなっている。"
+      },
+      {
+        "title": "硫酸バリウム",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E7%A1%AB%E9%85%B8%E3%81%B0%E3%82%8A%E3%81%86%E3%82%80-3175335",
+        "supports": "硫酸バリウムは水にほとんど溶けない。",
+        "quote": "水，エタノール，エーテル，クロロホルムにほとんど溶けず"
+      }
+    ]
+  },
+  {
+    "id": "sci-chem3-0018",
+    "type": "choice",
+    "kind": "normal",
+    "q": "固体の塩化アンモニウムと、結晶の中に水をふくむ水酸化バリウムを混ぜると、反応が進む間、混ぜた物の温度はどうなるか。",
+    "answer": 1,
+    "unit": "sci-chem3",
+    "rev": 1,
+    "subject": "science",
+    "tags": [],
+    "choices": [
+      "上がる",
+      "下がる",
+      "変わらない",
+      "上がって戻る"
+    ],
+    "why": "下がるのは、この化学変化が周囲から熱を吸収するためである。",
+    "distractorNotes": [
+      "この反応では温度が下がるので上がらない。",
+      "この反応では温度が下がるので変わらないままではない。",
+      "この反応では温度が下がり、先に上がるわけではない。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    },
+    "source": [
+      {
+        "title": "中学校２年生 ＊単元確認テスト＊ １学期③ 化学変化②",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://www.kitokito.tym.ed.jp/wp-content/uploads/2021/04/02cr21_all-1.pdf",
+        "supports": "塩化アンモニウムと水酸化バリウムを混ぜると温度が下がる。",
+        "quote": "塩化アンモニウムに水酸化バリウムを加えると温度が下が \nるのは、化学変化が起きるときに周囲から熱を"
+      },
+      {
+        "title": "Endothermic & Exothermic Reactions",
+        "edition": "Temple University、確認日：2026-12-22",
+        "loc": "https://sites.temple.edu/chemdemo/2024/10/24/endothermic-exothermic-reactions/",
+        "supports": "水酸化バリウム八水和物と塩化アンモニウムを混ぜる吸熱実験で、容器に霜が生じる。",
+        "quote": "Mix 32 g of barium hydroxide octahydrate with 11 g of ammonium chloride in a small beaker using a stir rod."
+      }
+    ]
   }
 ]
