@@ -1,0 +1,920 @@
+[
+  {
+    "id": "soc-geo-chushikoku-0001",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "中国地方の北部で、日本海に面する地域を何という？",
+    "answer": 1,
+    "source": [
+      {
+        "title": "1. 管内の地勢",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.maff.go.jp/chushi/kj/tyutyo/2/2-1.html",
+        "supports": "中国地方の北は山陰、南は山陽と呼ばれる。",
+        "quote": "北は山陰地方、南は山陽地方と呼ばれ"
+      },
+      {
+        "title": "南海",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E5%8D%97%E6%B5%B7",
+        "supports": "デジタル大辞泉：南海は南方の海を指す。",
+        "quote": "南方 の海。また、そこにある島や国。"
+      },
+      {
+        "title": "北陸地方",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E5%8C%97%E9%99%B8%E5%9C%B0%E6%96%B9",
+        "supports": "精選版 日本国語大辞典：北陸地方は中部地方の日本海側にある。",
+        "quote": "中部地方のうちの 北陸道 の地域で、福井・石川・富山・新潟の四県をいう。"
+      }
+    ],
+    "unit": "geo-chushikoku",
+    "subject": "social",
+    "choices": [
+      "山陽",
+      "山陰",
+      "南海",
+      "北陸"
+    ],
+    "why": "中国地方の北は山陰、南は山陽と呼ばれる。",
+    "distractorNotes": [
+      "山陽は中国地方の南側を指す。",
+      "南海は南方の海を指す。",
+      "北陸は本州中部の日本海側の地域である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "id": "soc-geo-chushikoku-0002",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "鳥取県の大山を最高峰とする山並みを何という？",
+    "answer": 2,
+    "source": [
+      {
+        "title": "1. 管内の地勢",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.maff.go.jp/chushi/kj/tyutyo/2/2-1.html",
+        "supports": "中国地方中央に中国山地が通る。",
+        "quote": "中央を中国山地が通っています"
+      },
+      {
+        "title": "大山鏡ヶ成",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.env.go.jp/nature/satoyama/31_tottori/no31-11.html",
+        "supports": "大山は中国山地の最高峰である。",
+        "quote": "中国山地の最高峰「大山」"
+      },
+      {
+        "title": "四国山地",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E5%9B%9B%E5%9B%BD%E5%B1%B1%E5%9C%B0",
+        "supports": "デジタル大辞泉：四国山地は四国にある。",
+        "quote": "四国の中央部を東西に走する山地。"
+      },
+      {
+        "title": "九州山地",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E4%B9%9D%E5%B7%9E%E5%B1%B1%E5%9C%B0",
+        "supports": "デジタル大辞泉：九州山地は九州にある。",
+        "quote": "九州中部を北東から南西の方向に走る山地。"
+      },
+      {
+        "title": "北上高地",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E5%8C%97%E4%B8%8A%E9%AB%98%E5%9C%B0",
+        "supports": "改訂新版 世界大百科事典：北上山地は青森・岩手・宮城に及ぶ。",
+        "quote": "北上山地ともいう。北は青森県八戸市付近から岩手県の東半分を経て，宮城県牡鹿"
+      }
+    ],
+    "unit": "geo-chushikoku",
+    "subject": "social",
+    "choices": [
+      "四国山地",
+      "九州山地",
+      "中国山地",
+      "北上山地"
+    ],
+    "why": "中国山地は中国地方の中央を通り、大山はその最高峰である。",
+    "distractorNotes": [
+      "四国山地は四国にある。",
+      "九州山地は九州にある。",
+      "北上山地は東北にある。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "id": "soc-geo-chushikoku-0003",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "香川県などの雨が少ない地域で、農業に使う水を蓄えるために人工的に造った池を何という？",
+    "answer": 1,
+    "source": [
+      {
+        "title": "農業用ため池の概要",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.maff.go.jp/j/nousin/bousai/bousai_saigai/b_tameike/gaiyou.html",
+        "supports": "ため池は農業用水を蓄える人工の池である。",
+        "quote": "農業用水を確保するために水を貯え貯水できるよう、人工的に造成された池"
+      },
+      {
+        "title": "新浄水池運用を開始しました。",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.pref.nagano.lg.jp/uedasui/shinzyosuiti-unyoukaishi.html",
+        "supports": "浄水池は水道水を一時的に貯める。",
+        "quote": "浄水場内にて千曲川の水を浄化して作った水道水を一時的に場内で貯めておく施設が浄水池です。"
+      },
+      {
+        "title": "ダム用語集",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.qsr.mlit.go.jp/oitagawa/shiru/more_shiru/yougo.html",
+        "supports": "沈砂池は土砂を沈殿させる人工池である。",
+        "quote": "河川から上水・発電などの用水を引き入れる場合、土砂を沈殿させるため取水口の近くに設ける人工池。"
+      },
+      {
+        "title": "水マスタープラン用語集",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.ktr.mlit.go.jp/keihin/keihin00166.html",
+        "supports": "遊水地は洪水を一時的に貯める区域である。",
+        "quote": "遊水地とは、河道に沿った地域で、洪水時に堪水して洪水流量の一部を貯留し、下流のピーク流量を低減させ洪水調節を行うために利用される地域の総称です。"
+      },
+      {
+        "title": "てっぱい 香川県",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/teppai_kagawa.html",
+        "supports": "香川県は降水量が少なく農業用水にため池を活用してきた。",
+        "quote": "降水量が少ない香川県では、近年まで農業用水には主にため池を活用していた。"
+      }
+    ],
+    "unit": "geo-chushikoku",
+    "subject": "social",
+    "choices": [
+      "浄水池",
+      "ため池",
+      "遊水地",
+      "沈砂池"
+    ],
+    "why": "ため池は農業用水を蓄えるために人工的に造った池である。",
+    "distractorNotes": [
+      "浄水池は水道水を一時的に貯める施設である。",
+      "遊水地は洪水の水を一時的に貯める区域である。",
+      "沈砂池は取水時に土砂を沈める施設である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "id": "soc-geo-chushikoku-0004",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "早明浦ダムを水源として、瀬戸内の雨が少ない地域へ水を送る水路を何という？",
+    "answer": 3,
+    "source": [
+      {
+        "title": "香川県下広域にわたる配水管理で地域に貢献",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.maff.go.jp/j/nousin/sekkei/museum/suido/170220_25.html",
+        "supports": "香川用水は早明浦ダムを水源とする。",
+        "quote": "香川用水は、吉野川総合開発計画の一環として早明浦ダムに水源を求め"
+      },
+      {
+        "title": "愛知用水",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E6%84%9B%E7%9F%A5%E7%94%A8%E6%B0%B4",
+        "supports": "日本大百科全書：愛知用水は愛知県に及ぶ。",
+        "quote": "岐阜県南部から愛知県の知多"
+      },
+      {
+        "title": "琵琶湖疏水",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E7%90%B5%E7%90%B6%E6%B9%96%E7%96%8F%E6%B0%B4",
+        "supports": "日本大百科全書：琵琶湖疏水は琵琶湖から京都市内へ通じる。",
+        "quote": "琵琶湖から京都市内へ通じる水路。"
+      },
+      {
+        "title": "豊川用水",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E8%B1%8A%E5%B7%9D%E7%94%A8%E6%B0%B4",
+        "supports": "日本大百科全書：豊川用水は愛知県東三河地方を潤す。",
+        "quote": "愛知県東三河地方と静岡県湖西"
+      },
+      {
+        "title": "香川の水に関する疑問にお答えします（その1）",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://www.pref.kagawa.lg.jp/mizusigen/mizushigen/faq/f73sdo151214152351.html",
+        "supports": "香川県は瀬戸内海式気候で雨が少ない。",
+        "quote": "香川県が水不足になる大きな原因としては、瀬戸内海式気候で、雨が少なく"
+      }
+    ],
+    "unit": "geo-chushikoku",
+    "subject": "social",
+    "choices": [
+      "愛知用水",
+      "琵琶湖疏水",
+      "豊川用水",
+      "香川用水"
+    ],
+    "why": "香川用水は早明浦ダムを水源とする。香川県は雨が少なく、水不足になりやすい。",
+    "distractorNotes": [
+      "愛知用水は愛知県にある。",
+      "琵琶湖疏水は琵琶湖から京都へ通じる。",
+      "豊川用水は愛知県東部にある。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "id": "soc-geo-chushikoku-0005",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "鳥取砂丘の砂地で特産として栽培される野菜は？",
+    "answer": 0,
+    "source": [
+      {
+        "title": "4. 管内の名産品",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.maff.go.jp/chushi/kj/tyutyo/3/3-4.html",
+        "supports": "鳥取の砂地でらっきょうが栽培される。",
+        "quote": "鳥取砂丘特産のらっきょうは、砂地で栽培されている"
+      },
+      {
+        "title": "タマネギ",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E3%81%9F%E3%81%BE%E3%81%AD%E3%81%8E",
+        "supports": "改訂新版 世界大百科事典：タマネギの鱗茎は直径10cm内外である。",
+        "quote": "鱗茎は直径10cm内外で"
+      },
+      {
+        "title": "ニンニク",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E3%81%AB%E3%82%93%E3%81%AB%E3%81%8F",
+        "supports": "改訂新版 世界大百科事典：ニンニクの鱗茎は複数の鱗片からなる。",
+        "quote": "鱗茎は扁球状に肥大し，放射状に着生した4～十数個の鱗片から成っている。"
+      },
+      {
+        "title": "第95号：八代生姜",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://www.maff.go.jp/j/shokusan/gi_act/register/0095/index.html",
+        "supports": "八代生姜は熊本県産のしょうがである。",
+        "quote": "野菜類（しょうが） \n \n \n 生産地 \n 熊本県八代市"
+      }
+    ],
+    "unit": "geo-chushikoku",
+    "subject": "social",
+    "choices": [
+      "らっきょう",
+      "たまねぎ",
+      "にんにく",
+      "しょうが"
+    ],
+    "why": "らっきょうは鳥取砂丘の砂地で栽培される特産品である。",
+    "distractorNotes": [
+      "たまねぎは大きく肥大した鱗茎を持つ野菜である。",
+      "にんにくは複数の鱗片からなる鱗茎を持つ野菜である。",
+      "しょうがには熊本県産の八代生姜がある。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "id": "soc-geo-chushikoku-0006",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "愛媛県の急な傾斜地で多く栽培されている代表的な果物は何か。",
+    "answer": 0,
+    "source": [
+      {
+        "title": "食料・農業・農村政策審議会 果樹・有機部会（第1回果樹関係） 議事録",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.maff.go.jp/j/council/seisaku/kazyu/r01_1_kajyu/report.html",
+        "supports": "愛媛県の急傾斜地でうんしゅうみかんを栽培する。",
+        "quote": "うんしゅうみかんの主産県である愛媛県や和歌山県では、野菜など他の作物が栽培ができない急傾斜の園地において栽培されている"
+      },
+      {
+        "title": "2022年 フォトレポートギャラリー（千葉県拠点）",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://www.maff.go.jp/kanto/chiikinet/chiba/photo/index_2022.html",
+        "supports": "日本なしは千葉県が収穫量全国1位である。",
+        "quote": "千葉県は日本なしの栽培面積、収穫量、産出額いずれも全国1位。"
+      },
+      {
+        "title": "東北地方 山形県",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/area_stories/yamagata.html",
+        "supports": "山形県の村山地域は、さくらんぼと西洋なしの収穫量が全国1位である。",
+        "quote": "山形盆地をはじめとする盆地と、丘陵地、山地で形成される村山地域は、さくらんぼ、西洋なしの収穫量が全国1位を誇る。"
+      }
+    ],
+    "unit": "geo-chushikoku",
+    "subject": "social",
+    "choices": [
+      "うんしゅうみかん",
+      "日本なし",
+      "西洋なし",
+      "さくらんぼ"
+    ],
+    "why": "うんしゅうみかんは、愛媛県の急な傾斜地で栽培されている。",
+    "distractorNotes": [
+      "日本なしの収穫量は千葉県が全国1位である。",
+      "西洋なしの収穫量は山形県の村山地域が全国1位である。",
+      "さくらんぼの収穫量は山形県の村山地域が全国1位である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "id": "soc-geo-chushikoku-0007",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "広島県の広島湾などで、いかだからつり下げる養殖がさかんな、食用の二枚貝は？",
+    "answer": 2,
+    "source": [
+      {
+        "title": "かき飯 広島県",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/42_28_hiroshima.html",
+        "supports": "広島県の江田島市周辺でかきの養殖が盛んである。",
+        "quote": "かきの養殖が盛んな江田島市周辺"
+      },
+      {
+        "title": "漁業活動による環境保全",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://www.jfa.maff.go.jp/j/kikaku/tamenteki/kaisetu/gyogyou_katudou/",
+        "supports": "広島湾ではカキのいかだ養殖が行われている。",
+        "quote": "広島湾に浮かぶカキ養殖筏"
+      },
+      {
+        "title": "ホタテガイ",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E3%81%BB%E3%81%9F%E3%81%A6%E3%81%8C%E3%81%84",
+        "supports": "日本大百科全書：ホタテガイは二枚貝である。",
+        "quote": "イタヤガイ 科の二枚貝。"
+      },
+      {
+        "title": "アサリ",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E3%81%82%E3%81%95%E3%82%8A",
+        "supports": "改訂新版 世界大百科事典：アサリは二枚貝である。",
+        "quote": "マルスダレガイ科の二枚貝。"
+      },
+      {
+        "title": "シジミ",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E3%81%97%E3%81%98%E3%81%BF",
+        "supports": "日本大百科全書：シジミは二枚貝の総称である。",
+        "quote": "軟体動物門二枚貝綱シジミ科に属する二枚貝の総称。"
+      }
+    ],
+    "unit": "geo-chushikoku",
+    "subject": "social",
+    "choices": [
+      "ほたて",
+      "あさり",
+      "かき",
+      "しじみ"
+    ],
+    "why": "広島湾では、かきのいかだ養殖が行われている。",
+    "distractorNotes": [
+      "ほたては別の二枚貝である。",
+      "あさりは別の二枚貝である。",
+      "しじみは別の二枚貝である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "id": "soc-geo-chushikoku-0008",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "愛媛県と高知県の境付近から徳島県にかけて東西に連なり、北と南の気候に違いをもたらしている山並みを何というか。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "2-1 管内の地勢",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.maff.go.jp/chushi/kj/yontyou/2/2-1.html",
+        "supports": "四国山地は中央を東西に連なる。",
+        "quote": "四国山地が中央を東西に連なっている"
+      },
+      {
+        "title": "四国の天候",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.data.jma.go.jp/cpd/j_climate/shikoku/main.html",
+        "supports": "四国山地を境に瀬戸内側と太平洋側で気候特性が異なる。",
+        "quote": "四国山地を境に瀬戸内側と太平洋側で気候特性に違いがみられます"
+      },
+      {
+        "title": "1. 管内の地勢",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.maff.go.jp/chushi/kj/tyutyo/2/2-1.html",
+        "supports": "中国地方の中央を中国山地が通る。",
+        "quote": "中央を中国山地が通っています。"
+      },
+      {
+        "title": "事業の目的・概要",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.maff.go.jp/kyusyu/seibibu/kokuei/28/moku.html",
+        "supports": "九州山地は八代海に面した地域の東にある。",
+        "quote": "東部にある九州山地を背景に、八代海に面した"
+      },
+      {
+        "title": "見どころ・施設",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.env.go.jp/nature/nationalparks/list/sanriku-fukko/spot/",
+        "supports": "北上山地には最北の山がある。",
+        "quote": "北上山地最北の山で、登山を楽しむことができます。"
+      },
+      {
+        "title": "平成21年度 里なび研修会 in 山形",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.env.go.jp/nature/satoyama/satonavi/report/h21_08.html",
+        "supports": "北上山地は岩手県にある。",
+        "quote": "岩手県北上山地の土地利用とは異なっています。"
+      },
+      {
+        "title": "高知県の地勢と気象",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.jma-net.go.jp/kochi/shosai/chisei_kishou.html",
+        "supports": "高知県は四国山地を境に徳島・愛媛両県と接する。",
+        "quote": "高知県は、北は四国山地によって徳島・愛媛両県に接し、南は太平洋に面しています。"
+      },
+      {
+        "title": "中国四国整備局 地勢・地質・気候（徳島県）",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.green.go.jp/seibi/chugoku-shikoku/chisei_chishitsu_kiko/tokushima/tokushima.html",
+        "supports": "徳島県の中央を四国山地が東西に走る。",
+        "quote": "中央部を東西に走る四国山地には、西日本第二の標高を誇る剣山をはじめとして、1,000m級の山々も数多く、県土を南北に二分している。"
+      }
+    ],
+    "unit": "geo-chushikoku",
+    "subject": "social",
+    "choices": [
+      "中国山地",
+      "九州山地",
+      "四国山地",
+      "北上山地"
+    ],
+    "why": "四国山地は中央部を東西に連なり、北側と南側の気候に違いをもたらしている。",
+    "distractorNotes": [
+      "中国山地は中国地方の中央を通る。",
+      "九州山地は八代海に面した地域の東にある。",
+      "北上山地は岩手県にある。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "id": "soc-geo-chushikoku-0009",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "岡山県倉敷市の臨海部で、石油化学工場や製鉄所が集まる地区は？",
+    "answer": 3,
+    "source": [
+      {
+        "title": "倉敷",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.erca.go.jp/yobou/saiban/kurasiki/",
+        "supports": "倉敷市の水島地区に石油化学コンビナートが形成された。",
+        "quote": "戦後は水島コンビナート建設が始まり、1961年に本格的に操業開始します。"
+      },
+      {
+        "title": "京浜工業地帯",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E4%BA%AC%E6%B5%9C%E5%B7%A5%E6%A5%AD%E5%9C%B0%E5%B8%AF",
+        "supports": "デジタル大辞泉：京浜工業地帯は東京、川崎、横浜を中核とする。",
+        "quote": "東京 ・ 川崎 ・ 横浜 を中核として関東地方南部に広がる 工業地帯"
+      },
+      {
+        "title": "阪神工業地帯",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E9%98%AA%E7%A5%9E%E5%B7%A5%E6%A5%AD%E5%9C%B0%E5%B8%AF",
+        "supports": "デジタル大辞泉：阪神工業地帯は大阪市と神戸市を中心とする。",
+        "quote": "大阪市 と 神戸市 を中心とする 臨海工業地帯"
+      },
+      {
+        "title": "鹿島臨海工業地域",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E9%B9%BF%E5%B3%B6%E8%87%A8%E6%B5%B7%E5%B7%A5%E6%A5%AD%E5%9C%B0%E5%9F%9F",
+        "supports": "日本大百科全書：鹿島臨海工業地域は茨城県にある。",
+        "quote": "茨城県南東部、 鹿嶋市"
+      }
+    ],
+    "unit": "geo-chushikoku",
+    "subject": "social",
+    "choices": [
+      "京浜",
+      "阪神",
+      "鹿島",
+      "水島"
+    ],
+    "why": "倉敷市の水島地区には、石油化学コンビナートが形成された。",
+    "distractorNotes": [
+      "京浜は東京・横浜周辺の地区である。",
+      "阪神は大阪・神戸周辺の地区である。",
+      "鹿島は茨城県の地区である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "id": "soc-geo-chushikoku-0010",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "広島市の製造業で出荷額が大きい、マツダを中心とする工業は？",
+    "answer": 0,
+    "source": [
+      {
+        "title": "地域産業振興課の取組",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.city.hiroshima.lg.jp/business/sangyo/1021496/1039158/index.html",
+        "supports": "広島市の自動車関連産業は製造業の出荷額の約6割を占め、マツダを頂点とする供給網がある。",
+        "quote": "自動車関連産業は、本市製造業における出荷額の約6割、従業者数の約3割を占める基幹産業であり、本市は、マツダ株式会社を頂点とするサプライチェーンに大きく依存する産業構造となっています。"
+      },
+      {
+        "title": "繊維工業",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E7%B9%8A%E7%B6%AD%E5%B7%A5%E6%A5%AD",
+        "supports": "デジタル大辞泉：繊維工業は紡績や織物の工業である。",
+        "quote": "生糸・綿糸・麻糸・ 化学繊維 などの紡績や織物の工業。"
+      },
+      {
+        "title": "造船業",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E9%80%A0%E8%88%B9%E6%A5%AD",
+        "supports": "改訂新版 世界大百科事典：造船業は船を造る産業である。",
+        "quote": "造船業とは，文字どおり船を造る産業である。"
+      },
+      {
+        "title": "製紙業",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E8%A3%BD%E7%B4%99%E6%A5%AD",
+        "supports": "世界大百科事典（旧版）：製紙業は各種紙類を生産する産業である。",
+        "quote": "パルプを原料として各種紙類を生産する産業を製紙業ないし製紙工業という。"
+      }
+    ],
+    "unit": "geo-chushikoku",
+    "subject": "social",
+    "choices": [
+      "自動車工業",
+      "繊維工業",
+      "造船工業",
+      "製紙工業"
+    ],
+    "why": "広島市では自動車関連産業が製造業の出荷額の約6割を占め、マツダを中心に部品などの供給網がある。",
+    "distractorNotes": [
+      "繊維工業は繊維製品を生産する。",
+      "造船工業は船舶を生産する。",
+      "製紙工業は紙を生産する。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "id": "soc-geo-chushikoku-0011",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "岡山県倉敷市と香川県坂出市を結び、道路と鉄道が通る橋の総称は？",
+    "answer": 1,
+    "source": [
+      {
+        "title": "坂出港／CRUISE PORT GUIDE OF JAPAN",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.mlit.go.jp/kankocho/cruise/jp/detail/101/index.html",
+        "supports": "本州と四国をつなぐ道路・鉄道併用橋である。",
+        "quote": "本州と四国をつなぐ道路・鉄道併用橋。"
+      },
+      {
+        "title": "瀬戸大橋",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.mlit.go.jp/tagengo-db/R2-01875.html",
+        "supports": "岡山県倉敷市と香川県坂出市を結ぶ。",
+        "quote": "香川県坂出市と本州の岡山県倉敷市をつなぐ瀬戸大橋"
+      },
+      {
+        "title": "本州四国連絡高速道路のご利用について",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.jb-honshi.co.jp/customer_index/guide/faq/qa_riyo.html",
+        "supports": "明石海峡大橋は垂水から淡路の区間にある。",
+        "quote": "明石海峡大橋区間(垂水IC～淡路IC)"
+      },
+      {
+        "title": "ピックアップ",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.mlit.go.jp/sogoseisaku/region/infratourism/pickup/kurushima/index01.html",
+        "supports": "来島海峡大橋は大島と今治の間に架かる。",
+        "quote": "大島と今治の間約4kmの来島海峡に架かる"
+      },
+      {
+        "title": "本州四国連絡高速道路のご利用について",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.jb-honshi.co.jp/customer_index/guide/faq/qa_riyo.html",
+        "supports": "大鳴門橋は淡路島南から鳴門北の区間にある。",
+        "quote": "大鳴門橋区間(淡路島南IC～鳴門北IC)"
+      }
+    ],
+    "unit": "geo-chushikoku",
+    "subject": "social",
+    "choices": [
+      "明石海峡大橋",
+      "瀬戸大橋",
+      "来島海峡大橋",
+      "大鳴門橋"
+    ],
+    "why": "瀬戸大橋は岡山県倉敷市と香川県坂出市を結ぶ道路・鉄道併用橋である。",
+    "distractorNotes": [
+      "明石海峡大橋は垂水と淡路を結ぶ区間にある。",
+      "来島海峡大橋は大島と今治の間にある。",
+      "大鳴門橋は淡路島南と鳴門北を結ぶ区間にある。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "id": "soc-geo-chushikoku-0012",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "広島県尾道市と愛媛県今治市を島々を経由して結び、自転車でも海峡を渡れるルートの愛称は？",
+    "answer": 1,
+    "source": [
+      {
+        "title": "しまなみ海道",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.mlit.go.jp/sogoseisaku/region/infratourism/infralist/ehime/index01.html",
+        "supports": "尾道市と今治市を結び、自転車歩行者専用道路が併設される。",
+        "quote": "愛媛県今治市と広島県尾道市を結ぶ、日本初の海峡を横断する７０ｋｍのサイクリングロード。"
+      },
+      {
+        "title": "E30 瀬戸中央自動車道（瀬戸大橋）",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://www.jb-honshi.co.jp/customer_index/guide/route-guide/use_d.html?newwindow=true",
+        "supports": "瀬戸中央自動車道は早島ICと坂出ICの間を結ぶ。",
+        "quote": "早島IC・坂出IC間"
+      },
+      {
+        "title": "E28 神戸淡路鳴門自動車道",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://www.jb-honshi.co.jp/customer_index/guide/route-guide/use_a.html",
+        "supports": "神戸淡路鳴門自動車道は神戸西ICと鳴門ICの間を結ぶ。",
+        "quote": "神戸西IC・鳴門IC間"
+      },
+      {
+        "title": "関門海峡",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://www.pa.qsr.mlit.go.jp/kanmon/about/index_kaikyou.html",
+        "supports": "関門国道トンネルは海底部を持つ。",
+        "quote": "昭和３３年（１９５８年）完成したトンネルは２階建てで、延長３，４６１メートル、海底部７８０メートル"
+      }
+    ],
+    "unit": "geo-chushikoku",
+    "subject": "social",
+    "choices": [
+      "瀬戸中央道",
+      "しまなみ海道",
+      "神戸淡路鳴門道",
+      "関門国道"
+    ],
+    "why": "しまなみ海道は尾道市と今治市を結び、自転車で海峡を渡れる。",
+    "distractorNotes": [
+      "瀬戸中央道は早島と坂出を結ぶ。",
+      "神戸淡路鳴門道は神戸と鳴門を結ぶ。",
+      "関門国道には海底トンネルがある。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "id": "soc-geo-chushikoku-0013",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "島根県の山間部などで、買い物が不便な地域の住民を支えるため、店の人が商品を積んだ車で地域を回り、その場で売る取り組みは？",
+    "answer": 2,
+    "source": [
+      {
+        "title": "買物不便対策",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.pref.shimane.lg.jp/industry/syoko/kikan/seibu_kemmin/kaimonohubenntaisaku.html",
+        "supports": "島根県石見地域で買い物不便対策として移動販売が行われている。",
+        "quote": "石見地域の買物不便対策として、移動販売等のサービスを提供する事業者"
+      },
+      {
+        "title": "移動販売",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://kotobank.jp/word/%E7%A7%BB%E5%8B%95%E8%B2%A9%E5%A3%B2-1270177",
+        "supports": "世界大百科事典：通信販売は電話や郵便で注文を受ける。",
+        "quote": "電話や郵便で顧客からの注文を受ける 通信販売"
+      },
+      {
+        "title": "もろよし百姓市",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.city.itoshima.lg.jp/c013/040/020/20220520101433.html",
+        "supports": "野菜などの無人販売所には料金箱を使う例がある。",
+        "quote": "無人販売所。 場所は、可也山の登山口にある師吉公民館横の納屋（駐車スペース有）。 \n 朝8時より売り切れるまで開いている。何よりも新鮮で安い！ 商品を手に取り料金箱にお金を入れればOK！"
+      },
+      {
+        "title": "自動販売機",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://kotobank.jp/word/%E8%87%AA%E5%8B%95%E8%B2%A9%E5%A3%B2%E6%A9%9F-170306",
+        "supports": "日本大百科全書：自動販売機は無人販売方式の機械である。",
+        "quote": "無人販売方式で、流通・販売部門での代表的な省力機械である。"
+      },
+      {
+        "title": "移動販売",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://kotobank.jp/word/%E7%A7%BB%E5%8B%95%E8%B2%A9%E5%A3%B2-1270177",
+        "supports": "デジタル大辞泉：自動車などでさまざまな場所に出向いて品物を販売する方式である。",
+        "quote": "固定された 店舗 ではなく、 自動車 や 屋台 などでさまざまな 場所 に出向いて 品物 を販売する 方式 。"
+      }
+    ],
+    "unit": "geo-chushikoku",
+    "subject": "social",
+    "choices": [
+      "通信販売",
+      "無人販売",
+      "移動販売",
+      "自動販売"
+    ],
+    "why": "移動販売は車で地域を回りながら商品を売る取り組みである。",
+    "distractorNotes": [
+      "通信販売は電話や郵便で注文を受ける。",
+      "無人販売には、販売員を置かず料金箱を使う例がある。",
+      "自動販売には、機械を使って商品を売る方法がある。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "id": "soc-geo-chushikoku-0014",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "人口が減った地域などで、地元の自然や産物などの資源を生かして、地域を活気づける取り組みを何というか。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "それぞれの特性を生かした持続可能な地域づくり",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://www.env.go.jp/policy/hakusyo/h27/html/hj15010302.html",
+        "supports": "地域の自然環境や伝統文化などの地域資源を生かして地域を活性化する地域づくりを説明する。",
+        "quote": "それぞれの地域が有する地形、自然環境、人的資源、伝統文化、その地域を支える市民・住民などそれぞれの地域の特性を把握し、生かすことにより、地域を活性化していくことが重要です。"
+      },
+      {
+        "title": "過疎",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E9%81%8E%E7%96%8E",
+        "supports": "デジタル大辞泉：過疎は地域の人口が流出して少なすぎることを指す。",
+        "quote": "ある 地域 の 人口 が他に流出して少なすぎること。"
+      },
+      {
+        "title": "過密",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E9%81%8E%E5%AF%86",
+        "supports": "デジタル大辞泉：過密は人口や建物が地域に集中しすぎることである。",
+        "quote": "人口 ・ 建物 などがある 地域 に集中しすぎていること。"
+      },
+      {
+        "title": "高齢化社会",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E9%AB%98%E9%BD%A2%E5%8C%96%E7%A4%BE%E4%BC%9A",
+        "supports": "デジタル大辞泉：高齢化社会は総人口に占める老年人口の比率が高まりつつある社会である。",
+        "quote": "総人口に占める 老年人口 の比率が高まりつつある社会。"
+      },
+      {
+        "title": "地域づくり・まちづくりの意味",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://www.nier.go.jp/jissen/training/r03/pdf/shuji_b2021_resume_02.pdf#page=5",
+        "supports": "地域の活性化に関する地域づくりと地域おこしは、地域振興を表す点で共通する。",
+        "quote": "今日、地域の活性化に関しては、「地域づくり」、「地域おこし」、「まちづくり」など、様々な用語が使\nわれているが、これらは「地域振興」を表す点で共通の意味を持っている。"
+      }
+    ],
+    "unit": "geo-chushikoku",
+    "subject": "social",
+    "choices": [
+      "過疎化",
+      "過密状態",
+      "地域おこし",
+      "高齢化社会"
+    ],
+    "why": "地域おこしは、地域の自然環境や伝統文化などを生かして、地域を活気づける取り組みである。",
+    "distractorNotes": [
+      "過疎化は、地域の人口が流出して少なくなることを指す。",
+      "過密状態は、地域に人口や建物が集中しすぎている状態である。",
+      "高齢化社会は、人口に占める高齢者の割合が高まりつつある社会である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "id": "soc-geo-chushikoku-0015",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "高速道路などの整備で交通が便利になった結果、地方の都市の人やお金が大都市へ吸い寄せられることを何という？",
+    "answer": 1,
+    "source": [
+      {
+        "title": "ドーナツ化現象",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://kotobank.jp/word/%E3%81%A9%E3%83%BC%E3%81%AA%E3%81%A4%E5%8C%96%E7%8F%BE%E8%B1%A1-3214915",
+        "supports": "改訂新版 世界大百科事典：都心の居住人口が減り、郊外へ流出する。",
+        "quote": "郊外 への流出，都心居住人口の減少というパターンが形成された。"
+      },
+      {
+        "title": "ヒートアイランド現象の「知識・解説」",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/cpdinfo/himr_faq/01/qa.html",
+        "supports": "ヒートアイランド現象は都市の気温が周囲より高くなる現象。",
+        "quote": "都市の気温が周囲よりも高くなる現象のことです。"
+      },
+      {
+        "title": "スプロール現象",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://kotobank.jp/word/%E3%81%99%E3%81%B7%E3%82%8D%E3%83%BC%E3%82%8B%E7%8F%BE%E8%B1%A1-3156631",
+        "supports": "改訂新版 世界大百科事典：市街地が周辺へ無秩序に広がる。",
+        "quote": "周辺へ無秩序に 市街地 が広がる 現象 をいう。"
+      },
+      {
+        "title": "ストロー現象",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://kotobank.jp/word/%E3%81%99%E3%81%A8%E3%82%8D%E3%83%BC%E7%8F%BE%E8%B1%A1-3212862",
+        "supports": "デジタル大辞泉：交通網の整備で地方の人口や資本が大都市へ吸い寄せられる。",
+        "quote": "大都市 と 地方 都市間の 交通網 が整備され便利になると、地方の 人口 や 資本 が大都市に吸い寄せられること。"
+      }
+    ],
+    "unit": "geo-chushikoku",
+    "subject": "social",
+    "choices": [
+      "ドーナツ化現象",
+      "ストロー現象",
+      "ヒートアイランド現象",
+      "スプロール現象"
+    ],
+    "why": "ストロー現象は、交通網の整備によって地方の人口や資本が大都市へ吸い寄せられる現象である。",
+    "distractorNotes": [
+      "ドーナツ化現象は都市中心部の人口が減る現象である。",
+      "ヒートアイランド現象は都市部の気温が高くなる現象である。",
+      "スプロール現象は都市の市街地が無秩序に広がる現象である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    }
+  }
+]

@@ -1,0 +1,941 @@
+[
+  {
+    "id": "soc-geo-kyushu-0001",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "熊本県の瀬の本高原から流れ出し、福岡県の久留米市を通って有明海に注ぐ川は？",
+    "answer": 1,
+    "source": [
+      {
+        "title": "筑後川について",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.qsr.mlit.go.jp/chikugo/gaiyou/chikugo/",
+        "supports": "筑後川は熊本県の瀬の本高原を水源とする。",
+        "quote": "筑後川は、その源を熊本県阿蘇郡瀬の本高原に発する"
+      },
+      {
+        "title": "日本の川 - 九州 - 球磨川",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.mlit.go.jp/river/toukei_chousa/kasen/jiten/nihon_kawa/0911_kumagawa/0911_kumagawa_00.html",
+        "supports": "球磨川は銚子笠を源とする。",
+        "quote": "球磨川は、その源を熊本県球磨郡水上村の銚子笠（標高1,489m）に発し"
+      },
+      {
+        "title": "大淀川",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.qsr.mlit.go.jp/n-kawa/bousai/n-kawa/r_oyodo/gaiyo.html",
+        "supports": "大淀川は鹿児島県の中岳を源とする。",
+        "quote": "大淀川＜おおよどがわ＞は源を鹿児島県曽於市＜そおし＞末吉町＜すえよしちょう＞の中岳＜なかだけ＞に発し"
+      },
+      {
+        "title": "川内川改修計画概要",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.qsr.mlit.go.jp/sendai/works/keikaku-gaiyo.html",
+        "supports": "川内川の水源は白髪岳である。",
+        "quote": "熊本県球磨郡あさぎり町白髪岳1417メートル"
+      },
+      {
+        "title": "流域の詳細",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.qsr.mlit.go.jp/chikugo/gaiyou/chikugo/syosai/index.html",
+        "supports": "筑後川は久留米市中心部を貫流する。",
+        "quote": "筑後地方最大の都市・久留米市の中心部を貫流する"
+      }
+    ],
+    "unit": "geo-kyushu",
+    "subject": "social",
+    "choices": [
+      "球磨川",
+      "筑後川",
+      "大淀川",
+      "川内川"
+    ],
+    "why": "筑後川は瀬の本高原に源を発し、有明海に注ぐ。",
+    "distractorNotes": [
+      "球磨川は銚子笠を源とする。",
+      "大淀川は中岳を源とする。",
+      "川内川は白髪岳を源とする。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "id": "soc-geo-kyushu-0002",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "福岡県南部から佐賀県東部に広がり、有明海に面する広い平地は？",
+    "answer": 0,
+    "source": [
+      {
+        "title": "筑後川について",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.qsr.mlit.go.jp/chikugo/gaiyou/chikugo/",
+        "supports": "筑紫平野を流れる川の流域は福岡県と佐賀県に及び有明海に注ぐ。",
+        "quote": "肥沃な筑紫平野を貫流し、早津江川を分派して有明海に注ぎます。"
+      },
+      {
+        "title": "宮崎平野",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://kotobank.jp/word/%E5%AE%AE%E5%B4%8E%E5%B9%B3%E9%87%8E-139565",
+        "supports": "デジタル大辞泉：宮崎平野は宮崎県にある。",
+        "quote": "宮崎県中部の 沿岸 にある 平野"
+      },
+      {
+        "title": "熊本平野",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://kotobank.jp/word/%E7%86%8A%E6%9C%AC%E5%B9%B3%E9%87%8E",
+        "supports": "精選版 日本国語大辞典：熊本平野は熊本県にある。",
+        "quote": "熊本県北西部にひろがる平野"
+      },
+      {
+        "title": "大分平野",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://kotobank.jp/word/%E5%A4%A7%E5%88%86%E5%B9%B3%E9%87%8E",
+        "supports": "精選版 日本国語大辞典：大分平野は大分県にある。",
+        "quote": "大分 県中央部、 別府 湾に面する平野"
+      },
+      {
+        "title": "筑紫平野",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://kotobank.jp/word/%E7%AD%91%E7%B4%AB%E5%B9%B3%E9%87%8E",
+        "supports": "デジタル大辞泉：筑紫平野は福岡・佐賀両県にまたがり有明海に面する。",
+        "quote": "福岡・佐賀の両県にまたがり、 有明海 に面する"
+      }
+    ],
+    "unit": "geo-kyushu",
+    "subject": "social",
+    "choices": [
+      "筑紫平野",
+      "宮崎平野",
+      "熊本平野",
+      "大分平野"
+    ],
+    "why": "筑紫平野は福岡県南部から佐賀県東部に広がる。",
+    "distractorNotes": [
+      "宮崎平野は宮崎県にある。",
+      "熊本平野は熊本県にある。",
+      "大分平野は大分県にある。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "id": "soc-geo-kyushu-0003",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "熊本県の阿蘇にある、巨大な火山活動によってできた大きなくぼ地の地形を何というか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "阿蘇ユネスコジオパーク",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.env.go.jp/park/aso/data/mtasovc/unesco-geo.html",
+        "supports": "阿蘇のカルデラは巨大な火砕流噴火などで形成された。",
+        "quote": "九州の中部にある阿蘇カルデラ。"
+      },
+      {
+        "title": "扇状地",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://kotobank.jp/word/%E6%89%87%E7%8A%B6%E5%9C%B0",
+        "supports": "精選版 日本国語大辞典：扇状地は川が運ぶ土砂で形成される。",
+        "quote": "川が山地から平地へ流れ出るとき、急に流速が衰えて、土・砂・小石などが堆積して生じた扇状の地形"
+      },
+      {
+        "title": "三角州",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://kotobank.jp/word/%E4%B8%89%E8%A7%92%E5%B7%9E",
+        "supports": "精選版 日本国語大辞典：三角州は河口付近の土砂で形成される。",
+        "quote": "河川の運んだ土や砂が河口に堆積"
+      },
+      {
+        "title": "見どころ・施設",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.env.go.jp/nature/nationalparks/list/sanriku-fukko/spot/",
+        "supports": "リアス海岸は岬と入り江が連続する。",
+        "quote": "岬と入り江が連続するリアス海岸"
+      },
+      {
+        "title": "阿蘇ユネスコジオパーク",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.env.go.jp/park/aso/data/mtasovc/unesco-geo.html",
+        "supports": "阿蘇のカルデラは長年の火山活動で形成された。",
+        "quote": "阿蘇ユネスコジオパークを象徴する世界有数の巨大カルデラは、数十万年にわたる火山活動でつくりだされたものです。"
+      },
+      {
+        "title": "火山体・火山地形に関する用語",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/kazan/kazanyougo/chikei.html",
+        "supports": "カルデラは火山活動によってできた凹地形である。",
+        "quote": "火山活動によって形成された概ね直径２km以上の凹地形のこと。"
+      }
+    ],
+    "unit": "geo-kyushu",
+    "subject": "social",
+    "choices": [
+      "扇状地",
+      "カルデラ",
+      "三角州",
+      "リアス海岸"
+    ],
+    "why": "カルデラは巨大な火山活動でできた大きなくぼ地である。",
+    "distractorNotes": [
+      "扇状地は川が運んだ土砂が堆積した地形である。",
+      "三角州は河口付近に土砂が堆積した地形である。",
+      "リアス海岸は入り組んだ海岸地形である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "id": "soc-geo-kyushu-0004",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "鹿児島県などに広がる、大規模な噴火で噴き出した軽石や火山灰などが厚く積もってできた、周囲より高い平らな土地は？",
+    "answer": 0,
+    "source": [
+      {
+        "title": "鹿児島県の砂防事業",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.pref.kagoshima.jp/ah08/infra/kasen-sabo/sabokozi/saboujigyougaiyou.html",
+        "supports": "火砕流の堆積物がシラス台地を形成した。",
+        "quote": "この時代の噴火で発生した火砕流の堆積物がシラス台地を形成しています。"
+      },
+      {
+        "title": "索引",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.gsi.go.jp/kikaku/tenkei_kasho.html",
+        "supports": "カルスト台地は石灰岩の溶食に関係する。",
+        "quote": "地表の石灰岩が削剥から免れて、台地状に残されているもの。カルストとは石灰岩の溶食による地形を示す用語である。"
+      },
+      {
+        "title": "湖沼湿原調査の概要",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.gsi.go.jp/kankyochiri/shitsugenchousa.html",
+        "supports": "扇状地は河川が運んだ土砂でできる扇形の地形である。",
+        "quote": "河川が山地から出た個所に河川が運び出す土砂が堆積して形成された扇形の地形"
+      },
+      {
+        "title": "湖沼湿原調査の概要",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.gsi.go.jp/kankyochiri/shitsugenchousa.html",
+        "supports": "三角州は河口で河川の堆積作用によりできる平坦地である。",
+        "quote": "河口における河川の堆積作用によって形成された平坦地"
+      },
+      {
+        "title": "鹿児島県のシラス台地でサツマイモがよく栽培（さいばい）される理由を教えてください。",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.maff.go.jp/j/heya/kodomo_sodan/0108/03.html",
+        "supports": "シラスは火砕流や軽石、火山灰の堆積物である。",
+        "quote": "噴火（ふんか）のときの火砕流（かさいりゅう）や、空中にまいあがった 軽石（かるいし）や、火山灰（かざんばい）などが積もったもので、"
+      }
+    ],
+    "unit": "geo-kyushu",
+    "subject": "social",
+    "choices": [
+      "シラス台地",
+      "カルスト台地",
+      "扇状地",
+      "三角州"
+    ],
+    "why": "シラス台地は火砕流の堆積物によって形成された。",
+    "distractorNotes": [
+      "カルスト台地は石灰岩の溶食に関係する地形である。",
+      "扇状地は河川が運んだ土砂が堆積してできる扇形の地形である。",
+      "三角州は河口で河川の堆積作用によりできる平坦地である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "id": "soc-geo-kyushu-0005",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "鹿児島湾にあり、1914年の噴火で流れた溶岩により大隅半島と陸続きになった火山は？",
+    "answer": 2,
+    "source": [
+      {
+        "title": "桜島",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://ds.data.jma.go.jp/svd/vois/data/fukuoka/506_Sakurajima/506_index.html",
+        "supports": "大正噴火の溶岩で桜島は大隅半島と陸続きになった。",
+        "quote": "大正噴火で流出した溶岩により大隅半島と陸続きになった。"
+      },
+      {
+        "title": "日本の主な山岳標高一覧",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://maps.gsi.go.jp/3d/mountain/mountain.html",
+        "supports": "雲仙岳は長崎県にある。",
+        "quote": "雲仙岳（普賢岳） 　 【3D表示】    長崎県"
+      },
+      {
+        "title": "日本の主な山岳標高一覧",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://maps.gsi.go.jp/3d/mountain/mountain.html",
+        "supports": "阿蘇山は熊本県にある。",
+        "quote": "阿蘇山（高岳） 　 【3D表示】    熊本県"
+      },
+      {
+        "title": "日本の主な山岳標高一覧",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://maps.gsi.go.jp/3d/mountain/mountain.html",
+        "supports": "霧島山は宮崎県と鹿児島県にある。",
+        "quote": "霧島山（韓国岳） 　 【3D表示】    宮崎県 鹿児島県"
+      },
+      {
+        "title": "桜島",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://ds.data.jma.go.jp/svd/vois/data/fukuoka/506_Sakurajima/506_index.html",
+        "supports": "桜島は1914年の噴火に伴う溶岩で大隅半島と陸続きになった。",
+        "quote": "1914年(大正3年)の噴火前、桜島は鹿児島湾内の火山島であったが、大正噴火で流出した溶岩により大隅半島と陸続きになった。"
+      }
+    ],
+    "unit": "geo-kyushu",
+    "subject": "social",
+    "choices": [
+      "雲仙岳",
+      "阿蘇山",
+      "桜島",
+      "霧島山"
+    ],
+    "why": "桜島は1914年の噴火の溶岩で大隅半島と陸続きになった。",
+    "distractorNotes": [
+      "雲仙岳は長崎県にある。",
+      "阿蘇山は熊本県にある。",
+      "霧島山は宮崎県と鹿児島県にまたがる。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "id": "soc-geo-kyushu-0006",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "沖縄の島々を取り囲み、多くの海の生物のすみかにもなる地形は？",
+    "answer": 3,
+    "source": [
+      {
+        "title": "沖縄の海",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.pref.okinawa.jp/kyoiku/kodomo/1002681/1002683/index.html",
+        "supports": "沖縄の島々はサンゴ礁に取り囲まれ、生物のすみかとなる。",
+        "quote": "沖縄の島々は、サンゴ礁（しょう）に取り囲まれています。"
+      },
+      {
+        "title": "砂州",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://kotobank.jp/word/%E7%A0%82%E5%B7%9E",
+        "supports": "精選版 日本国語大辞典：砂州は砂などが堆積した地形である。",
+        "quote": "海岸や湖岸のやや 沖合 に、砂や小石が岸と 平行 に細長く 堆積"
+      },
+      {
+        "title": "海食崖",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://kotobank.jp/word/%E6%B5%B7%E9%A3%9F%E5%B4%96",
+        "supports": "精選版 日本国語大辞典：海食崖は海食などにより生じた崖である。",
+        "quote": "海食および 風化作用 によって海岸に生じた急ながけ"
+      },
+      {
+        "title": "干潟",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://kotobank.jp/word/%E5%B9%B2%E6%BD%9F",
+        "supports": "共同通信ニュース用語解説：干潟は土砂の堆積でできる。",
+        "quote": "河川や海流が運んだ土砂が海岸や河口部に堆積してできる"
+      },
+      {
+        "title": "沖縄の海",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.pref.okinawa.jp/kyoiku/kodomo/1002681/1002683/index.html",
+        "supports": "サンゴ礁は海の生物のすみかとなる。",
+        "quote": "サンゴ礁は、波や潮の流れから海岸を守るだけでなく、多くの海の生物たちのすみかにもなっています。"
+      }
+    ],
+    "unit": "geo-kyushu",
+    "subject": "social",
+    "choices": [
+      "干潟",
+      "砂州",
+      "海食崖",
+      "サンゴ礁"
+    ],
+    "why": "サンゴ礁は沖縄の島々を取り囲み、生物のすみかとなる。",
+    "distractorNotes": [
+      "干潟は土砂が海岸や河口に堆積してできる。",
+      "砂州は波などが運んだ砂が堆積した地形である。",
+      "海食崖は波による侵食でできた崖である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "id": "soc-geo-kyushu-0007",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "沖縄の近くを北へ流れ、本州の南の太平洋を進む暖流は？",
+    "answer": 0,
+    "source": [
+      {
+        "title": "沖縄の海",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.pref.okinawa.jp/kyoiku/kodomo/1002681/1002683/index.html",
+        "supports": "沖縄の沖合いを黒潮が日本列島に向けて流れる。",
+        "quote": "島の沖合いには、黒潮（くろしお）という海の中の河のような流れがあり、"
+      },
+      {
+        "title": "親潮",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://kotobank.jp/word/%E8%A6%AA%E6%BD%AE",
+        "supports": "精選版 日本国語大辞典：親潮は北の海を源とする寒流である。",
+        "quote": "寒流の一つ。ベーリング海に源を発し"
+      },
+      {
+        "title": "対馬海流",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://kotobank.jp/word/%E5%AF%BE%E9%A6%AC%E6%B5%B7%E6%B5%81",
+        "supports": "デジタル大辞泉：対馬海流は日本海を流れる暖流である。",
+        "quote": "東シナ海 から 対馬海峡 を経て 日本海 東側を流れる 暖流"
+      },
+      {
+        "title": "津軽暖流",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://kotobank.jp/word/%E6%B4%A5%E8%BB%BD%E6%9A%96%E6%B5%81-330339",
+        "supports": "世界大百科事典（旧版）「津軽海峡」：津軽暖流は東へ流れる。",
+        "quote": "津軽暖流として東流し"
+      },
+      {
+        "title": "沖縄の海",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.pref.okinawa.jp/kyoiku/kodomo/1002681/1002683/index.html",
+        "supports": "沖縄の沖合いを黒潮が日本列島に向けて流れる。",
+        "quote": "島の沖合いには、黒潮（くろしお）という海の中の河のような流れがあり、マンタやクジラをはじめとする、たくさんの海の生物をつつみこみながら、日本列島を目指してたえず流れています。"
+      },
+      {
+        "title": "海水温・海流の知識 黒潮",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://www.data.jma.go.jp/kaiyou/data/db/kaikyo/knowledge/kuroshio.html",
+        "supports": "黒潮は東シナ海を北上し太平洋を日本の南岸に沿って流れる。",
+        "quote": "黒潮は、東シナ海を北上して九州と奄美大島の間のトカラ海峡から太平洋に入り、日本の南岸に沿って流れ、房総半島沖を東に流れる海流です。"
+      }
+    ],
+    "unit": "geo-kyushu",
+    "subject": "social",
+    "choices": [
+      "黒潮",
+      "親潮",
+      "対馬海流",
+      "津軽暖流"
+    ],
+    "why": "黒潮は東シナ海を北上して太平洋に入り、日本の南岸に沿って流れる。",
+    "distractorNotes": [
+      "親潮は北太平洋の寒流である。",
+      "対馬海流は日本海を北上する暖流である。",
+      "津軽暖流は津軽海峡を東へ流れる。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "id": "soc-geo-kyushu-0008",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "大分県の八丁原にある施設でも行われる、地下から出る熱い蒸気を利用して電気をつくる方法は？",
+    "answer": 1,
+    "source": [
+      {
+        "title": "第１章　２　エコエネルギーって何だろう？－２",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.pref.oita.jp/site/sin-kirarinnet/sin-kirarinnet-1-2-2.html",
+        "supports": "八丁原発電所は地熱発電所で、地熱発電は地下から出る熱い蒸気を使う。",
+        "quote": "地熱発電とは、井戸（いど）を掘って地下から出てくる熱（あつ）い蒸気（じょうき）を使って発電する方法です。"
+      },
+      {
+        "title": "風力発電",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://kotobank.jp/word/%E9%A2%A8%E5%8A%9B%E7%99%BA%E9%9B%BB",
+        "supports": "共同通信ニュース用語解説：風力発電は風の力を利用する。",
+        "quote": "風の力で 風車 を回して発電する"
+      },
+      {
+        "title": "水力発電",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://kotobank.jp/word/%E6%B0%B4%E5%8A%9B%E7%99%BA%E9%9B%BB",
+        "supports": "共同通信ニュース用語解説：水力発電は水の力を利用する。",
+        "quote": "水が高い所から低い所に落ちる時の水流で水車を回して発電する"
+      },
+      {
+        "title": "太陽光発電",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://kotobank.jp/word/%E5%A4%AA%E9%99%BD%E5%85%89%E7%99%BA%E9%9B%BB",
+        "supports": "共同通信ニュース用語解説：太陽光発電は太陽の光を利用する。",
+        "quote": "太陽の光を電気に変換する発電方法"
+      },
+      {
+        "title": "第１章　２　エコエネルギーって何だろう？－２",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.pref.oita.jp/site/sin-kirarinnet/sin-kirarinnet-1-2-2.html",
+        "supports": "八丁原発電所では地熱発電を行う。",
+        "quote": "日本最大の地熱発電（八丁原（はっちょうばる）発電所）"
+      }
+    ],
+    "unit": "geo-kyushu",
+    "subject": "social",
+    "choices": [
+      "風力発電",
+      "地熱発電",
+      "水力発電",
+      "太陽光発電"
+    ],
+    "why": "地熱発電は地下から出る熱い蒸気を利用して発電する。",
+    "distractorNotes": [
+      "風力発電は風の力を利用する。",
+      "水力発電は水の力を利用する。",
+      "太陽光発電は太陽の光を利用する。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "id": "soc-geo-kyushu-0009",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "鹿児島県の火山の噴出物が積もった水はけのよい土地で、さかんに栽培されてきた作物は？",
+    "answer": 0,
+    "source": [
+      {
+        "title": "鹿児島県のシラス台地でサツマイモがよく栽培（さいばい）される理由を教えてください。",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.maff.go.jp/j/heya/kodomo_sodan/0108/03.html",
+        "supports": "鹿児島県の台地はサツマイモの栽培に適する。",
+        "quote": "鹿児島県のシラス台地の自然条件（しぜんじょうけん）が サツマイモの栽培条件に適している"
+      },
+      {
+        "title": "さくらんぼ（佐藤錦）",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://www.maff.go.jp/j/pr/aff/2006/producer02.html",
+        "supports": "さくらんぼは山形県が収穫量全国一である。",
+        "quote": "さくらんぼの品種のなかでも、収穫量全国一を誇る山形県で栽培されている品種が、「佐藤錦」です。"
+      },
+      {
+        "title": "砂糖の作り方",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://www.maff.go.jp/j/seisan/tokusan/kansho/kakudai/manabu/tukurikata.html",
+        "supports": "てん菜は砂糖の原料である。",
+        "quote": "砂糖はさとうきびとてん菜を原料として製造されますが、その工程はそれぞれ異なります。"
+      },
+      {
+        "title": "りんご",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://www.maff.go.jp/tohoku/monosiritai/syokutaku/ringo.html",
+        "supports": "りんごは果物である。",
+        "quote": "りんごのさいばいは約4000年の歴史があり、昔から食べられている果物で、ローマ時代にはすでに29の品種がありました。"
+      }
+    ],
+    "unit": "geo-kyushu",
+    "subject": "social",
+    "choices": [
+      "サツマイモ",
+      "さくらんぼ",
+      "てんさい",
+      "りんご"
+    ],
+    "why": "サツマイモは鹿児島県の火山灰が積もった台地の自然条件に適する。",
+    "distractorNotes": [
+      "さくらんぼは山形県が収穫量全国一である。",
+      "てんさいは砂糖の原料となる作物である。",
+      "りんごは果物である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "id": "soc-geo-kyushu-0010",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "宮崎市でビニールハウスを利用し、キュウリを屋外で育てる場合より早い時期に収穫する方法は？",
+    "answer": 1,
+    "source": [
+      {
+        "title": "「宮崎の写真館」令和2年度",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.maff.go.jp/kyusyu/miyazaki/221017.html",
+        "supports": "宮崎市でハウスキュウリの促成栽培が行われている。",
+        "quote": "宮崎市において、平成19年に新規就農し、ハウスキュウリの促成栽培を行いながら"
+      },
+      {
+        "title": "ナスができるまで",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.maff.go.jp/j/kids/agri/nasu/n02.html",
+        "supports": "抑制栽培は収穫を遅らせる。",
+        "quote": "をおそくまき、 収穫 (  しゅうかく  )  をふつうよりおくらせます。"
+      },
+      {
+        "title": "ナスができるまで",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.maff.go.jp/j/kids/agri/nasu/n02.html",
+        "supports": "露地栽培ではハウスを使わない。",
+        "quote": "太陽の光のもと、ハウスなどを使わず育てます。"
+      },
+      {
+        "title": "促成栽培",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://kotobank.jp/word/%E4%BF%83%E6%88%90%E6%A0%BD%E5%9F%B9-89889",
+        "supports": "世界大百科事典：促成栽培は収穫期を早める。",
+        "quote": "収穫期 を早めるのが普通である。"
+      },
+      {
+        "title": "2026年農林水産技術こども新聞",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.affrc.maff.go.jp/koho/kankoubutu/kids_paper/2026.html",
+        "supports": "通常の稲の二期作は年2回収穫する方法である。",
+        "quote": "通常の二期作は稲を収穫後、再び苗を植えて年2回収穫しますが、再生二期作は収穫した稲株から再び葉を伸ばして育てます。"
+      }
+    ],
+    "unit": "geo-kyushu",
+    "subject": "social",
+    "choices": [
+      "抑制栽培",
+      "促成栽培",
+      "露地栽培",
+      "二期作"
+    ],
+    "why": "促成栽培は、通常より早い時期に収穫する方法である。",
+    "distractorNotes": [
+      "抑制栽培では通常より収穫を遅らせる。",
+      "露地栽培ではハウスを使わない。",
+      "二期作は、たとえば稲を年に二度収穫する作付けの方法である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "id": "soc-geo-kyushu-0011",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "福岡県の工業都市で、廃棄物を他の分野の原料として活用し、環境保全と産業振興を進める取り組みは？",
+    "answer": 3,
+    "source": [
+      {
+        "title": "北九州エコタウン事業について",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.city.kitakyushu.lg.jp/contents/924_11330.html",
+        "supports": "北九州市は環境保全政策と産業振興を統合したエコタウン事業を推進する。",
+        "quote": "「環境保全政策」と「産業振興」を統合した独自の地域政策として"
+      },
+      {
+        "title": "工業団地",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://kotobank.jp/word/%E5%B7%A5%E6%A5%AD%E5%9B%A3%E5%9C%B0",
+        "supports": "精選版 日本国語大辞典：工業団地は工場群の立地のための土地である。",
+        "quote": "工場群の 立地 を 目的 として 造成 した 土地"
+      },
+      {
+        "title": "スマートシティ官民連携プラットフォーム",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.mlit.go.jp/scpf/index.html",
+        "supports": "スマートシティは先進的技術を活用する取り組みである。",
+        "quote": "スマートシティは、先進的技術の活用により"
+      },
+      {
+        "title": "ニュータウン",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://kotobank.jp/word/%E3%81%AB%E3%82%86%E3%83%BC%E3%81%9F%E3%81%86%E3%82%93-3162483",
+        "supports": "デジタル大辞泉：ニュータウンは計画的に建設された衛星都市や住宅団地である。",
+        "quote": "大都市 周辺に 計画 的に建設した 衛星都市 や 住宅団地"
+      },
+      {
+        "title": "北九州エコタウン事業について",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.city.kitakyushu.lg.jp/contents/924_11330.html",
+        "supports": "エコタウン事業は廃棄物を他の分野の原料として活用する。",
+        "quote": "エコタウン事業は、ある産業から出るすべての廃棄物を新たに他の分野の原料として活用し"
+      }
+    ],
+    "unit": "geo-kyushu",
+    "subject": "social",
+    "choices": [
+      "工業団地事業",
+      "ニュータウン事業",
+      "スマートシティ事業",
+      "エコタウン事業"
+    ],
+    "why": "エコタウン事業は廃棄物を原料として活用し、環境保全と産業振興を進める。",
+    "distractorNotes": [
+      "工業団地は工場などの集まる用地である。",
+      "ニュータウンは計画的に造られる新しい市街地である。",
+      "スマートシティは先端技術を使い都市の課題を解決する取り組みである。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "id": "soc-geo-kyushu-0012",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "半導体に関連する工場が多く集まることから、九州地方は何とよばれるか。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "第2章　（１）半導体製造拠点の新規投資による経済効果",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www5.cao.go.jp/j-j/cr/cr24-2/chr24-2_02-01.html",
+        "supports": "九州地方には半導体関連産業が集積している。",
+        "quote": "九州地方はシリコンアイランドとも呼ばれ、半導体関連産業の一定の集積がみられる"
+      },
+      {
+        "title": "シリコンバレーにスタートアップが進出するメリット",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.x-hub-tokyo.metro.tokyo.lg.jp/column/usa-keizai/1359.html",
+        "supports": "シリコンバレーはアメリカの地域である。",
+        "quote": "シリコンバレーは、アメリカ・カリフォルニア州サンフランシスコ沿岸の南部エリアを指す言葉です。"
+      },
+      {
+        "title": "シリコンフォレスト",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://kotobank.jp/word/%E3%81%97%E3%82%8A%E3%81%93%E3%82%93%E3%81%B5%E3%81%8A%E3%82%8C%E3%81%99%E3%81%A8-535794",
+        "supports": "デジタル大辞泉：シリコンフォレストはオレゴン州の森林地帯をいう。",
+        "quote": "産業基地づくりを進める オレゴン州 の森林地帯をいう。"
+      },
+      {
+        "title": "半導体グループ、収益力改善へ努力",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://100th.shinetsu.co.jp/history/amid_international_changes/35/",
+        "supports": "スコットランドでシリコングレンの形成が進められた。",
+        "quote": "スコットランド省がハイテク産業を熱心に誘致しており、米国西海岸のシリコンバレーのような「シリコングレン」"
+      }
+    ],
+    "unit": "geo-kyushu",
+    "subject": "social",
+    "choices": [
+      "シリコンバレー",
+      "シリコンフォレスト",
+      "シリコンアイランド",
+      "シリコングレン"
+    ],
+    "why": "九州地方は、半導体関連産業が集まるシリコンアイランドと呼ばれる。",
+    "distractorNotes": [
+      "シリコンバレーは米国の地域である。",
+      "シリコンフォレストは米国の地域である。",
+      "シリコングレンは英国の地域である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "id": "soc-geo-kyushu-0013",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "西日本の中枢拠点として発展し、天神に商業施設が集まる九州の都市は？",
+    "answer": 0,
+    "source": [
+      {
+        "title": "中央区の概要",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.city.fukuoka.lg.jp/chuoku/kikaku/charm-kankou/chuokugaiyo.html",
+        "supports": "福岡市中央区は商業・業務機能が集積する。",
+        "quote": "デパート・金融機関・商社などの商業・業務機能の集積が進んでいます。"
+      },
+      {
+        "title": "熊本市のプロフィール",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.city.kumamoto.jp/kiji0031928/index.html",
+        "supports": "熊本市は熊本県にある。",
+        "quote": "本市は九州の中央、熊本県の西北部"
+      },
+      {
+        "title": "位置・地形・気象",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.city.kagoshima.lg.jp/soumu/soumu/soumu/shise/shokai/chike.html",
+        "supports": "鹿児島市は鹿児島県にある。",
+        "quote": "鹿児島市は、九州の南端、鹿児島県本土のほぼ中央部"
+      },
+      {
+        "title": "長崎市",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://kotobank.jp/word/%E9%95%B7%E5%B4%8E%E5%B8%82",
+        "supports": "日本歴史地名大系：長崎市は長崎県にある。",
+        "quote": "長崎県の南東部に位置する"
+      },
+      {
+        "title": "中央区の概要",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.city.fukuoka.lg.jp/chuoku/kikaku/charm-kankou/chuokugaiyo.html",
+        "supports": "福岡市中央区の天神には多くの商業施設が集積する。",
+        "quote": "九州、福岡における屈指の商業集積地である天神を擁し、百貨店をはじめ専門店など数多くの商業施設が立地しており"
+      }
+    ],
+    "unit": "geo-kyushu",
+    "subject": "social",
+    "choices": [
+      "福岡市",
+      "熊本市",
+      "鹿児島市",
+      "長崎市"
+    ],
+    "why": "福岡市では天神に商業施設が集まる。",
+    "distractorNotes": [
+      "熊本市は熊本県の都市である。",
+      "鹿児島市は鹿児島県の都市である。",
+      "長崎市は長崎県の都市である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "id": "soc-geo-kyushu-0014",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "全国のアメリカ軍専用施設の面積のうち、沖縄県にあるものが占める割合はおよそどれか。",
+    "answer": 3,
+    "source": [
+      {
+        "title": "沖縄の米軍基地（べいぐんきち）",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.pref.okinawa.jp/kyoiku/kodomo/1002657/1002668.html",
+        "supports": "全国の米軍専用施設の面積の約70％は沖縄にある。",
+        "quote": "日本にあるもののうち、その面積の約70％が沖縄に集中し"
+      }
+    ],
+    "unit": "geo-kyushu",
+    "subject": "social",
+    "choices": [
+      "約10％",
+      "約30％",
+      "約50％",
+      "約70％"
+    ],
+    "why": "全国のアメリカ軍専用施設の面積のうち、沖縄県にあるものは約70％を占める。",
+    "distractorNotes": [
+      "約10％ではなく、約70％を占める。",
+      "約30％ではなく、約70％を占める。",
+      "約50％ではなく、約70％を占める。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    }
+  },
+  {
+    "id": "soc-geo-kyushu-0015",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "官営の製鉄所が建設された福岡県の北部を中心に発展した、工業のさかんな地域を何というか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "戸畑区のあゆみ",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.city.kitakyushu.lg.jp/tobata/file_0010.html",
+        "supports": "北九州一帯は四大工業地帯の一つとして知られた。",
+        "quote": "北九州一帯は日本の四大工業地帯の一地域として全国的に有名になりました。"
+      },
+      {
+        "title": "戸畑区のあゆみ",
+        "edition": "確認日：2026-12-20",
+        "loc": "https://www.city.kitakyushu.lg.jp/tobata/file_0010.html",
+        "supports": "八幡製鐵所の建設後に関連会社ができた。",
+        "quote": "1901（明治34）年に八幡製鐵所が八幡村に建設された後、戸畑にも多くの関連会社ができました。"
+      },
+      {
+        "title": "世界遺産「官営八幡製鐵所旧本事務所」内部見学ツアー2026",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://www.city.kitakyushu.lg.jp/contents/v265_00003.html",
+        "supports": "北九州市には官営八幡製鐵所があった。",
+        "quote": "北九州市にある官営八幡製鐵所関連施設"
+      },
+      {
+        "title": "京葉工業地域",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E4%BA%AC%E8%91%89%E5%B7%A5%E6%A5%AD%E5%9C%B0%E5%9F%9F-59184",
+        "supports": "日本大百科全書：京葉工業地域は東京湾東岸にある。",
+        "quote": "千葉県北西部の浦安(うらやす)市から中西部の 富津 (ふっつ)市に至る東京湾東岸の工業地域。"
+      },
+      {
+        "title": "瀬戸内工業地域",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E7%80%AC%E6%88%B8%E5%86%85%E5%B7%A5%E6%A5%AD%E5%9C%B0%E5%9F%9F-1179722",
+        "supports": "百科事典マイペディア：瀬戸内工業地域は瀬戸内海沿岸に広がる。",
+        "quote": "沿岸に分布する工業地域。岡山・広島・山口の３県のほか，四国側の香川・愛媛両県を含むことも。"
+      },
+      {
+        "title": "北関東工業地域",
+        "edition": "確認日：2026-12-22",
+        "loc": "https://kotobank.jp/word/%E5%8C%97%E9%96%A2%E6%9D%B1%E5%B7%A5%E6%A5%AD%E5%9C%B0%E5%9F%9F-828383",
+        "supports": "百科事典マイペディア：北関東工業地域は栃木・群馬・埼玉・茨城に広がる。",
+        "quote": "栃木 ・ 群馬 ・ 埼玉 ・茨城４県全域の 工業地域 。"
+      }
+    ],
+    "unit": "geo-kyushu",
+    "subject": "social",
+    "choices": [
+      "京葉工業地域",
+      "北九州工業地域",
+      "瀬戸内工業地域",
+      "北関東工業地域"
+    ],
+    "why": "北九州工業地域は官営製鉄所が建設された地域を中心に発展し、かつて四大工業地帯の一つに数えられた。",
+    "distractorNotes": [
+      "京葉工業地域は千葉県の東京湾東岸にある。",
+      "瀬戸内工業地域は瀬戸内海の沿岸に広がる。",
+      "北関東工業地域は栃木・群馬・埼玉・茨城に広がる。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-22"
+    }
+  }
+]
