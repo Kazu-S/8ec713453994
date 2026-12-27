@@ -1,0 +1,549 @@
+[
+  {
+    "id": "eng-irr-0001",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "次の英文の空所に入る、take の過去分詞はどれか。 I have (　) a photo.",
+    "answer": 1,
+    "source": [
+      {
+        "title": "Meaning of take in English",
+        "edition": "Cambridge Dictionary、確認日：2026-12-23",
+        "loc": "https://dictionary.cambridge.org/dictionary/english/take",
+        "supports": "take の過去分詞は taken。",
+        "quote": "past participle   taken"
+      }
+    ],
+    "unit": "eng-irreg",
+    "rev": 1,
+    "subject": "english",
+    "tags": [],
+    "choices": [
+      "took",
+      "taken",
+      "taking",
+      "takes"
+    ],
+    "why": "take は take - took - taken と変化し、現在完了の have の後には過去分詞の taken を使います。",
+    "distractorNotes": [
+      "took は take の過去形です。",
+      "taking は take の現在分詞です。",
+      "takes は take の三人称単数現在形です。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-23"
+    }
+  },
+  {
+    "id": "eng-irr-0002",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "次の英文の空所に入る、give の過去分詞はどれか。 I have (　) him a pen.",
+    "answer": 1,
+    "source": [
+      {
+        "title": "Meaning of give in English",
+        "edition": "Cambridge Dictionary、確認日：2026-12-23",
+        "loc": "https://dictionary.cambridge.org/dictionary/english/give",
+        "supports": "give の過去分詞は given。",
+        "quote": "past participle   given"
+      }
+    ],
+    "unit": "eng-irreg",
+    "rev": 1,
+    "subject": "english",
+    "tags": [],
+    "choices": [
+      "gave",
+      "given",
+      "giving",
+      "gives"
+    ],
+    "why": "give は give - gave - given と変化し、現在完了の have の後には過去分詞の given を使います。",
+    "distractorNotes": [
+      "gave は give の過去形です。",
+      "giving は give の現在分詞です。",
+      "gives は give の三人称単数現在形です。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-23"
+    }
+  },
+  {
+    "id": "eng-irr-0003",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "次の英文の空所に入る、speak の過去分詞はどれか。 They have (　) English.",
+    "answer": 2,
+    "source": [
+      {
+        "title": "Meaning of speak in English",
+        "edition": "Cambridge Dictionary、確認日：2026-12-23",
+        "loc": "https://dictionary.cambridge.org/dictionary/english/speak",
+        "supports": "speak の過去分詞は spoken。",
+        "quote": "past participle   spoken"
+      }
+    ],
+    "unit": "eng-irreg",
+    "rev": 1,
+    "subject": "english",
+    "tags": [],
+    "choices": [
+      "speaks",
+      "spoke",
+      "spoken",
+      "speaking"
+    ],
+    "why": "speak は speak - spoke - spoken と変化し、現在完了の have の後には過去分詞の spoken を使います。",
+    "distractorNotes": [
+      "speaks は speak の三人称単数現在形です。",
+      "spoke は speak の過去形です。",
+      "speaking は speak の現在分詞です。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-23"
+    }
+  },
+  {
+    "id": "eng-irr-0004",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "次の英文の空所に入る、know の過去分詞はどれか。 I have (　) him for a long time.",
+    "answer": 0,
+    "source": [
+      {
+        "title": "Meaning of know in English",
+        "edition": "Cambridge Dictionary、確認日：2026-12-23",
+        "loc": "https://dictionary.cambridge.org/dictionary/english/know",
+        "supports": "know の過去分詞は known。",
+        "quote": "past participle   known"
+      }
+    ],
+    "unit": "eng-irreg",
+    "rev": 1,
+    "subject": "english",
+    "tags": [],
+    "choices": [
+      "known",
+      "knew",
+      "knowing",
+      "knows"
+    ],
+    "why": "know は know - knew - known と変化し、現在完了の have の後には過去分詞の known を使います。",
+    "distractorNotes": [
+      "knew は know の過去形です。",
+      "knowing は know の現在分詞です。",
+      "knows は know の三人称単数現在形です。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-23"
+    }
+  },
+  {
+    "id": "eng-irr-0005",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "次の英文の空所に入る、break の過去分詞はどれか。 I have (　) the cup.",
+    "answer": 0,
+    "source": [
+      {
+        "title": "Meaning of break in English",
+        "edition": "Cambridge Dictionary、確認日：2026-12-23",
+        "loc": "https://dictionary.cambridge.org/dictionary/english/break",
+        "supports": "break の過去分詞は broken。",
+        "quote": "past participle   broken"
+      }
+    ],
+    "unit": "eng-irreg",
+    "rev": 1,
+    "subject": "english",
+    "tags": [],
+    "choices": [
+      "broken",
+      "broke",
+      "breaks",
+      "breaking"
+    ],
+    "why": "break は break - broke - broken と変化し、現在完了の have の後には過去分詞の broken を使います。",
+    "distractorNotes": [
+      "broke は break の過去形です。",
+      "breaks は break の三人称単数現在形です。",
+      "breaking は break の現在分詞です。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-23"
+    }
+  },
+  {
+    "id": "eng-irr-0006",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "次の動詞の過去分詞はどれか。 drive",
+    "answer": 2,
+    "source": [
+      {
+        "title": "Meaning of drive in English",
+        "edition": "Cambridge Dictionary、確認日：2026-12-23",
+        "loc": "https://dictionary.cambridge.org/dictionary/english/drive",
+        "supports": "drive の過去分詞は driven。",
+        "quote": "past participle   driven"
+      }
+    ],
+    "unit": "eng-irreg",
+    "rev": 1,
+    "subject": "english",
+    "tags": [],
+    "choices": [
+      "drove",
+      "drives",
+      "driven",
+      "driving"
+    ],
+    "why": "drive は drive - drove - driven と変化し、過去分詞は driven です。",
+    "distractorNotes": [
+      "drove は drive の過去形です。",
+      "drives は drive の三人称単数現在形です。",
+      "driving は drive の現在分詞です。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-23"
+    }
+  },
+  {
+    "id": "eng-irr-0007",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "次の動詞の過去分詞はどれか。 sing",
+    "answer": 3,
+    "source": [
+      {
+        "title": "Meaning of sing in English",
+        "edition": "Cambridge Dictionary、確認日：2026-12-23",
+        "loc": "https://dictionary.cambridge.org/dictionary/english/sing",
+        "supports": "sing の過去分詞は sung。",
+        "quote": "past participle   sung"
+      }
+    ],
+    "unit": "eng-irreg",
+    "rev": 1,
+    "subject": "english",
+    "tags": [],
+    "choices": [
+      "sings",
+      "sing",
+      "sang",
+      "sung"
+    ],
+    "why": "sing は sing - sang - sung と変化し、過去分詞は sung です。",
+    "distractorNotes": [
+      "sings は sing の三人称単数現在形です。",
+      "sing は動詞の原形です。",
+      "sang は sing の過去形です。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-23"
+    }
+  },
+  {
+    "id": "eng-irr-0008",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "次の動詞の過去分詞はどれか。 swim",
+    "answer": 1,
+    "source": [
+      {
+        "title": "Meaning of swim in English",
+        "edition": "Cambridge Dictionary、確認日：2026-12-23",
+        "loc": "https://dictionary.cambridge.org/dictionary/english/swim",
+        "supports": "swim の過去分詞は swum。",
+        "quote": "past participle   swum"
+      }
+    ],
+    "unit": "eng-irreg",
+    "rev": 1,
+    "subject": "english",
+    "tags": [],
+    "choices": [
+      "swam",
+      "swum",
+      "swims",
+      "swim"
+    ],
+    "why": "swim は swim - swam - swum と変化し、過去分詞は swum です。",
+    "distractorNotes": [
+      "swam は swim の過去形です。",
+      "swims は swim の三人称単数現在形です。",
+      "swim は動詞の原形です。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-23"
+    }
+  },
+  {
+    "id": "eng-irr-0009",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "次の動詞の過去分詞はどれか。 buy",
+    "answer": 2,
+    "source": [
+      {
+        "title": "Meaning of buy in English",
+        "edition": "Cambridge Dictionary、確認日：2026-12-23",
+        "loc": "https://dictionary.cambridge.org/dictionary/english/buy",
+        "supports": "buy の過去分詞は bought。",
+        "quote": "past tense and past participle   bought"
+      }
+    ],
+    "unit": "eng-irreg",
+    "rev": 1,
+    "subject": "english",
+    "tags": [],
+    "choices": [
+      "buy",
+      "buying",
+      "bought",
+      "buys"
+    ],
+    "why": "buy は buy - bought - bought と変化し、過去形と過去分詞が同じ bought です。",
+    "distractorNotes": [
+      "buy は動詞の原形です。",
+      "buying は buy の現在分詞です。",
+      "buys は buy の三人称単数現在形です。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-23"
+    }
+  },
+  {
+    "id": "eng-irr-0010",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "次の動詞の過去分詞はどれか。 find",
+    "answer": 2,
+    "source": [
+      {
+        "title": "Meaning of find in English",
+        "edition": "Cambridge Dictionary、確認日：2026-12-23",
+        "loc": "https://dictionary.cambridge.org/dictionary/english/find",
+        "supports": "find の過去分詞は found。",
+        "quote": "past tense and past participle   found"
+      }
+    ],
+    "unit": "eng-irreg",
+    "rev": 1,
+    "subject": "english",
+    "tags": [],
+    "choices": [
+      "finds",
+      "find",
+      "found",
+      "finding"
+    ],
+    "why": "find は find - found - found と変化し、過去分詞は found です。",
+    "distractorNotes": [
+      "finds は find の三人称単数現在形です。",
+      "find は動詞の原形です。",
+      "finding は find の現在分詞です。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-23"
+    }
+  },
+  {
+    "id": "eng-irr-0011",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "次の動詞の過去分詞はどれか。 hear",
+    "answer": 0,
+    "source": [
+      {
+        "title": "Meaning of hear in English",
+        "edition": "Cambridge Dictionary、確認日：2026-12-23",
+        "loc": "https://dictionary.cambridge.org/dictionary/english/hear",
+        "supports": "hear の過去分詞は heard。",
+        "quote": "past tense and past participle   heard"
+      }
+    ],
+    "unit": "eng-irreg",
+    "rev": 1,
+    "subject": "english",
+    "tags": [],
+    "choices": [
+      "heard",
+      "hear",
+      "hears",
+      "hearing"
+    ],
+    "why": "hear は hear - heard - heard と変化し、過去分詞は heard です。",
+    "distractorNotes": [
+      "hear は動詞の原形です。",
+      "hears は hear の三人称単数現在形です。",
+      "hearing は hear の現在分詞です。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-23"
+    }
+  },
+  {
+    "id": "eng-irr-0012",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "次の動詞の過去分詞はどれか。 meet",
+    "answer": 3,
+    "source": [
+      {
+        "title": "Meaning of meet in English",
+        "edition": "Cambridge Dictionary、確認日：2026-12-23",
+        "loc": "https://dictionary.cambridge.org/dictionary/english/meet",
+        "supports": "meet の過去分詞は met。",
+        "quote": "past tense and past participle   met"
+      },
+      {
+        "title": "Meaning of meat in English",
+        "edition": "Cambridge Dictionary、確認日：2026-12-23",
+        "loc": "https://dictionary.cambridge.org/dictionary/english/meat",
+        "supports": "meat は食用の動物の肉を表す。",
+        "quote": "the  flesh  of an  animal  when it is used for  food"
+      }
+    ],
+    "unit": "eng-irreg",
+    "rev": 1,
+    "subject": "english",
+    "tags": [],
+    "choices": [
+      "meet",
+      "meets",
+      "meat",
+      "met"
+    ],
+    "why": "meet は meet - met - met と変化し、過去分詞は met です。",
+    "distractorNotes": [
+      "meet は動詞の原形です。",
+      "meets は meet の三人称単数現在形です。",
+      "meat は肉という意味の別の単語で、meet の過去分詞ではありません。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-23"
+    }
+  },
+  {
+    "id": "eng-irr-0013",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "次の動詞の過去分詞はどれか。 teach",
+    "answer": 1,
+    "source": [
+      {
+        "title": "Meaning of teach in English",
+        "edition": "Cambridge Dictionary、確認日：2026-12-23",
+        "loc": "https://dictionary.cambridge.org/dictionary/english/teach",
+        "supports": "teach の過去分詞は taught。",
+        "quote": "past tense and past participle   taught"
+      }
+    ],
+    "unit": "eng-irreg",
+    "rev": 1,
+    "subject": "english",
+    "tags": [],
+    "choices": [
+      "teach",
+      "taught",
+      "teaches",
+      "teaching"
+    ],
+    "why": "teach は teach - taught - taught と変化し、過去分詞は taught です。",
+    "distractorNotes": [
+      "teach は動詞の原形です。",
+      "teaches は teach の三人称単数現在形です。",
+      "teaching は teach の現在分詞です。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-23"
+    }
+  },
+  {
+    "id": "eng-irr-0014",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "次の動詞の過去分詞はどれか。 leave",
+    "answer": 1,
+    "source": [
+      {
+        "title": "Meaning of leave in English",
+        "edition": "Cambridge Dictionary、確認日：2026-12-23",
+        "loc": "https://dictionary.cambridge.org/dictionary/english/leave",
+        "supports": "leave の過去分詞は left。",
+        "quote": "past tense and past participle   left"
+      }
+    ],
+    "unit": "eng-irreg",
+    "rev": 1,
+    "subject": "english",
+    "tags": [],
+    "choices": [
+      "leaves",
+      "left",
+      "leave",
+      "leaving"
+    ],
+    "why": "leave は leave - left - left と変化し、過去形と過去分詞が同じ left です。",
+    "distractorNotes": [
+      "leaves は leave の三人称単数現在形です。",
+      "leave は動詞の原形です。",
+      "leaving は leave の現在分詞です。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-23"
+    }
+  },
+  {
+    "id": "eng-irr-0015",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "次の動詞の過去分詞はどれか。 fall",
+    "answer": 2,
+    "source": [
+      {
+        "title": "Meaning of fall in English",
+        "edition": "Cambridge Dictionary、確認日：2026-12-23",
+        "loc": "https://dictionary.cambridge.org/dictionary/english/fall",
+        "supports": "fall の過去分詞は fallen。",
+        "quote": "past participle   fallen"
+      }
+    ],
+    "unit": "eng-irreg",
+    "rev": 1,
+    "subject": "english",
+    "tags": [],
+    "choices": [
+      "fell",
+      "falls",
+      "fallen",
+      "falling"
+    ],
+    "why": "fall は fall - fell - fallen と変化し、過去分詞は fallen です。",
+    "distractorNotes": [
+      "fell は fall の過去形です。",
+      "falls は fall の三人称単数現在形です。",
+      "falling は fall の現在分詞です。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-23"
+    }
+  }
+]

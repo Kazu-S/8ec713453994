@@ -1,0 +1,721 @@
+[
+  {
+    "id": "eng-l78-0001",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "その鍵は机の表面の上にあります。 The key is (　) the desk.",
+    "answer": 0,
+    "source": [
+      {
+        "title": "At, on and in (place)",
+        "edition": "確認日：2026-12-23",
+        "loc": "https://dictionary.cambridge.org/grammar/british-grammar/at-on-and-in-place",
+        "supports": "on は表面上の位置を表す",
+        "quote": "to refer to a position on any surface:"
+      },
+      {
+        "title": "At, on and in (place)",
+        "edition": "確認日：2026-12-23",
+        "loc": "https://dictionary.cambridge.org/grammar/british-grammar/at-on-and-in-place",
+        "supports": "at は場所を一点として表す",
+        "quote": "to refer to a position or location which we see as a point:"
+      },
+      {
+        "title": "Meaning of by in English",
+        "edition": "確認日：2026-12-23",
+        "loc": "https://dictionary.cambridge.org/dictionary/english/by",
+        "supports": "by は近くやそばを表す",
+        "quote": "near or at the  side  of:"
+      }
+    ],
+    "unit": "eng-l78",
+    "rev": 1,
+    "subject": "english",
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-23"
+    },
+    "choices": [
+      "on",
+      "in",
+      "at",
+      "by"
+    ],
+    "why": "on は物の表面に接している位置を表す前置詞です。",
+    "distractorNotes": [
+      "in は机の内部を表し、机の表面の上という位置を示しません。",
+      "at は机を場所の目印として表し、机の表面の上という位置を特定しません。",
+      "by は机の近くやそばを表し、机の表面の上という位置を特定しません。"
+    ]
+  },
+  {
+    "id": "eng-l78-0002",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "その猫は箱の中にいます。 The cat is (　) the box.",
+    "answer": 0,
+    "source": [
+      {
+        "title": "At, on and in (place)",
+        "edition": "確認日：2026-12-23",
+        "loc": "https://dictionary.cambridge.org/grammar/british-grammar/at-on-and-in-place",
+        "supports": "in は広い場所の内部を表す",
+        "quote": "to talk about locations within a larger area:"
+      },
+      {
+        "title": "At, on and in (place)",
+        "edition": "確認日：2026-12-23",
+        "loc": "https://dictionary.cambridge.org/grammar/british-grammar/at-on-and-in-place",
+        "supports": "at は場所を一点として表す",
+        "quote": "to refer to a position or location which we see as a point:"
+      },
+      {
+        "title": "At, on and in (place)",
+        "edition": "確認日：2026-12-23",
+        "loc": "https://dictionary.cambridge.org/grammar/british-grammar/at-on-and-in-place",
+        "supports": "on は表面上の位置を表す",
+        "quote": "to refer to a position on any surface:"
+      },
+      {
+        "title": "Meaning of by in English",
+        "edition": "確認日：2026-12-23",
+        "loc": "https://dictionary.cambridge.org/dictionary/english/by",
+        "supports": "by は近くやそばを表す",
+        "quote": "near or at the  side  of:"
+      }
+    ],
+    "unit": "eng-l78",
+    "rev": 1,
+    "subject": "english",
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-23"
+    },
+    "choices": [
+      "in",
+      "on",
+      "at",
+      "by"
+    ],
+    "why": "in は場所の内部にいることを表す前置詞です。",
+    "distractorNotes": [
+      "on は箱の表面の上を表し、箱の中という位置を示しません。",
+      "at は箱を場所の目印として表し、箱の中という位置を特定しません。",
+      "by は箱の近くやそばを表し、箱の中という位置を特定しません。"
+    ]
+  },
+  {
+    "id": "eng-l78-0003",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "私は彼女に、私たちのチームは強いと伝えます。 I (　) her that our team is strong.",
+    "answer": 1,
+    "source": [
+      {
+        "title": "Say or tell?",
+        "edition": "確認日：2026-12-23",
+        "loc": "https://dictionary.cambridge.org/grammar/british-grammar/say-or-tell",
+        "supports": "tell は聞き手を間接目的語、内容を節としてとる",
+        "quote": "Tell  normally takes an indirect object"
+      }
+    ],
+    "unit": "eng-l78",
+    "rev": 1,
+    "subject": "english",
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-23"
+    },
+    "choices": [
+      "says",
+      "tell",
+      "speak",
+      "saying"
+    ],
+    "why": "tell は聞き手を目的語にとり、続けて伝える内容を that 節で表せます。",
+    "distractorNotes": [
+      "says は三人称単数現在形で、主語 I には使えません。",
+      "speak は her を直接の目的語にとって伝える内容を続ける形には使えません。",
+      "saying は現在分詞で、主語 I の後に単独では動詞として使えません。"
+    ]
+  },
+  {
+    "id": "eng-l78-0004",
+    "type": "order",
+    "kind": "knowledge",
+    "q": "語を並べかえなさい。",
+    "words": [
+      "that",
+      "I",
+      "small",
+      "is",
+      "tell",
+      "him",
+      "the",
+      "dog"
+    ],
+    "accept": [
+      [
+        "I",
+        "tell",
+        "him",
+        "that",
+        "the",
+        "dog",
+        "is",
+        "small"
+      ]
+    ],
+    "ja": "私は彼に、その犬は小さいと伝えます。",
+    "source": [
+      {
+        "title": "Say or tell?",
+        "edition": "確認日：2026-12-23",
+        "loc": "https://dictionary.cambridge.org/grammar/british-grammar/say-or-tell",
+        "supports": "tell は聞き手を間接目的語、内容を節としてとる",
+        "quote": "Tell  normally takes an indirect object"
+      }
+    ],
+    "unit": "eng-l78",
+    "rev": 1,
+    "subject": "english",
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-23"
+    },
+    "why": "tell の後に聞き手の him を置き、伝える内容を that 節で続けます。"
+  },
+  {
+    "id": "eng-l78-0005",
+    "type": "order",
+    "kind": "knowledge",
+    "q": "語を並べかえなさい。",
+    "words": [
+      "this",
+      "you",
+      "tried",
+      "sport",
+      "Have",
+      "ever"
+    ],
+    "accept": [
+      [
+        "Have",
+        "you",
+        "ever",
+        "tried",
+        "this",
+        "sport"
+      ],
+      [
+        "Have",
+        "you",
+        "tried",
+        "this",
+        "sport",
+        "ever"
+      ]
+    ],
+    "ja": "あなたはこれまでにこのスポーツを試したことがありますか。",
+    "source": [
+      {
+        "title": "Present perfect simple (I have worked)",
+        "edition": "確認日：2026-12-23",
+        "loc": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+        "supports": "現在完了は現在までの経験を表す",
+        "quote": "We use the present perfect simple to talk about our experiences up to now."
+      },
+      {
+        "title": "Meaning of try in English",
+        "edition": "確認日：2026-12-23",
+        "loc": "https://dictionary.cambridge.org/dictionary/english/try",
+        "supports": "try は試すことを表す",
+        "quote": "to  test  something to  see  if it is  suitable"
+      }
+    ],
+    "unit": "eng-l78",
+    "rev": 1,
+    "subject": "english",
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-23"
+    },
+    "why": "Have you ever と過去分詞 tried を使って、今までに試した経験があるか尋ねます。"
+  },
+  {
+    "id": "eng-l78-0006",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "私は一度もそのゲームを試したことがありません。 I have never (　) the game.",
+    "answer": 1,
+    "source": [
+      {
+        "title": "Present perfect simple (I have worked)",
+        "edition": "確認日：2026-12-23",
+        "loc": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+        "supports": "現在完了は現在までの経験を表す",
+        "quote": "We use the present perfect simple to talk about our experiences up to now."
+      },
+      {
+        "title": "Meaning of try in English",
+        "edition": "確認日：2026-12-23",
+        "loc": "https://dictionary.cambridge.org/dictionary/english/try",
+        "supports": "try は試すことを表す",
+        "quote": "to  test  something to  see  if it is  suitable"
+      }
+    ],
+    "unit": "eng-l78",
+    "rev": 1,
+    "subject": "english",
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-23"
+    },
+    "choices": [
+      "tries",
+      "tried",
+      "try",
+      "trying"
+    ],
+    "why": "have と過去分詞 tried を使い、never を加えて今までに試した経験がないことを表します。",
+    "distractorNotes": [
+      "tries は三人称単数現在形で、have の後に続く過去分詞ではありません。",
+      "try は動詞の原形で、have の後に続く過去分詞ではありません。",
+      "trying は現在分詞で、have の後に続く過去分詞ではありません。"
+    ]
+  },
+  {
+    "id": "eng-l78-0007",
+    "type": "order",
+    "kind": "knowledge",
+    "q": "語を並べかえなさい。",
+    "source": [
+      {
+        "title": "Present perfect simple (I have worked)",
+        "edition": "確認日：2026-12-23",
+        "loc": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+        "supports": "現在完了はごく最近終えた出来事を表す",
+        "quote": "We use the present perfect simple to talk about a finished event or state in the very recent past."
+      },
+      {
+        "title": "Meaning of finish in English",
+        "edition": "確認日：2026-12-23",
+        "loc": "https://dictionary.cambridge.org/dictionary/english/finish",
+        "supports": "finish は活動を終えることを表す",
+        "quote": "to  complete  something or come to the end of an  activity"
+      }
+    ],
+    "ja": "私はちょうど昼食を食べ終えたところです。",
+    "words": [
+      "my",
+      "finished",
+      "I",
+      "lunch",
+      "have",
+      "just"
+    ],
+    "accept": [
+      [
+        "I",
+        "have",
+        "just",
+        "finished",
+        "my",
+        "lunch"
+      ]
+    ],
+    "unit": "eng-l78",
+    "rev": 1,
+    "subject": "english",
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-23"
+    },
+    "why": "have just finished は、ちょうど終えたところであることを現在完了で表します。"
+  },
+  {
+    "id": "eng-l78-0008",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "私たちは月曜日からずっと忙しいです。 We have (　) busy since Monday.",
+    "answer": 2,
+    "source": [
+      {
+        "title": "Present perfect simple (I have worked)",
+        "edition": "確認日：2026-12-23",
+        "loc": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+        "supports": "現在完了と for や since は今も続く状態を表す",
+        "quote": "We use the present perfect simple with  for  and  since  to talk about a present situation"
+      },
+      {
+        "title": "Meaning of be in English",
+        "edition": "確認日：2026-12-23",
+        "loc": "https://dictionary.cambridge.org/dictionary/english/be",
+        "supports": "be の過去分詞は been",
+        "quote": "past participle   been"
+      }
+    ],
+    "unit": "eng-l78",
+    "rev": 1,
+    "subject": "english",
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-23"
+    },
+    "choices": [
+      "was",
+      "being",
+      "been",
+      "are"
+    ],
+    "why": "have been と since を使い、過去の時点から今も続く状態を表します。",
+    "distractorNotes": [
+      "was は過去形で、have の後に続く過去分詞ではありません。",
+      "being は現在分詞で、have の後に続く過去分詞ではありません。",
+      "are は現在形で、have の後に続く過去分詞ではありません。"
+    ]
+  },
+  {
+    "id": "eng-l78-0009",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "彼女は2時間ずっと眠っています。 She (　) been asleep for two hours.",
+    "answer": 2,
+    "source": [
+      {
+        "title": "Present perfect simple (I have worked)",
+        "edition": "確認日：2026-12-23",
+        "loc": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+        "supports": "現在完了と for や since は今も続く状態を表す",
+        "quote": "We use the present perfect simple with  for  and  since  to talk about a present situation"
+      },
+      {
+        "title": "Present perfect simple (I have worked)",
+        "edition": "確認日：2026-12-23",
+        "loc": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+        "supports": "現在完了は have または has を使う",
+        "quote": "We use  have/has  + the  -ed  form of the verb."
+      }
+    ],
+    "unit": "eng-l78",
+    "rev": 1,
+    "subject": "english",
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-23"
+    },
+    "choices": [
+      "have",
+      "are",
+      "has",
+      "was"
+    ],
+    "why": "has been と for を使い、過去から今まで続く状態を表します。",
+    "distractorNotes": [
+      "have は主語 She に対応する現在完了の形ではありません。",
+      "are は主語 She に対応せず、後ろに been を置く形にもなりません。",
+      "was の後に過去分詞 been を置く形は使えません。"
+    ]
+  },
+  {
+    "id": "eng-l78-0010",
+    "type": "order",
+    "kind": "knowledge",
+    "q": "語を並べかえなさい。",
+    "source": [
+      {
+        "title": "Present perfect simple (I have worked)",
+        "edition": "確認日：2026-12-23",
+        "loc": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+        "supports": "since は過去の起点を表す",
+        "quote": "Since  refers to a previous point in time"
+      }
+    ],
+    "ja": "その店は昨年からずっと開いています。",
+    "words": [
+      "open",
+      "since",
+      "has",
+      "The",
+      "shop",
+      "year",
+      "last",
+      "been"
+    ],
+    "accept": [
+      [
+        "The",
+        "shop",
+        "has",
+        "been",
+        "open",
+        "since",
+        "last",
+        "year"
+      ],
+      [
+        "since",
+        "last",
+        "year",
+        "The",
+        "shop",
+        "has",
+        "been",
+        "open"
+      ]
+    ],
+    "unit": "eng-l78",
+    "rev": 1,
+    "subject": "english",
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-23"
+    },
+    "why": "has been open で開いている状態の継続を表し、since last year で始まった時点を示します。"
+  },
+  {
+    "id": "eng-l78-0011",
+    "type": "order",
+    "kind": "knowledge",
+    "q": "語を並べかえなさい。",
+    "words": [
+      "been",
+      "a",
+      "How",
+      "you",
+      "member",
+      "long",
+      "have",
+      "of",
+      "the",
+      "club"
+    ],
+    "accept": [
+      [
+        "How",
+        "long",
+        "have",
+        "you",
+        "been",
+        "a",
+        "member",
+        "of",
+        "the",
+        "club"
+      ]
+    ],
+    "ja": "あなたはどのくらいの間そのクラブの一員ですか。",
+    "source": [
+      {
+        "title": "Present perfect simple (I have worked)",
+        "edition": "確認日：2026-12-23",
+        "loc": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+        "supports": "How long は状態の継続期間を尋ねる",
+        "quote": "We use the  How long …?  question to ask about the duration of a state or activity:"
+      }
+    ],
+    "unit": "eng-l78",
+    "rev": 1,
+    "subject": "english",
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-23"
+    },
+    "why": "How long と現在完了の have you been を使い、続いている状態の期間を尋ねます。"
+  },
+  {
+    "id": "eng-l78-0012",
+    "type": "order",
+    "kind": "knowledge",
+    "q": "語を並べかえなさい。",
+    "words": [
+      "never",
+      "the",
+      "I",
+      "dish",
+      "have",
+      "tried"
+    ],
+    "accept": [
+      [
+        "I",
+        "have",
+        "never",
+        "tried",
+        "the",
+        "dish"
+      ],
+      [
+        "I",
+        "never",
+        "have",
+        "tried",
+        "the",
+        "dish"
+      ]
+    ],
+    "ja": "私は一度もその料理を試したことがありません。",
+    "source": [
+      {
+        "title": "Present perfect simple (I have worked)",
+        "edition": "確認日：2026-12-23",
+        "loc": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+        "supports": "現在完了は現在までの経験を表す",
+        "quote": "We use the present perfect simple to talk about our experiences up to now."
+      },
+      {
+        "title": "Meaning of try in English",
+        "edition": "確認日：2026-12-23",
+        "loc": "https://dictionary.cambridge.org/dictionary/english/try",
+        "supports": "try は試すことを表す",
+        "quote": "to  test  something to  see  if it is  suitable"
+      }
+    ],
+    "unit": "eng-l78",
+    "rev": 1,
+    "subject": "english",
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-23"
+    },
+    "why": "have never tried は、今まで一度も試した経験がないことを表します。"
+  },
+  {
+    "id": "eng-l78-0013",
+    "type": "order",
+    "kind": "knowledge",
+    "q": "語を並べかえなさい。",
+    "words": [
+      "last",
+      "He",
+      "been",
+      "month",
+      "has",
+      "sick",
+      "since"
+    ],
+    "accept": [
+      [
+        "He",
+        "has",
+        "been",
+        "sick",
+        "since",
+        "last",
+        "month"
+      ],
+      [
+        "since",
+        "last",
+        "month",
+        "He",
+        "has",
+        "been",
+        "sick"
+      ]
+    ],
+    "ja": "彼は先月からずっと病気です。",
+    "source": [
+      {
+        "title": "Present perfect simple (I have worked)",
+        "edition": "確認日：2026-12-23",
+        "loc": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+        "supports": "現在完了と for や since は今も続く状態を表す",
+        "quote": "We use the present perfect simple with  for  and  since  to talk about a present situation"
+      }
+    ],
+    "unit": "eng-l78",
+    "rev": 1,
+    "subject": "english",
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-23"
+    },
+    "why": "has been sick で病気の状態の継続を表し、since last month で始まった時点を示します。"
+  },
+  {
+    "id": "eng-l78-0014",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "私は虹を見たことがあります。 I (　) seen a rainbow.",
+    "answer": 3,
+    "source": [
+      {
+        "title": "Present perfect simple (I have worked)",
+        "edition": "確認日：2026-12-23",
+        "loc": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+        "supports": "現在完了は have または has と過去分詞で作る",
+        "quote": "We use  have/has  + the  -ed  form of the verb."
+      }
+    ],
+    "unit": "eng-l78",
+    "rev": 1,
+    "subject": "english",
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-23"
+    },
+    "choices": [
+      "has",
+      "was",
+      "are",
+      "have"
+    ],
+    "why": "have と過去分詞 seen を使い、今までに見た経験を表します。",
+    "distractorNotes": [
+      "has は主語 I に対応する現在完了の形ではありません。",
+      "was seen は受け身の形で、後ろに a rainbow を目的語として置けません。",
+      "are は主語 I に対応せず、受け身でも後ろに a rainbow を目的語として置けません。"
+    ]
+  },
+  {
+    "id": "eng-l78-0015",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "その授業は9時に始まります。The class starts (　) nine.",
+    "answer": 3,
+    "source": [
+      {
+        "title": "At, on and in (time)",
+        "edition": "確認日：2026-12-23",
+        "loc": "https://dictionary.cambridge.org/grammar/british-grammar/at-on-and-in-time",
+        "supports": "at は時計の時刻を示すときに使う",
+        "quote": "We use  at :     with particular points on the clock:"
+      }
+    ],
+    "unit": "eng-l78",
+    "rev": 1,
+    "subject": "english",
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-23"
+    },
+    "choices": [
+      "be",
+      "is",
+      "am",
+      "at"
+    ],
+    "why": "at は nine のような時計の時刻を示すときに使います。",
+    "distractorNotes": [
+      "be は動詞の原形で、starts と時刻 nine の間には使えません。",
+      "is は be 動詞で、starts と時刻 nine の間には使えません。",
+      "am は be 動詞で、starts と時刻 nine の間には使えません。"
+    ]
+  }
+]
