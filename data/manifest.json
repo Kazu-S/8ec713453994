@@ -28,5 +28,6 @@
   "data/science/sci-digest.json",
   "data/science/sci-blood.json",
   "data/science/sci-sense.json",
-  "data/science/sci-press.json"
+  "data/science/sci-press.json",
+  "data/science/sci-weather1.json"
 ]

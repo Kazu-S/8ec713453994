@@ -1,0 +1,955 @@
+[
+  {
+    "id": "sci-weather1-0001",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "雨・雪・霧などがなく、雲量が7（空全体の7割が雲）のとき、天気を何というか。",
+    "answer": 1,
+    "unit": "sci-weather1",
+    "subject": "science",
+    "rev": 1,
+    "tags": [],
+    "choices": [
+      "くもり",
+      "晴れ",
+      "快晴",
+      "薄曇"
+    ],
+    "why": "雲の割合が２割から８割なら晴れである。",
+    "distractorNotes": [
+      "くもりは雲量が9以上で、中・下層の雲が上層の雲より多いときである。",
+      "快晴は雲量が1以下のときである。",
+      "薄曇は雲量が9以上で、上層の雲が中・下層の雲より多いときである。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-28"
+    },
+    "source": [
+      {
+        "title": "よくお寄せいただくご質問",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://www.data.jma.go.jp/yokohama/shosai/03-about/02-annai/01-qa.html",
+        "supports": "降水がなく雲の割合が２割から８割なら晴れである。",
+        "quote": "2割から8割の状態を「晴れ」"
+      },
+      {
+        "title": "天気",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/tenki.html",
+        "supports": "くもり、快晴、薄曇の雲量と雲の条件。",
+        "quote": "全雲量が９以上であって、見かけ上、上層の雲が中・下層の雲より多く、降水現象がない状態。"
+      },
+      {
+        "title": "雲・大気現象・大気光象について",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/faq/faq13.html",
+        "supports": "曇りは雲量9割以上、快晴は1割以下。",
+        "quote": "全天を覆う雲の量（雲量）が９割以上の場合は曇り、雲量が２割から８割までの場合は晴れ、雲量が１割以下の場合は快晴です。"
+      }
+    ]
+  },
+  {
+    "id": "sci-weather1-0002",
+    "unit": "sci-weather1",
+    "type": "choice",
+    "kind": "normal",
+    "q": "気象庁の気温の観測では、温度計を地上からおよそ何mの高さに置くのが標準か。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "２．気温をはかるための器械",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://www.data.jma.go.jp/sendai/knowledge/sokki/detail_sokki2.html",
+        "supports": "地上高1.5mに設置し、直射日光を防いで通風する。",
+        "quote": "地上高1.5ｍ）に設置しており、また直接日の光があたって温度計が温まると正確な気温が測れない"
+      }
+    ],
+    "rev": 1,
+    "subject": "science",
+    "tags": [],
+    "choices": [
+      "0.5m",
+      "1.5m",
+      "2.5m",
+      "3.5m"
+    ],
+    "why": "気温の観測では、地上1.5mに温度計を設置する。",
+    "distractorNotes": [
+      "0.5mは標準の高さより1m低い。",
+      "2.5mは標準の高さより1m高い。",
+      "3.5mは標準の高さより2m高い。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-28"
+    }
+  },
+  {
+    "id": "sci-weather1-0003",
+    "unit": "sci-weather1",
+    "type": "choice",
+    "kind": "normal",
+    "q": "屋外で気温を正しくはかるとき、適切な条件はどれか。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "２．気温をはかるための器械",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://www.data.jma.go.jp/sendai/knowledge/sokki/detail_sokki2.html",
+        "supports": "地上高1.5mに設置し、直射日光を防いで通風する。",
+        "quote": "地上高1.5ｍ）に設置しており、また直接日の光があたって温度計が温まると正確な気温が測れない"
+      },
+      {
+        "title": "２．気温をはかるための器械",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://www.data.jma.go.jp/sendai/knowledge/sokki/detail_sokki2.html",
+        "supports": "内部の空気を入れ替える。",
+        "quote": "通風筒の中にはファンがついていて内部の空気を入れ替える仕組みになっています。"
+      }
+    ],
+    "rev": 1,
+    "subject": "science",
+    "tags": [],
+    "choices": [
+      "風通しがよく、温度計に直射日光が当たる",
+      "風が通らず、温度計に直射日光が当たらない",
+      "風通しがよく、温度計に直射日光が当たらない",
+      "風が通らず、温度計に直射日光が当たる"
+    ],
+    "why": "風通しがよく、温度計に直射日光が当たらないと、温度計の加熱を防ぎ、周囲の空気を入れ替えられる。",
+    "distractorNotes": [
+      "風通しがよくても、温度計に直射日光が当たると温度計が温まり、正確に測れない。",
+      "気象庁の観測では、ファンで空気を入れ替えながら測るので、風が通らない条件は適さない。",
+      "日光で温度計が温まるうえ、空気を入れ替えながら測るという条件にも合わない。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-28"
+    }
+  },
+  {
+    "id": "sci-weather1-0004",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "北から南へ向かってふく風を、何とよぶか。",
+    "answer": 2,
+    "unit": "sci-weather1",
+    "subject": "science",
+    "rev": 1,
+    "tags": [],
+    "choices": [
+      "東風",
+      "南風",
+      "北風",
+      "西風"
+    ],
+    "why": "北風は北からふいてくる風である。",
+    "distractorNotes": [
+      "東風は東からふいてくる風である。",
+      "南風は南からふいてくる風である。",
+      "西風は西からふいてくる風である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-28"
+    },
+    "source": [
+      {
+        "title": "風",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kaze.html",
+        "supports": "風向は風が吹いてくる方向である。",
+        "quote": "風の吹いてくる方向。"
+      },
+      {
+        "title": "風",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kaze.html",
+        "supports": "風向は風が吹いてくる方向を表す。",
+        "quote": "風の吹いてくる方向。"
+      }
+    ]
+  },
+  {
+    "id": "sci-weather1-0005",
+    "unit": "sci-weather1",
+    "type": "choice",
+    "kind": "normal",
+    "q": "風速を0から12までの階級で表したものを何というか。",
+    "answer": 3,
+    "source": [
+      {
+        "title": "風",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kaze.html",
+        "supports": "風向は風が吹いてくる方向で、風力は風速の尺度である。",
+        "quote": "風の吹いてくる方向。"
+      },
+      {
+        "title": "風",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kaze.html",
+        "supports": "風力は風速の尺度である。",
+        "quote": "気象庁風力階級表による風速の尺度。"
+      },
+      {
+        "title": "天気図の記号って何種類あるのですか？ それと、どんなのがあるのですか？",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://www.jma.go.jp/jma/kids/kids/faq/a5_51.html",
+        "supports": "風力は0から12まである。",
+        "quote": "羽根の本数で風の強さ（風力０～１２）を表します。"
+      },
+      {
+        "title": "風圧",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://kotobank.jp/word/風圧-122926",
+        "supports": "風圧は物体に加わる圧力である。",
+        "quote": "風が 前面 に置いた 物体 に加える 圧力 。"
+      },
+      {
+        "title": "通気量",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://kotobank.jp/word/通気量-98926",
+        "supports": "風量は一定時間に一定場所を通る空気の量である。",
+        "quote": "風量ともいう。 坑内 の入気あるいは 排気 について，一定時間に一定場所を通る空気の量。"
+      }
+    ],
+    "rev": 1,
+    "subject": "science",
+    "tags": [],
+    "choices": [
+      "風向",
+      "風量",
+      "風圧",
+      "風力"
+    ],
+    "why": "風力は風速を階級に分けた尺度である。",
+    "distractorNotes": [
+      "風向は風がふいてくる方向である。",
+      "風量は一定時間に流れる空気の量である。",
+      "風圧は風が物体に及ぼす圧力である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-28"
+    }
+  },
+  {
+    "id": "sci-weather1-0006",
+    "unit": "sci-weather1",
+    "type": "choice",
+    "kind": "normal",
+    "q": "乾湿計の一般的な湿度表では、乾球の示度と、もう一つ何の値を使って湿度を読み取るか。",
+    "answer": 0,
+    "source": [
+      {
+        "title": "乾湿球湿度計",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://kotobank.jp/word/乾湿球湿度計-48854",
+        "supports": "湿球の水分の蒸発で熱が奪われ、乾球と湿球の示度の差から湿度を求める。",
+        "quote": "水分 が 蒸発 する際に 気化熱 を奪うので、 湿球 の 示度 が 乾球 よりも下がり、この差から 湿度 表で 湿度 を求める。"
+      },
+      {
+        "title": "解答プリント「中学２年理科・第２分野」",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://www.pref.osaka.lg.jp/documents/25642/rika_2nen_17_1kaku_kai.pdf#page=1",
+        "supports": "例では乾球温度と乾湿球の示度の差を用い、湿度表の交点で読み取る。",
+        "quote": "乾球と湿球の示度の差：2\n〔℃〕…②\n湿度表の①と②の交わると\nころが求める湿度である。"
+      }
+    ],
+    "rev": 1,
+    "subject": "science",
+    "tags": [],
+    "choices": [
+      "乾球と湿球の示度の差",
+      "乾球と湿球の示度の和",
+      "乾球と湿球の示度の積",
+      "乾球と湿球の示度の平均"
+    ],
+    "why": "一般的な湿度表では乾球の示度と乾球と湿球の示度の差を使って湿度を読み取る。",
+    "distractorNotes": [
+      "湿球は水が蒸発して熱をうばわれるので、乾球との差が空気の湿り具合を表す。示度の和では湿球が何度下がったか分からない。",
+      "湿球は水が蒸発して熱をうばわれるので、乾球との差が空気の湿り具合を表す。示度の積では湿球が何度下がったか分からない。",
+      "湿球は水が蒸発して熱をうばわれるので、乾球との差が空気の湿り具合を表す。示度の平均では湿球が何度下がったか分からない。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-28"
+    }
+  },
+  {
+    "id": "sci-weather1-0007",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "日本式の天気記号で、丸の中を黒くぬりつぶした記号（●）が表す天気は何か。",
+    "answer": 3,
+    "unit": "sci-weather1",
+    "subject": "science",
+    "rev": 1,
+    "tags": [],
+    "choices": [
+      "快晴",
+      "晴れ",
+      "くもり",
+      "雨"
+    ],
+    "why": "黒くぬりつぶした丸は雨を表す。",
+    "distractorNotes": [
+      "快晴は、丸の中に何も描かない記号で表す。",
+      "晴れは、丸の中に縦線を1本描いた記号で表す。",
+      "くもりは、丸の中に小さな丸を描いた記号で表す。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-28"
+    },
+    "source": [
+      {
+        "title": "気象庁天気種類表",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/kansoku_guide/kansoku_doc.pdf#page=15",
+        "supports": "天気種類表の図は快晴、晴れ、くもり、雨の記号を示す。",
+        "quote": "気象庁天気種類表"
+      }
+    ]
+  },
+  {
+    "id": "sci-weather1-0008",
+    "unit": "sci-weather1",
+    "type": "choice",
+    "kind": "normal",
+    "q": "日本周辺の実況天気図で、細い実線の等圧線は何ヘクトパスカルごとに引くか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "日本周辺域 実況天気図の説明",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/kurashi/sokuhou_kaisetu.html",
+        "supports": "通常の実線は4hPaごと、太線は20hPaごとで、補助破線は2hPaごと。",
+        "quote": "太い実線は1000hPaや1020hPaなど20hPaごと、細い実線は4hPaごとに描かれており、細い破線は補助線として必要なときに2hPaごとに描画されています。"
+      }
+    ],
+    "rev": 1,
+    "subject": "science",
+    "tags": [],
+    "choices": [
+      "2hPa",
+      "4hPa",
+      "8hPa",
+      "20hPa"
+    ],
+    "why": "日本周辺の実況天気図では細い実線の等圧線を4hPaごとに引く。",
+    "distractorNotes": [
+      "2hPaは必要なときに引く破線の補助線の間隔である。",
+      "8hPaは4hPaの間隔2つ分の気圧差である。",
+      "20hPaは太い実線の等圧線の間隔である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-28"
+    }
+  },
+  {
+    "id": "sci-weather1-0009",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "天気図で、同じ気圧差ごとに引いた等圧線の間隔がせまいところでは、広いところに比べて風は一般にどうなるか。",
+    "answer": 0,
+    "unit": "sci-weather1",
+    "subject": "science",
+    "rev": 1,
+    "tags": [],
+    "choices": [
+      "強くなる",
+      "弱くなる",
+      "変わらない",
+      "風が止まる"
+    ],
+    "why": "同じ気圧差でも等圧線の間隔がせまいほど気圧の傾きが大きく、風が強くなる。",
+    "distractorNotes": [
+      "弱くなるのは、気圧の変化がゆるやかな場合である。",
+      "間隔がせまいと気圧の傾きが大きくなるので、風の強さは同じにならず、一般に強くなる。",
+      "気圧の傾きが大きいほど空気を動かす力が大きいので、風は一般に止まらず、強くなる。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-28"
+    },
+    "source": [
+      {
+        "title": "等圧線の狭いところでは、どうして風が強いの？",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://www.jma.go.jp/jma/kids/kids/faq/a5_38.html",
+        "supports": "等圧線の間隔が狭いところでは風が強くなる。",
+        "quote": "等圧線の狭いところは、気圧の変化（かたむき）が急になっています。 ここで風が強くなる"
+      }
+    ]
+  },
+  {
+    "id": "sci-weather1-0010",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "近くの2地点で気圧に差があるとき、その差によって空気はどちら向きに押されるか。",
+    "answer": 1,
+    "unit": "sci-weather1",
+    "subject": "science",
+    "rev": 1,
+    "tags": [],
+    "choices": [
+      "低い方から高い方",
+      "高い方から低い方",
+      "北の地点から南",
+      "西の地点から東"
+    ],
+    "why": "空気は気圧の高い方から低い方へ押し出される。",
+    "distractorNotes": [
+      "気圧の低い方から高い方へは、気圧の差による力と逆向きになる。",
+      "北の地点から南の地点への向きは、どちらの気圧が高いかによって決まる。",
+      "西の地点から東の地点への向きは、どちらの気圧が高いかによって決まる。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-28"
+    },
+    "source": [
+      {
+        "title": "風が吹く仕組み",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://www.jma-net.go.jp/sendai/knowledge/kyouiku/yoho/kaze_ws.pdf#p4",
+        "supports": "気圧の高い方から低い方へ空気が押し出される。",
+        "quote": "気圧という言葉を使うと、風が吹く仕組みは「気圧の高\nい方から低い方へ、空気が押し出されて風が吹く」"
+      },
+      {
+        "title": "風",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kaze.html",
+        "supports": "風向は方位で表し、風が吹いてくる方向を示す。",
+        "quote": "風の吹いてくる方向。"
+      }
+    ]
+  },
+  {
+    "id": "sci-weather1-0011",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "北半球の低気圧の地表付近では、上から見て風はどのようにふくか。",
+    "answer": 2,
+    "unit": "sci-weather1",
+    "subject": "science",
+    "rev": 1,
+    "tags": [],
+    "choices": [
+      "時計回りにふき込む",
+      "反時計回りにふき出す",
+      "反時計回りにふき込む",
+      "時計回りにふき出す"
+    ],
+    "why": "北半球の低気圧では風が中心へ向かって反時計回りにふき込む。",
+    "distractorNotes": [
+      "時計回りにふき込むのは、南半球の低気圧の地表付近の風である。",
+      "反時計回りにふき出すのは、南半球の高気圧の地表付近の風である。",
+      "時計回りにふき出すのは、北半球の高気圧の地表付近の風である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-28"
+    },
+    "source": [
+      {
+        "title": "台風はどっちに渦をまいているの？",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://www.jma.go.jp/jma/kids/kids/faq/a4_31.html",
+        "supports": "北半球で低気圧の風は中心に向かい反時計回りに渦を巻く。",
+        "quote": "風は中心に向かって右向きの流れとなり、反時計回りに渦を巻くことになります。"
+      },
+      {
+        "title": "44. 低気圧や高気圧はどんな天気をもたらす？",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://www.isee.nagoya-u.ac.jp/50naze/meteorology/44.html",
+        "supports": "北半球の高気圧は時計回りの循環を伴う。",
+        "quote": "高気圧は時計回りの循環を伴います"
+      },
+      {
+        "title": "高気圧",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://kotobank.jp/word/%E9%AB%98%E6%B0%97%E5%9C%A7-61694",
+        "supports": "高気圧の風は北半球では時計回り、南半球では反時計回りに吹き出す。",
+        "quote": "北半球では時計回り、南半球では反時計回りに風が吹き出している。"
+      },
+      {
+        "title": "低気圧",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://kotobank.jp/word/%E4%BD%8E%E6%B0%97%E5%9C%A7-99266",
+        "supports": "低気圧の風は南半球では時計回りに中心へ吹き込む。",
+        "quote": "低気圧の風は、北半球では反時計回り、南半球では時計回りの循環となる。"
+      }
+    ]
+  },
+  {
+    "id": "sci-weather1-0012",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "高気圧の中心付近で見られる、上空から地表へ向かう空気の流れを何というか。",
+    "answer": 3,
+    "unit": "sci-weather1",
+    "subject": "science",
+    "rev": 1,
+    "tags": [],
+    "choices": [
+      "上昇気流",
+      "水平気流",
+      "ジェット気流",
+      "下降気流"
+    ],
+    "why": "高気圧は下降気流を伴う。",
+    "distractorNotes": [
+      "上昇気流は地表付近の空気が上空へ向かう流れである。",
+      "水平気流は横方向の流れなので、上空から地表へ向かう流れではない。",
+      "ジェット気流は対流圏上部などに集中する帯状の強い風である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-28"
+    },
+    "source": [
+      {
+        "title": "44. 低気圧や高気圧はどんな天気をもたらす？",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://www.isee.nagoya-u.ac.jp/50naze/meteorology/44.html",
+        "supports": "高気圧は下降流を伴う。",
+        "quote": "高気圧は下降流を伴うため、降水の発生を抑制します。"
+      },
+      {
+        "title": "44. 低気圧や高気圧はどんな天気をもたらす？",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://www.isee.nagoya-u.ac.jp/50naze/meteorology/44.html",
+        "supports": "上昇流は地上付近の空気を上空へ持ち上げる。",
+        "quote": "上昇流は、地上付近の湿潤な空気を上空へ持ち上げ"
+      },
+      {
+        "title": "気圧配置　大気の流れ・エルニーニョ・予報手法に関する用語",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi4.html",
+        "supports": "ジェット気流は上空の帯状の非常に強い風。",
+        "quote": "対流圏上部または圏界面付近の狭い領域に集中して吹いている帯状の非常に強い風。"
+      },
+      {
+        "title": "風",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://kotobank.jp/word/風-44718",
+        "supports": "風は空気のほぼ水平方向の運動である。",
+        "quote": "空気のほぼ水平方向の運動。"
+      }
+    ]
+  },
+  {
+    "id": "sci-weather1-0013",
+    "unit": "sci-weather1",
+    "type": "choice",
+    "kind": "normal",
+    "q": "高気圧におおわれた地域では、一般にどのような天気になりやすいか。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "44. 低気圧や高気圧はどんな天気をもたらす？",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://www.isee.nagoya-u.ac.jp/50naze/meteorology/44.html",
+        "supports": "高気圧の下降流は降水を抑制し晴れやすい。",
+        "quote": "高気圧は下降流を伴うため、降水の発生を抑制します。"
+      },
+      {
+        "title": "44. 低気圧や高気圧はどんな天気をもたらす？",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://www.isee.nagoya-u.ac.jp/50naze/meteorology/44.html",
+        "supports": "高気圧の下では晴天となる。",
+        "quote": "そのため、高気圧の下では、穏やかな晴天となります。"
+      },
+      {
+        "title": "気象月表の解説",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://www.data.jma.go.jp/fukuoka/chosa/kaisetsu.html",
+        "supports": "雨は水滴からなる降水である。",
+        "quote": "水滴からなる降水。"
+      },
+      {
+        "title": "気象月表の解説",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://www.data.jma.go.jp/fukuoka/chosa/kaisetsu.html",
+        "supports": "雪は氷の結晶の降水である。",
+        "quote": "氷の結晶の降水。"
+      },
+      {
+        "title": "雲の量と天気の「快晴」「晴れ」「くもり」の関係は？",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://www.jma.go.jp/jma/kids/kids/faq/a2_06.html",
+        "supports": "雨・雪・霧などがないとき、雲量9〜10がくもりである。",
+        "quote": "雲量が0から1のときは「快晴」、2から8のときは「晴れ」、9から10のときは「くもり」としています。"
+      }
+    ],
+    "rev": 1,
+    "subject": "science",
+    "tags": [],
+    "choices": [
+      "雨",
+      "雪",
+      "晴れ",
+      "曇り"
+    ],
+    "why": "高気圧の下では下降する空気の流れが降水を抑えるため、晴れになりやすい。",
+    "distractorNotes": [
+      "雨は水滴からなる降水であり、高気圧の下降流は降水を抑える。",
+      "雪は氷の結晶からなる降水であり、高気圧の下降流は降水を抑える。",
+      "雨・雪・霧などがないとき、曇りは雲が空の9割以上をおおう状態であり、高気圧下では下降流のため穏やかな晴天になりやすい。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-28"
+    }
+  },
+  {
+    "id": "sci-weather1-0014",
+    "unit": "sci-weather1",
+    "type": "choice",
+    "kind": "normal",
+    "q": "ある気温で、1m³の空気がふくむことのできる、気体の水の最大の質量を何というか。",
+    "answer": 3,
+    "source": [
+      {
+        "title": "4. 気温の変化によって相対湿度は変わる？",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://www.isee.nagoya-u.ac.jp/50naze/meteorology/4.html",
+        "supports": "相対湿度は飽和水蒸気量に対する水蒸気量の割合である。",
+        "quote": "水飽和水蒸気量に対する実際に大気中に含まれる水蒸気量の割合を相対湿度と呼び"
+      },
+      {
+        "title": "湿度",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://kotobank.jp/word/湿度-74175",
+        "supports": "水蒸気圧と絶対湿度を定義する。",
+        "quote": "空気1m 3 の容積中に含まれる水蒸気の質量（g）を絶対湿度という。"
+      },
+      {
+        "title": "飽和水蒸気量",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://kotobank.jp/word/飽和水蒸気量-1693258",
+        "supports": "飽和水蒸気量は1m³に存在できる水蒸気の最大量。",
+        "quote": "1立方メートルの空気中に存在できる 水蒸気 の 最大 の量。"
+      },
+      {
+        "title": "湿度",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://kotobank.jp/word/湿度-74175",
+        "supports": "水蒸気圧は空気に含まれる水蒸気の分圧である。",
+        "quote": "空気中に含まれた水蒸気の分圧を水蒸気張力または水蒸気圧といい"
+      }
+    ],
+    "rev": 1,
+    "subject": "science",
+    "tags": [],
+    "choices": [
+      "水蒸気圧",
+      "相対湿度",
+      "絶対湿度",
+      "飽和水蒸気量"
+    ],
+    "why": "飽和水蒸気量は、一定温度の空気1m³がふくめる水蒸気の最大の質量である。",
+    "distractorNotes": [
+      "水蒸気圧は水蒸気による圧力である。",
+      "相対湿度は飽和水蒸気量に対する実際の水蒸気量の割合である。",
+      "絶対湿度は空気1m³あたりに実際にふくまれる水蒸気の質量を表す。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-28"
+    }
+  },
+  {
+    "id": "sci-weather1-0015",
+    "unit": "sci-weather1",
+    "type": "choice",
+    "kind": "normal",
+    "q": "水蒸気をふくむ空気を冷やしていくと、飽和して水滴ができ始める。このときの温度を何というか。",
+    "answer": 0,
+    "source": [
+      {
+        "title": "露点",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://kotobank.jp/word/露点",
+        "supports": "露点は水蒸気が凝結し露になり始める温度。",
+        "quote": "空気 中の 水蒸気 が 凝結 して 露 になりはじめるときの 温度 。"
+      },
+      {
+        "title": "沸点",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://kotobank.jp/word/沸点-125240",
+        "supports": "沸点は液体が沸騰し始める温度。",
+        "quote": "液体 が 沸騰 しはじめるときの 温度 。"
+      },
+      {
+        "title": "融点",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://kotobank.jp/word/融点-144813",
+        "supports": "融点は固体が液体になり、凝固点は液体が固体になる温度。",
+        "quote": "固体が液体に変わる融解のおこる温度。 一定 圧力のもとでは一定温度でおこる。液体が固体に変わる温度、 凝固点 に等しい。"
+      }
+    ],
+    "rev": 1,
+    "subject": "science",
+    "tags": [],
+    "choices": [
+      "露点",
+      "沸点",
+      "融点",
+      "凝固点"
+    ],
+    "why": "露点は空気を冷やしたとき、水蒸気が飽和して水滴ができ始める温度である。",
+    "distractorNotes": [
+      "沸点は液体が沸騰する温度である。",
+      "融点は固体が液体になる温度である。",
+      "凝固点は液体が固体になる温度である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-28"
+    }
+  },
+  {
+    "id": "sci-weather1-0016",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "水蒸気をふくむ空気を冷やし、水滴ができ始めたとき、その空気の湿度は何％か。",
+    "answer": 0,
+    "unit": "sci-weather1",
+    "subject": "science",
+    "rev": 1,
+    "tags": [],
+    "choices": [
+      "100％",
+      "80％",
+      "60％",
+      "40％"
+    ],
+    "why": "水滴ができ始める露点では、湿度は100％になる。",
+    "distractorNotes": [
+      "湿度80％は、水蒸気量がその温度の飽和水蒸気量の80％に当たる状態である。",
+      "湿度60％は、水蒸気量がその温度の飽和水蒸気量の60％に当たる状態である。",
+      "湿度40％は、水蒸気量がその温度の飽和水蒸気量の40％に当たる状態である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-28"
+    },
+    "source": [
+      {
+        "title": "気温、湿度",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html",
+        "supports": "露点は相対湿度が100％となり凝結して露を結ぶ温度。",
+        "quote": "水蒸気圧を一定にして温度を下げたとき、相対湿度が100％となる温度。空気中の水蒸気が凝結して露を結ぶ温度。"
+      },
+      {
+        "title": "気温、湿度",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html",
+        "supports": "湿度は水蒸気量と飽和水蒸気量との比を百分率で表す。",
+        "quote": "相対湿度は水蒸気量とそのときの気温における飽和水蒸気量との比を百分率で表したもの。"
+      }
+    ]
+  },
+  {
+    "id": "sci-weather1-0017",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "気温20℃の空気1m³に水蒸気が8.65gふくまれている。20℃の飽和水蒸気量を17.3g/m³とすると、湿度は何％か。",
+    "answer": 1,
+    "calc": "8.65 ÷ 17.3 × 100 = 50％",
+    "unit": "sci-weather1",
+    "subject": "science",
+    "rev": 1,
+    "tags": [],
+    "choices": [
+      "25％",
+      "50％",
+      "75％",
+      "100％"
+    ],
+    "why": "湿度は8.65 ÷ 17.3 × 100 = 50％である。",
+    "distractorNotes": [
+      "25％は水蒸気量が飽和水蒸気量の4分の1の場合である。",
+      "75％は水蒸気量が飽和水蒸気量の4分の3の場合である。",
+      "100％は水蒸気量が飽和水蒸気量と等しい場合である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-28"
+    },
+    "source": [
+      {
+        "title": "気温、湿度",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html",
+        "supports": "湿度は水蒸気量と飽和水蒸気量の比を百分率で表す。",
+        "quote": "相対湿度は水蒸気量とそのときの気温における飽和水蒸気量との比を百分率で表したもの。"
+      },
+      {
+        "title": "4. 気温の変化によって相対湿度は変わる？",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://www.isee.nagoya-u.ac.jp/50naze/meteorology/4.html",
+        "supports": "水蒸気量が飽和水蒸気量と等しい場合は湿度100％。",
+        "quote": "大気中に水飽和水蒸気量と同じだけの水蒸気が含まれている場合を相対湿度100％"
+      }
+    ]
+  },
+  {
+    "id": "sci-weather1-0018",
+    "unit": "sci-weather1",
+    "type": "choice",
+    "kind": "normal",
+    "q": "気温10℃の空気1m³に水蒸気が2.35gふくまれている。10℃の飽和水蒸気量を9.4g/m³とすると、湿度は何％か。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "平成27年度中学生チャレンジテスト 第２学年 理科Ｂ",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://www.pref.osaka.lg.jp/documents/25619/27_mondai_2nen_04rika_b.pdf",
+        "supports": "10℃の飽和水蒸気量は9.4g/m³である。",
+        "quote": "一方，気\n温が 10℃で湿度が 50％の空気は，飽和水蒸気量の値が 9.4"
+      },
+      {
+        "title": "4. 気温の変化によって相対湿度は変わる？",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://www.isee.nagoya-u.ac.jp/50naze/meteorology/4.html",
+        "supports": "相対湿度は飽和水蒸気量に対する水蒸気量の割合である。",
+        "quote": "水飽和水蒸気量に対する実際に大気中に含まれる水蒸気量の割合を相対湿度と呼び"
+      }
+    ],
+    "rev": 1,
+    "subject": "science",
+    "tags": [],
+    "choices": [
+      "20％",
+      "25％",
+      "40％",
+      "75％"
+    ],
+    "why": "湿度は2.35÷9.4×100＝25％である。",
+    "distractorNotes": [
+      "20％にあたる水蒸気量は1.88gである。",
+      "40％にあたる水蒸気量は3.76gである。",
+      "75％にあたる水蒸気量は7.05gである。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-28"
+    },
+    "calc": "2.35 ÷ 9.4 × 100 = 25％"
+  },
+  {
+    "id": "sci-weather1-0019",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "水蒸気をふくむ空気で、空気1m³あたりの水蒸気の質量が変わらないとき、温度を上げると湿度はどうなるか。",
+    "answer": 2,
+    "unit": "sci-weather1",
+    "subject": "science",
+    "rev": 1,
+    "tags": [],
+    "choices": [
+      "上がる",
+      "変わらない",
+      "下がる",
+      "決まらない"
+    ],
+    "why": "水蒸気量が変わらなければ温度が上がると湿度は下がる。",
+    "distractorNotes": [
+      "空気1m³あたりの水蒸気の質量が一定なら、温度が下がると飽和するまでは湿度が上がる。",
+      "温度が上がると飽和水蒸気量が増え、一定の水蒸気量の割合は小さくなる。",
+      "温度が上がると飽和水蒸気量が増えるので、同じ水蒸気量の占める割合は小さくなり、湿度は下がると決まる。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-28"
+    },
+    "source": [
+      {
+        "title": "4. 気温の変化によって相対湿度は変わる？",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://www.isee.nagoya-u.ac.jp/50naze/meteorology/4.html",
+        "supports": "水蒸気を含む空気の温度が上がると相対湿度は低くなる。",
+        "quote": "温度が上がると相対湿度は低くなります。"
+      },
+      {
+        "title": "4. 気温の変化によって相対湿度は変わる？",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://www.isee.nagoya-u.ac.jp/50naze/meteorology/4.html",
+        "supports": "水蒸気を含んだ空気は温度が下がると相対湿度が高くなり、上がると低くなる。",
+        "quote": "水蒸気を含んだ空気の温度が下がると相対湿度が高くなり、温度が上がると相対湿度は低くなります。"
+      },
+      {
+        "title": "気温、湿度",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html",
+        "supports": "湿度は水蒸気量と飽和水蒸気量の比を百分率で表す。",
+        "quote": "相対湿度は水蒸気量とそのときの気温における飽和水蒸気量との比を百分率で表したもの。"
+      }
+    ]
+  },
+  {
+    "id": "sci-weather1-0020",
+    "unit": "sci-weather1",
+    "type": "choice",
+    "kind": "normal",
+    "q": "ある気温での飽和水蒸気量に対する、実際に空気中にふくまれる水蒸気量の割合を百分率で表したものを何というか。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "4. 気温の変化によって相対湿度は変わる？",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://www.isee.nagoya-u.ac.jp/50naze/meteorology/4.html",
+        "supports": "相対湿度は飽和水蒸気量に対する水蒸気量の割合である。",
+        "quote": "水飽和水蒸気量に対する実際に大気中に含まれる水蒸気量の割合を相対湿度と呼び"
+      },
+      {
+        "title": "露点",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://kotobank.jp/word/露点",
+        "supports": "露点は空気中の水蒸気が凝結して露になり始める温度。",
+        "quote": "空気 中の 水蒸気 が 凝結 して 露 になりはじめるときの 温度 。"
+      },
+      {
+        "title": "雲・大気現象・大気光象について",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/faq/faq13.html",
+        "supports": "雲量は全天を覆う雲の量である。",
+        "quote": "全天を覆う雲の量（雲量）"
+      },
+      {
+        "title": "湿度",
+        "edition": "確認日：2026-12-27",
+        "loc": "https://kotobank.jp/word/湿度-74175",
+        "supports": "水蒸気圧は空気中に含まれる水蒸気の分圧である。",
+        "quote": "空気中に含まれた水蒸気の分圧を水蒸気張力または水蒸気圧といい"
+      }
+    ],
+    "rev": 1,
+    "subject": "science",
+    "tags": [],
+    "choices": [
+      "露点",
+      "雲量",
+      "湿度",
+      "水蒸気圧"
+    ],
+    "why": "湿度は、その温度の飽和水蒸気量に対する実際の水蒸気量の割合で、相対湿度ともいう。",
+    "distractorNotes": [
+      "露点は空気中の水蒸気が凝結して露になり始める温度である。",
+      "雲量は全天を覆う雲の量である。",
+      "水蒸気圧は空気中に含まれる水蒸気の分圧である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-28"
+    }
+  }
+]
