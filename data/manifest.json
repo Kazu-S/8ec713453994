@@ -29,5 +29,8 @@
   "data/science/sci-blood.json",
   "data/science/sci-sense.json",
   "data/science/sci-press.json",
-  "data/science/sci-weather1.json"
+  "data/science/sci-weather1.json",
+  "data/social/his-west.json",
+  "data/social/his-kaikoku.json",
+  "data/social/his-ishin.json"
 ]
