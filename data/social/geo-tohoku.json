@@ -1,0 +1,1004 @@
+[
+  {
+    "id": "soc-geo-tohoku-0001",
+    "unit": "geo-tohoku",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "東北地方の中央部を南北に走り、青森県から福島県まで連なる山並みを何というか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "奥羽山脈",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/奥羽山脈-38540",
+        "supports": "東北地方中央部を南北に走る山脈は奥羽山脈である",
+        "quote": "東北地方 の中央部を南北に走る山脈。"
+      },
+      {
+        "title": "飛騨山脈",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/%E9%A3%9B%E9%A8%A8%E5%B1%B1%E8%84%88",
+        "supports": "飛騨山脈は新潟県や長野県などにまたがる山脈である。",
+        "quote": "新潟・ 長野 ・ 富山 ・岐阜4県にわたり 南北 に走る 山脈"
+      },
+      {
+        "title": "木曽山脈",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/%E6%9C%A8%E6%9B%BD%E5%B1%B1%E8%84%88",
+        "supports": "木曽山脈は長野県南西部に連なる山脈である。",
+        "quote": "長野県南西部、 木曽谷"
+      },
+      {
+        "title": "赤石山脈",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/%E8%B5%A4%E7%9F%B3%E5%B1%B1%E8%84%88",
+        "supports": "赤石山脈は山梨県や静岡県などにまたがる山脈である。",
+        "quote": "山梨・長野・静岡の3県にまたがり南北に走る山脈"
+      }
+    ],
+    "subject": "social",
+    "choices": [
+      "飛騨山脈",
+      "奥羽山脈",
+      "木曽山脈",
+      "赤石山脈"
+    ],
+    "why": "奥羽山脈は東北地方の中央部を南北に延びる。",
+    "distractorNotes": [
+      "飛騨山脈は新潟県や長野県などにまたがる山脈である。",
+      "木曽山脈は長野県南西部に連なる山脈である。",
+      "赤石山脈は山梨県や静岡県などにまたがる山脈である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-30"
+    }
+  },
+  {
+    "id": "soc-geo-tohoku-0002",
+    "unit": "geo-tohoku",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "夏に東北地方の太平洋側に吹く、冷たく湿った北東風を何というか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "山背",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/山背-649340",
+        "supports": "夏に北日本の太平洋側へ吹く冷湿な北東風をやませという",
+        "quote": "夏季 に 北日本 の太平洋側、特に 三陸 地方に吹く冷湿な 北東風"
+      },
+      {
+        "title": "空風",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/空風-467253",
+        "supports": "からっ風は冬に関東地方などへ吹く乾いた強風である。",
+        "quote": "冬に雨・雪などを伴わないで強く吹く乾いた 北風 。多く、 関東地方 に吹く 寒風 をいう。"
+      },
+      {
+        "title": "偏西風",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/偏西風-131242",
+        "supports": "偏西風は中緯度の上空などで西から東に吹く風である。",
+        "quote": "中緯度地方の 上空 を取り巻いて一年じゅう西から東に吹く風"
+      },
+      {
+        "title": "春一番",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/%E6%98%A5%E4%B8%80%E7%95%AA",
+        "supports": "春一番は立春ごろに初めて吹く強い南風である。",
+        "quote": "立春 の ころ 、その年に初めて吹く強い南風。"
+      },
+      {
+        "title": "やませ",
+        "edition": "仙台管区気象台",
+        "loc": "https://www.data.jma.go.jp/sendai/information/100th/articles/disaster_yamase.html",
+        "supports": "やませは東北地方に冷たく湿った空気を流入させ低温をもたらす。",
+        "quote": "東北地方にはやませによる冷たく湿った空気が流れ込んだほか、梅雨前線などの影響も加わって低温で雨が多く、日照時間の少ない状態となりました。"
+      }
+    ],
+    "subject": "social",
+    "choices": [
+      "からっ風",
+      "やませ",
+      "春一番",
+      "偏西風"
+    ],
+    "why": "やませは夏に太平洋側へ冷たく湿った空気を運び、気温が低くなる原因となる。",
+    "distractorNotes": [
+      "からっ風は冬に関東地方などへ吹く乾いた強風である。",
+      "春一番は立春ごろに初めて吹く強い南風である。",
+      "偏西風は中緯度の上空などで西から東に吹く風である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-30"
+    }
+  },
+  {
+    "id": "soc-geo-tohoku-0003",
+    "unit": "geo-tohoku",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "夏の低温や日照不足によって、稲などの農作物が十分に実らなくなる被害を何というか。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "冷害",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/冷害-151224",
+        "supports": "低温や日照不足で稲などの農作物が実らない被害を冷害という",
+        "quote": "低温 や日照不足のために、稲などの 農作物 が実らない 被害"
+      },
+      {
+        "title": "干害",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/%E5%B9%B2%E5%AE%B3",
+        "supports": "干害は雨が少ないために農作物などが受ける被害である。",
+        "quote": "ひでりのために生じる 農作物 などの 災害"
+      },
+      {
+        "title": "風害",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/%E9%A2%A8%E5%AE%B3",
+        "supports": "風害は強風や竜巻などによって生じる被害である。",
+        "quote": "強風 や   旋風  つむじかぜ   、 竜巻 などによる 被害"
+      },
+      {
+        "title": "雪害",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/%E9%9B%AA%E5%AE%B3",
+        "supports": "雪害は雪によって交通や農作物などが受ける被害である。",
+        "quote": "多量の 積雪 や なだれ によって、 交通 ・ 家屋 ・ 農作物 などが受ける 被害"
+      }
+    ],
+    "subject": "social",
+    "choices": [
+      "干害",
+      "風害",
+      "冷害",
+      "雪害"
+    ],
+    "why": "冷害は夏の低温や日照不足で農作物の生育が妨げられる被害である。",
+    "distractorNotes": [
+      "干害は雨が少ないために農作物などが受ける被害である。",
+      "風害は強風や竜巻などによって生じる被害である。",
+      "雪害は雪によって交通や農作物などが受ける被害である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-30"
+    }
+  },
+  {
+    "id": "soc-geo-tohoku-0004",
+    "unit": "geo-tohoku",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "三陸沖などで、性質の異なる海水が接するところの海面に現れ、好漁場になりやすい筋を何というか。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "潮目",
+        "edition": "百科事典マイペディア",
+        "loc": "https://kotobank.jp/word/潮目-72297",
+        "supports": "潮目は性質の異なる海水の接触面が海面に現れたものである。",
+        "quote": "接触面（潮境(しおざかい)）が海面に現れたもの。"
+      },
+      {
+        "title": "暖流",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/暖流-95537",
+        "supports": "暖流は周囲より温度の高い海流である。",
+        "quote": "まわりの海水より温度の高い 海流"
+      },
+      {
+        "title": "寒流",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/寒流",
+        "supports": "寒流は周囲より温度の低い海流である。",
+        "quote": "流域外の 海水 に比べて 温度 の低い 海流"
+      },
+      {
+        "title": "大陸棚",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/大陸棚-92256",
+        "supports": "大陸棚は大陸周辺の浅い海底である。",
+        "quote": "大陸 周辺にある、 深海 に向かう傾斜が大きくなる部分までの海底。"
+      },
+      {
+        "title": "潮目",
+        "edition": "百科事典マイペディア",
+        "loc": "https://kotobank.jp/word/潮目-72297",
+        "supports": "潮目は魚群が集まり有利な漁場となることが多い。",
+        "quote": "流れに乗って寒暖両系の魚群が密集しやすく，また 湧昇 (ゆうしょう)流が 栄養分 を運び上げて プランクトン を繁殖させるため，有利な漁場となることが多い。"
+      }
+    ],
+    "subject": "social",
+    "choices": [
+      "暖流",
+      "寒流",
+      "潮目",
+      "大陸棚"
+    ],
+    "why": "潮目は性質の異なる海水の接触面が海面に現れた筋で、魚が集まる好漁場になりやすい。",
+    "distractorNotes": [
+      "暖流は周囲より温度の高い海流である。",
+      "寒流は周囲より温度の低い海流である。",
+      "大陸棚は大陸周辺の浅い海底である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-30"
+    }
+  },
+  {
+    "id": "soc-geo-tohoku-0005",
+    "unit": "geo-tohoku",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "宮城県の中央部に広がり、太平洋に面する米作りの盛んな平地を何というか。",
+    "answer": 3,
+    "source": [
+      {
+        "title": "仙台平野",
+        "edition": "精選版 日本国語大辞典",
+        "loc": "https://kotobank.jp/word/仙台平野-88545",
+        "supports": "宮城県中央部の北上川と阿武隈川の下流域にあるのは仙台平野である",
+        "quote": "宮城 県中央部を占めて仙台湾に面する平野。 北上川 、 阿武隈川 の 下流 域にあり"
+      },
+      {
+        "title": "庄内平野",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/%E5%BA%84%E5%86%85%E5%B9%B3%E9%87%8E",
+        "supports": "庄内平野は山形県の日本海側に広がる平野である。",
+        "quote": "山形県北西部、 日本海 に面する 沖積平野"
+      },
+      {
+        "title": "津軽平野",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/%E6%B4%A5%E8%BB%BD%E5%B9%B3%E9%87%8E",
+        "supports": "津軽平野は青森県西部に広がる平野である。",
+        "quote": "青森県西部の 岩木川 流域の 平野"
+      },
+      {
+        "title": "秋田平野",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/%E7%A7%8B%E7%94%B0%E5%B9%B3%E9%87%8E",
+        "supports": "秋田平野は秋田県の雄物川下流に広がる平野である。",
+        "quote": "雄物川 の下流域で、 河口 に 秋田市 がある"
+      }
+    ],
+    "subject": "social",
+    "choices": [
+      "庄内平野",
+      "津軽平野",
+      "秋田平野",
+      "仙台平野"
+    ],
+    "why": "仙台平野は北上川と阿武隈川の下流域に広がる。",
+    "distractorNotes": [
+      "庄内平野は山形県の日本海側に広がる平野である。",
+      "津軽平野は青森県西部に広がる平野である。",
+      "秋田平野は秋田県の雄物川下流に広がる平野である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-30"
+    }
+  },
+  {
+    "id": "soc-geo-tohoku-0006",
+    "unit": "geo-tohoku",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "山形県北西部の日本海側に広がり、最上川が流れる米作りの盛んな平地を何というか。",
+    "answer": 0,
+    "source": [
+      {
+        "title": "庄内平野",
+        "edition": "精選版 日本国語大辞典",
+        "loc": "https://kotobank.jp/word/庄内平野-79649",
+        "supports": "庄内平野は最上川が流れる代表的な米作地帯である。",
+        "quote": "最上川の本支流が流れ、近世初期から水田化が進み、日本の代表的な米作地帯となる。"
+      },
+      {
+        "title": "津軽平野",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/%E6%B4%A5%E8%BB%BD%E5%B9%B3%E9%87%8E",
+        "supports": "津軽平野は青森県西部に広がる平野である。",
+        "quote": "青森県西部の 岩木川 流域の 平野"
+      },
+      {
+        "title": "秋田平野",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/%E7%A7%8B%E7%94%B0%E5%B9%B3%E9%87%8E",
+        "supports": "秋田平野は秋田県の雄物川下流に広がる平野である。",
+        "quote": "雄物川 の下流域で、 河口 に 秋田市 がある"
+      },
+      {
+        "title": "仙台平野",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/%E4%BB%99%E5%8F%B0%E5%B9%B3%E9%87%8E",
+        "supports": "仙台平野は宮城県の太平洋側に広がる平野である。",
+        "quote": "宮城県 の主要部を占め、 仙台湾 に面する 平野"
+      }
+    ],
+    "subject": "social",
+    "choices": [
+      "庄内平野",
+      "仙台平野",
+      "津軽平野",
+      "秋田平野"
+    ],
+    "why": "庄内平野は最上川が流れる日本海側の米作地帯である。",
+    "distractorNotes": [
+      "仙台平野は宮城県の太平洋側に広がる平野である。",
+      "津軽平野は青森県西部に広がる平野である。",
+      "秋田平野は秋田県の雄物川下流に広がる平野である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-30"
+    }
+  },
+  {
+    "id": "soc-geo-tohoku-0007",
+    "unit": "geo-tohoku",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "青森県などで栽培が盛んな果物で、「ふじ」「つがる」などの品種があるものは何か。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "りんご",
+        "edition": "東北農政局",
+        "loc": "https://www.maff.go.jp/tohoku/monosiritai/syokutaku/ringo.html",
+        "supports": "青森県などにりんごの産地が作られた。",
+        "quote": "りんごのさいばいに適した日本の北の地方のひんやりとして涼しい地域で積極的にさいばいされ始め、青森県や長野県、岩手県などの産地が作られました。"
+      },
+      {
+        "title": "ブドウ栽培品種",
+        "edition": "山梨県立図書館",
+        "loc": "https://www.lib.pref.yamanashi.jp/kosyu/kyozai/hinsyu/hinsyu.html",
+        "supports": "勝沼ではぶどうが栽培される。",
+        "quote": "日本のぶどう発祥地勝沼では現在３０品種以上ものぶどうが栽培されています。"
+      },
+      {
+        "title": "生産者インタビュー",
+        "edition": "農林水産省",
+        "loc": "https://www.maff.go.jp/j/pr/aff/1905_06/spe2_02.html",
+        "supports": "ももにはあかつきという品種がある。",
+        "quote": "福島の代表品種「あかつき」をはじめ、22品種のももを育てている"
+      },
+      {
+        "title": "日本なし「幸水」に代る施設栽培用品種の選択",
+        "edition": "農林水産省",
+        "loc": "https://agresearcher.maff.go.jp/seika/show/215440",
+        "supports": "なしには幸水という品種がある。",
+        "quote": "なしの施設栽培は、現在「幸水」の1品種で栽培されている"
+      },
+      {
+        "title": "りんご",
+        "edition": "東北農政局",
+        "loc": "https://www.maff.go.jp/tohoku/monosiritai/syokutaku/ringo.html",
+        "supports": "りんごの主な種類にふじとつがるがある。",
+        "quote": "りんごの主な種類と収穫量 \n \n \n \n   ふじ   \n   つがる"
+      }
+    ],
+    "subject": "social",
+    "choices": [
+      "もも",
+      "りんご",
+      "ぶどう",
+      "なし"
+    ],
+    "why": "りんごには「ふじ」や「つがる」などの品種がある。",
+    "distractorNotes": [
+      "ももには福島県で栽培される「あかつき」などの品種がある。",
+      "ぶどうは山梨県の勝沼でさまざまな品種が栽培される果物である。",
+      "なしには施設栽培される「幸水」などの品種がある。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-30"
+    }
+  },
+  {
+    "id": "soc-geo-tohoku-0008",
+    "unit": "geo-tohoku",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "山形県東根市が発祥の「佐藤錦」という品種がある果物は何か。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "第30号：東根さくらんぼ",
+        "edition": "農林水産省",
+        "loc": "https://www.maff.go.jp/j/shokusan/gi_act/register/0030/index.html",
+        "supports": "佐藤錦はさくらんぼの品種である。",
+        "quote": "さくらんぼの最高級品種「佐藤錦」発祥の地。"
+      },
+      {
+        "title": "ブドウ栽培品種",
+        "edition": "山梨県立図書館",
+        "loc": "https://www.lib.pref.yamanashi.jp/kosyu/kyozai/hinsyu/hinsyu.html",
+        "supports": "勝沼ではぶどうが栽培される。",
+        "quote": "日本のぶどう発祥地勝沼では現在３０品種以上ものぶどうが栽培されています。"
+      },
+      {
+        "title": "メロンの漬物（めろんのつけもの）",
+        "edition": "農林水産省",
+        "loc": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/meron_no_tukemono.html",
+        "supports": "茨城県の鉾田市などでは1963年にメロンが栽培された。",
+        "quote": "茨城県のメロン栽培は1963年に旭町（現・鉾田市）と八千代町でプリンスメロンが栽培された"
+      },
+      {
+        "title": "りんご",
+        "edition": "東北農政局",
+        "loc": "https://www.maff.go.jp/tohoku/monosiritai/syokutaku/ringo.html",
+        "supports": "青森県などにりんごの産地が作られた。",
+        "quote": "りんごのさいばいに適した日本の北の地方のひんやりとして涼しい地域で積極的にさいばいされ始め、青森県や長野県、岩手県などの産地が作られました。"
+      },
+      {
+        "title": "「東根さくらんぼ」の特性",
+        "edition": "東根市",
+        "loc": "https://www.city.higashine.yamagata.jp/section_list/section013/gi_higashine/642",
+        "supports": "佐藤錦は東根市発祥である。",
+        "quote": "佐藤錦は、東根市を発祥の地とし、昭和３年に命名され、世に出されました。"
+      }
+    ],
+    "subject": "social",
+    "choices": [
+      "ぶどう",
+      "メロン",
+      "さくらんぼ",
+      "りんご"
+    ],
+    "why": "さくらんぼの品種「佐藤錦」は東根市で生まれた。",
+    "distractorNotes": [
+      "ぶどうは山梨県の勝沼でさまざまな品種が栽培される果物である。",
+      "メロンは茨城県の鉾田市などで栽培される果物である。",
+      "りんごは青森県や長野県などで栽培される果物である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-30"
+    }
+  },
+  {
+    "id": "soc-geo-tohoku-0009",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "ごはんとして食べる米のうち、品種や産地の名をつけて売り出されるものを何というか。",
+    "answer": 3,
+    "source": [
+      {
+        "title": "銘柄米",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/%E9%8A%98%E6%9F%84%E7%B1%B3-642893",
+        "supports": "銘柄米は特定の品種や産地を指定し商品化した米である。",
+        "quote": "特定 の 品種 や 産地 を指定して 商品化 した米。"
+      },
+      {
+        "title": "最近の米の品種動向",
+        "edition": "確認日：2026-12-30",
+        "loc": "https://www.maff.go.jp/j/syouan/keikaku/soukatu/okome_summary/01/type01.html",
+        "supports": "あきたこまちとひとめぼれは米の銘柄である",
+        "quote": "「あきたこまち」「ひとめぼれ」「ヒノヒカリ」の4大銘柄"
+      },
+      {
+        "title": "備蓄米制度（びちくまいせいど）について教えてください。",
+        "edition": "農林水産省",
+        "loc": "https://www.maff.go.jp/j/heya/kodomo_sodan/0012/07.html",
+        "supports": "供給不足に備え米を備蓄する。",
+        "quote": "供給が不足する事態に備え、  100 万トン程度"
+      },
+      {
+        "title": "米を取引する際に守るべき法律",
+        "edition": "農林水産省",
+        "loc": "https://www.maff.go.jp/j/syouan/keikaku/beikoku/shinki.html",
+        "supports": "加工用米と飼料用米は用途が限定される。",
+        "quote": "加工用米や新規需要米等（飼料用米、米粉用米等））は、主食用等への用途外使用が禁止。"
+      },
+      {
+        "title": "飼料用米の利用に関するQ&A",
+        "edition": "農林水産省",
+        "loc": "https://www.maff.go.jp/j/chikusan/sinko/jukyu/img/siryoyomai.html",
+        "supports": "飼料用米は家畜の飼料として利用される。",
+        "quote": "飼料用米を使用する畜産農家"
+      },
+      {
+        "title": "用語解説",
+        "edition": "農林水産省 東北農政局",
+        "loc": "https://www.maff.go.jp/tohoku/seisan/komeseisaku/yougo.html",
+        "supports": "加工用米は米菓などの原料に使う米である。",
+        "quote": "加工用米とは、お酒、加工米飯、みそ、米菓等、以下の用途に供給することを目的として生産される米穀。"
+      }
+    ],
+    "unit": "geo-tohoku",
+    "subject": "social",
+    "choices": [
+      "備蓄米",
+      "加工用米",
+      "飼料用米",
+      "銘柄米"
+    ],
+    "why": "銘柄米は品種や産地の名で区別されて売られる米である。",
+    "distractorNotes": [
+      "備蓄米は米の供給不足などに備えて保管する米である。",
+      "加工用米は米の加工品などの原料に使う米である。",
+      "飼料用米は家畜の飼料に使う米である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-30"
+    }
+  },
+  {
+    "id": "soc-geo-tohoku-0010",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "岩手県の盛岡市や奥州市で作られ、鉄瓶などで知られる伝統的工芸品は何か。",
+    "answer": 3,
+    "source": [
+      {
+        "title": "南部鉄器（いわてお国自慢）",
+        "edition": "確認日：2026-12-30",
+        "loc": "https://www.pref.iwate.jp/kensei/profile/1000655/1021500.html",
+        "supports": "岩手県の盛岡市と奥州市が産地である",
+        "quote": "南部鉄器の産地は盛岡市と奥州市。"
+      },
+      {
+        "title": "高岡銅器",
+        "edition": "事典 日本の地域ブランド・名産品",
+        "loc": "https://kotobank.jp/word/%E9%AB%98%E5%B2%A1%E9%8A%85%E5%99%A8",
+        "supports": "高岡銅器は富山県高岡市の銅製の工芸品である。",
+        "quote": "富山県高岡地域で 銅合金 により製造された"
+      },
+      {
+        "title": "燕鎚起銅器",
+        "edition": "事典 日本の地域ブランド・名産品",
+        "loc": "https://kotobank.jp/word/%E7%87%95%E9%8E%9A%E8%B5%B7%E9%8A%85%E5%99%A8",
+        "supports": "燕鎚起銅器は新潟県燕市で製作される。",
+        "quote": "北陸甲信越地方、新潟県の地域ブランド。  燕市 で製作されている"
+      },
+      {
+        "title": "山形鋳物",
+        "edition": "事典 日本の地域ブランド・名産品",
+        "loc": "https://kotobank.jp/word/%E5%B1%B1%E5%BD%A2%E9%8B%B3%E7%89%A9",
+        "supports": "山形鋳物は山形県山形市で作られる鋳物である。",
+        "quote": "東北地方、 山形 県の地域ブランド。 山形市で製作されている"
+      },
+      {
+        "title": "燕鎚起銅器",
+        "edition": "事典 日本の地域ブランド・名産品",
+        "loc": "https://kotobank.jp/word/%E7%87%95%E9%8E%9A%E8%B5%B7%E9%8A%85%E5%99%A8",
+        "supports": "燕鎚起銅器には銅を打ち起こす技術が用いられる。",
+        "quote": "鎚起 とは鎚で打ち起こすという意味で、銅の伸展性を利用して 継ぎ目 の無い器物をつくる鍛金技術である"
+      },
+      {
+        "title": "いわて県南エリアの伝統工芸",
+        "edition": "岩手県",
+        "loc": "https://www.pref.iwate.jp/kennan/keiei/1013394/index.html",
+        "supports": "南部鉄器は伝統的工芸品に指定されている。",
+        "quote": "南部鉄器（水沢鋳物）、岩谷堂箪笥、秀衡塗の3つが伝統的工芸品に指定されています。"
+      }
+    ],
+    "unit": "geo-tohoku",
+    "subject": "social",
+    "choices": [
+      "高岡銅器",
+      "燕鎚起銅器",
+      "山形鋳物",
+      "南部鉄器"
+    ],
+    "why": "南部鉄器は盛岡市と奥州市で作られ、鉄瓶が知られる。",
+    "distractorNotes": [
+      "高岡銅器は富山県高岡市の銅製の工芸品である。",
+      "燕鎚起銅器は新潟県燕市で銅板を打ち起こして作る工芸品である。",
+      "山形鋳物は山形県山形市で作られる鋳物である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-30"
+    }
+  },
+  {
+    "id": "soc-geo-tohoku-0011",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "東北地方の夏祭りで、歴史上の人物などをかたどった大型の人形灯籠が登場し、「ラッセラー」の掛け声で知られるものは何か。",
+    "answer": 0,
+    "source": [
+      {
+        "title": "青森のねぶた",
+        "edition": "確認日：2026-12-30",
+        "loc": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/minzoku_mukei_02.html",
+        "supports": "青森のねぶたでは人形をかたどった灯籠を作る。",
+        "quote": "人形を型どった灯籠を造り、中に灯をともす。"
+      },
+      {
+        "title": "祭り",
+        "edition": "確認日：2026-12-30",
+        "loc": "https://www.pref.aomori.lg.jp/kids/09_festival.html",
+        "supports": "青森ねぶた祭の名前を示す",
+        "quote": "青森ねぶた祭は、七夕祭りの灯籠"
+      },
+      {
+        "title": "青森のねぶた",
+        "edition": "確認日：2026-12-30",
+        "loc": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/minzoku_mukei_02.html",
+        "supports": "祭りにはラッセラーの掛け声がある",
+        "quote": "流すとき唱える歌詞（ラッセラー）"
+      },
+      {
+        "title": "仙台七夕まつり・関連イベント",
+        "edition": "仙台市",
+        "loc": "https://www.city.sendai.jp/kankokikaku/sendaitanabata_kanrenivent.html",
+        "supports": "仙台七夕まつりでは笹飾りが飾られる。",
+        "quote": "市内中心部商店街を豪華絢爛な笹飾りが彩る"
+      },
+      {
+        "title": "花笠まつり",
+        "edition": "山形県",
+        "loc": "https://www.pref.yamagata.jp/020026/kensei/shoukai/yamagatamonogatari/matsuri/hanagasa.html",
+        "supports": "山形市の祭りである。",
+        "quote": "山形市で毎年8月5日から7日までの3日間行われる「山形花笠まつり」"
+      },
+      {
+        "title": "花笠まつり",
+        "edition": "山形県",
+        "loc": "https://www.pref.yamagata.jp/020026/kensei/shoukai/yamagatamonogatari/matsuri/hanagasa.html",
+        "supports": "花笠を手に踊る。",
+        "quote": "花笠を手に舞い"
+      },
+      {
+        "title": "「八戸三社大祭の山車行事」ユネスコ無形文化遺産登録",
+        "edition": "八戸市",
+        "loc": "https://www.city.hachinohe.aomori.jp/soshikikarasagasu/shakaikyoikuka/bunka/2/3016.html",
+        "supports": "八戸三社大祭は八戸市で山車が巡行する。",
+        "quote": "三社の神幸行列に従い、27台の風流系の山車が行列を組んで市内を巡行します"
+      }
+    ],
+    "unit": "geo-tohoku",
+    "subject": "social",
+    "choices": [
+      "青森ねぶた祭",
+      "八戸三社大祭",
+      "仙台七夕まつり",
+      "山形花笠まつり"
+    ],
+    "why": "青森ねぶた祭では人形灯籠が運行し、ラッセラーの掛け声が響く。",
+    "distractorNotes": [
+      "八戸三社大祭は八戸市で山車が巡行する祭りである。",
+      "仙台七夕まつりは仙台市で七夕飾りを飾る祭りである。",
+      "山形花笠まつりは山形市で花笠を持って踊る祭りである。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-30"
+    }
+  },
+  {
+    "id": "soc-geo-tohoku-0012",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "東北地方の夏祭りで、米俵に見立てた提灯を多数つけた長い竹を、額や腰などにのせて技を見せる祭りを何というか。",
+    "answer": 0,
+    "source": [
+      {
+        "title": "秋田竿燈まつり（秋田市/8月3日～6日）",
+        "edition": "確認日：2026-12-30",
+        "loc": "https://www.maff.go.jp/tohoku/nouson/kokuei/nisiouu/syoukai_gyouzi02.html",
+        "supports": "提灯をつけた竿を額や腰などにのせる祭りである",
+        "quote": "これ を額や肩、腰に乗せて妙技を披露する様は迫 力満点です。"
+      },
+      {
+        "title": "秋田竿燈まつり（秋田市/8月3日～6日）",
+        "edition": "確認日：2026-12-30",
+        "loc": "https://www.maff.go.jp/tohoku/nouson/kokuei/nisiouu/syoukai_gyouzi02.html",
+        "supports": "米俵を模った提灯をつけた竿を操る祭りである",
+        "quote": "米俵を模った提灯と、先端に厄払いの御幣を 付けて稲穂に見立てた竿を男達が操る秋田竿 燈まつり。"
+      },
+      {
+        "title": "ねぶた（山車燈籠）",
+        "edition": "国土交通省",
+        "loc": "https://www.mlit.go.jp/tagengo-db/R1-01046.html",
+        "supports": "青森ねぶた祭は青森県で行われ、ねぶたが登場する。",
+        "quote": "青森県には、弘前市の有名な祭りを含め複数のねぶた祭がありますが、青森ねぶた祭が名を知られるゆえんは、ねぶたが絵ではなく、実在の人物を題材にしている点です。"
+      },
+      {
+        "title": "仙台七夕まつり",
+        "edition": "国土交通省",
+        "loc": "https://www.mlit.go.jp/tagengo-db/R3-00002.html",
+        "supports": "仙台七夕まつりには短冊などの飾りがある。",
+        "quote": "仙台七夕まつりの飾りつけの意匠には短冊だけではなく、折り紙の鶴・着物・財布、また漁網や編み籠を思わせる複雑な吹き流しなどがあります。"
+      },
+      {
+        "title": "山形花笠まつり（山形市/8月5日～7日）",
+        "edition": "農林水産省",
+        "loc": "https://www.maff.go.jp/tohoku/nouson/kokuei/nisiouu/syoukai_gyouzi09.html",
+        "supports": "山形花笠まつりでは踊り手が山形市内を練り歩く。",
+        "quote": "踊り手が\"ヤッショ、マカ ショ！\"の掛け声とともに山形市内の目抜き 通りを練り歩く。"
+      },
+      {
+        "title": "秋田の竿灯",
+        "edition": "文化庁",
+        "loc": "https://kunishitei.bunka.go.jp/heritage/detail/302/18",
+        "supports": "秋田の竿灯は長い竹竿に多数の提灯を吊す。",
+        "quote": "長い竹竿に9本の横竹を結び、46個の提灯を吊したものを"
+      }
+    ],
+    "unit": "geo-tohoku",
+    "subject": "social",
+    "choices": [
+      "秋田竿燈まつり",
+      "青森ねぶた祭",
+      "仙台七夕まつり",
+      "山形花笠まつり"
+    ],
+    "why": "秋田竿燈まつりでは、米俵に見立てた提灯をつけた竿を額や腰にのせて技を披露する。",
+    "distractorNotes": [
+      "青森ねぶた祭は青森県で巨大なねぶたが登場する祭りである。",
+      "仙台七夕まつりは仙台市で七夕飾りを飾る祭りである。",
+      "山形花笠まつりは山形市内を踊り手が練り歩く祭りである。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-30"
+    }
+  },
+  {
+    "id": "soc-geo-tohoku-0013",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "東北地方の中心都市で、宮城県にある政令指定都市は何か。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "仙台市ってどんなところ？",
+        "edition": "確認日：2026-12-30",
+        "loc": "https://www.city.sendai.jp/invest/profile/city.html",
+        "supports": "仙台市は宮城県にあり、東北地方の中心都市である。",
+        "quote": "仙台市は宮城県のほぼ中央に位置し、伊達政宗公の時代から、東北地方の中心都市として発展してきています。"
+      },
+      {
+        "title": "盛岡",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/%E7%9B%9B%E5%B2%A1",
+        "supports": "盛岡市は岩手県の県庁所在地である。",
+        "quote": "岩手県 中部の市。 県庁所在地"
+      },
+      {
+        "title": "福島",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/%E7%A6%8F%E5%B3%B6",
+        "supports": "福島市は福島県の県庁所在地である。",
+        "quote": "福島県北部の市。 県庁所在地"
+      },
+      {
+        "title": "山形",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/%E5%B1%B1%E5%BD%A2",
+        "supports": "山形市は山形県の県庁所在地である。",
+        "quote": "山形県中東部の市。 県庁所在地"
+      },
+      {
+        "title": "仙台市ってどんなところ？",
+        "edition": "仙台市",
+        "loc": "https://www.city.sendai.jp/invest/profile/city.html",
+        "supports": "仙台市は政令指定都市である。",
+        "quote": "東北地方で唯一の政令指定都市である仙台市"
+      }
+    ],
+    "unit": "geo-tohoku",
+    "subject": "social",
+    "choices": [
+      "盛岡市",
+      "仙台市",
+      "福島市",
+      "山形市"
+    ],
+    "why": "仙台市は宮城県にあり、東北地方の中心都市として発展した。",
+    "distractorNotes": [
+      "盛岡市は岩手県の県庁所在地である。",
+      "福島市は福島県の県庁所在地である。",
+      "山形市は山形県の県庁所在地である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-30"
+    }
+  },
+  {
+    "id": "soc-geo-tohoku-0014",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "2011年3月11日の大地震と、それに伴う津波などによって生じた災害を何というか。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "5－3　東日本大震災を契機とした被災者支援体制の充実等",
+        "edition": "確認日：2026-12-30",
+        "loc": "https://www.bousai.go.jp/kaigirep/hakusho/r05/honbun/t1_1s_05_03.html",
+        "supports": "2011年3月11日に東日本大震災が発生した。",
+        "quote": "平成23年（2011年）３月11日、東日本大震災が発生した。"
+      },
+      {
+        "title": "災害対応資料集",
+        "edition": "内閣府",
+        "loc": "https://www.bousai.go.jp/kaigirep/houkokusho/hukkousesaku/saigaitaiou/output_html_1/case199501.html",
+        "supports": "阪神・淡路大震災は1995年に発生した。",
+        "quote": "阪神・淡路大震災は、平成７年１月17日"
+      },
+      {
+        "title": "新潟県中越地震",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/%E6%96%B0%E6%BD%9F%E7%9C%8C%E4%B8%AD%E8%B6%8A%E5%9C%B0%E9%9C%87",
+        "supports": "新潟県中越地震は2004年に新潟県中越地方で発生した地震である。",
+        "quote": "平成16年（2004） 10月23日 、 新潟県 中越地方で発生した"
+      },
+      {
+        "title": "熊本地震",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/%E7%86%8A%E6%9C%AC%E5%9C%B0%E9%9C%87",
+        "supports": "熊本地震は2016年に熊本県などで被害をもたらした地震である。",
+        "quote": "平成28年（2016）4月14日以降、熊本県から大分県にかけて発生した"
+      },
+      {
+        "title": "東日本大震災",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/%E6%9D%B1%E6%97%A5%E6%9C%AC%E5%A4%A7%E9%9C%87%E7%81%BD",
+        "supports": "東北地方の沿岸部で津波が発生した。",
+        "quote": "東北地方 の沿岸部では最高潮位9.3メートル"
+      },
+      {
+        "title": "5－3　東日本大震災を契機とした被災者支援体制の充実等",
+        "edition": "確認日：2026-12-30",
+        "loc": "https://www.bousai.go.jp/kaigirep/hakusho/r05/honbun/t1_1s_05_03.html",
+        "supports": "東日本大震災は三陸沖を震源とする地震により起きた。",
+        "quote": "同震災は、三陸沖を震源とするモーメントマグニチュード9.0の海溝型地震（東北地方太平洋沖地震）によってもたらされた。"
+      },
+      {
+        "title": "平成７年（1995年）兵庫県南部地震の概要",
+        "edition": "気象庁",
+        "loc": "https://www.data.jma.go.jp/eqev/data/1995_01_17_hyogonanbu/gaiyo.html",
+        "supports": "兵庫県南部地震による災害を阪神・淡路大震災と呼ぶ。",
+        "quote": "この地震によって生じた災害を「阪神・淡路大震災」と呼称することを閣議口頭了解しました。"
+      }
+    ],
+    "unit": "geo-tohoku",
+    "subject": "social",
+    "choices": [
+      "阪神・淡路大震災",
+      "新潟県中越地震",
+      "東日本大震災",
+      "熊本地震"
+    ],
+    "why": "東日本大震災は2011年3月11日に発生し、沿岸部にも大きな被害をもたらした。",
+    "distractorNotes": [
+      "阪神・淡路大震災は1995年に兵庫県南部地震によって発生した災害である。",
+      "新潟県中越地震は2004年に新潟県中越地方で発生した地震である。",
+      "熊本地震は2016年に熊本県などで被害をもたらした地震である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-30"
+    }
+  },
+  {
+    "id": "soc-geo-tohoku-0015",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "インターチェンジを通って出入りし、信号がほとんどない自動車専用の道で長い距離を移動できる。この道を何というか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "高速道路ナンバリング一覧",
+        "edition": "確認日：2026-12-30",
+        "loc": "https://www.mlit.go.jp/road/sign/numbering/list/index.html",
+        "supports": "東北自動車道や秋田自動車道は高速道路の一覧に含まれる",
+        "quote": "釜石自動車道、東北自動車道（花巻～北上）、秋田自動車道（北上～河辺）"
+      },
+      {
+        "title": "”みち”に関する用語辞典",
+        "edition": "国土交通省",
+        "loc": "https://www.ktr.mlit.go.jp/syuto/syuto_yougo001.html",
+        "supports": "市民の日常生活に使用する道路",
+        "quote": "市民の日常生活に使用する道路"
+      },
+      {
+        "title": "”みち”に関する用語辞典",
+        "edition": "国土交通省",
+        "loc": "https://www.ktr.mlit.go.jp/syuto/syuto_yougo001.html",
+        "supports": "幹線道路に隣接して平行に設けられる道路",
+        "quote": "幹線道路に隣接して平行に設けられる道路"
+      },
+      {
+        "title": "農道",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/農道",
+        "supports": "農道は農作業のために農家と耕作地の間などに設けられた道である。",
+        "quote": "農作業 のために 農家 と 耕作地 の間などに設けた道"
+      },
+      {
+        "title": "道路についての定義・用語",
+        "edition": "国土交通省",
+        "loc": "https://www.mlit.go.jp/road/soudan/soudan_01b_05.html",
+        "supports": "一般道路との出入を目的とし",
+        "quote": "一般道路との出入を目的とし"
+      },
+      {
+        "title": "道路博士になろう！",
+        "edition": "川越市",
+        "loc": "https://www.city.kawagoe.saitama.jp/1014520/d0000/1014712/d1004.html",
+        "supports": "高速道路は自動車だけが走れる道路である。",
+        "quote": "高速道路は、自動車だけが走れる道路です。"
+      },
+      {
+        "title": "道路博士になろう！",
+        "edition": "川越市",
+        "loc": "https://www.city.kawagoe.saitama.jp/1014520/d0000/1014712/d1004.html",
+        "supports": "高速道路には信号がほとんどない。",
+        "quote": "信号はほとんどありません。"
+      },
+      {
+        "title": "道路の役割",
+        "edition": "国土交通省 山形河川国道事務所",
+        "loc": "https://www.thr.mlit.go.jp/yamagata/learning/junior/gakusyu/road/role.html",
+        "supports": "高速道路は遠くへ移動するための道路である。",
+        "quote": "高速道路のように遠くに急いで行くことが目的の道路"
+      }
+    ],
+    "unit": "geo-tohoku",
+    "subject": "social",
+    "choices": [
+      "生活道路",
+      "高速道路",
+      "側道",
+      "農道"
+    ],
+    "why": "高速道路はインターチェンジを通じて出入りし、車の長距離移動を支える。",
+    "distractorNotes": [
+      "生活道路は住民の日常生活に使う身近な道路である。",
+      "側道は幹線道路に並行して設ける道路である。",
+      "農道は農作業のために農家と耕作地の間などに設けられた道である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-30"
+    }
+  }
+]

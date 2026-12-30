@@ -32,5 +32,7 @@
   "data/science/sci-weather1.json",
   "data/social/his-west.json",
   "data/social/his-kaikoku.json",
-  "data/social/his-ishin.json"
+  "data/social/his-ishin.json",
+  "data/social/geo-tohoku.json",
+  "data/social/geo-hokkaido.json"
 ]

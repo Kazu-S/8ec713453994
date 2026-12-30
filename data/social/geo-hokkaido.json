@@ -1,0 +1,920 @@
+[
+  {
+    "id": "soc-geo-hokkaido-0001",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "北海道中西部に広がり、道庁所在地や江別市が位置する地形を何というか。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "石狩平野",
+        "edition": "ブリタニカ国際大百科事典 小項目事典",
+        "loc": "https://kotobank.jp/word/石狩平野-30488",
+        "supports": "札幌市と江別市は石狩平野に位置する。",
+        "quote": "100万都市札幌市のほか，江別市，岩見沢市，美唄市，砂川市など中小都市も十余を数える。"
+      },
+      {
+        "title": "十勝平野",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/%E5%8D%81%E5%8B%9D%E5%B9%B3%E9%87%8E",
+        "supports": "十勝平野は北海道南東部に広がる平野である。",
+        "quote": "北海道 南東部、 十勝川  流域 に広がる 平野"
+      },
+      {
+        "title": "釧路平野",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/%E9%87%A7%E8%B7%AF%E5%B9%B3%E9%87%8E",
+        "supports": "釧路平野は北海道東部の釧路川下流に広がる。",
+        "quote": "北海道東部の 平野 。 釧路川  下流 地帯に広がり"
+      },
+      {
+        "title": "根釧台地",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/%E6%A0%B9%E9%87%A7%E5%8F%B0%E5%9C%B0",
+        "supports": "根釧台地は北海道東部に広がる台地である。",
+        "quote": "北海道 東部、 釧路 から東の広大な 台地"
+      },
+      {
+        "title": "所在地／庁舎のご案内",
+        "edition": "北海道",
+        "loc": "https://www.pref.hokkaido.lg.jp/chosha/",
+        "supports": "北海道庁は札幌市にある。",
+        "quote": "北海道庁    所在地 〒060-8588 札幌市中央区北3条西6丁目"
+      }
+    ],
+    "unit": "geo-hokkaido",
+    "subject": "social",
+    "choices": [
+      "十勝平野",
+      "釧路平野",
+      "石狩平野",
+      "根釧台地"
+    ],
+    "why": "石狩平野には北海道の道庁所在地や江別市が位置する。",
+    "distractorNotes": [
+      "十勝平野は北海道南東部に広がる平野である。",
+      "釧路平野は北海道東部の釧路川下流に広がる平野である。",
+      "根釧台地は北海道東部に広がる台地である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-30"
+    }
+  },
+  {
+    "id": "soc-geo-hokkaido-0002",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "北海道南東部で、日高山脈の東に広がり、帯広市を中心とする地形を何というか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "十勝平野",
+        "edition": "日本大百科全書(ニッポニカ)",
+        "loc": "https://kotobank.jp/word/十勝平野-104557",
+        "supports": "十勝平野の中心に帯広市が位置する。",
+        "quote": "平野のほぼ中心に位置する帯広(おびひろ)市がこの地域の中核都市である。"
+      },
+      {
+        "title": "17年11月号 文字情報",
+        "edition": "農林水産省",
+        "loc": "https://www.maff.go.jp/j/pr/aff/1711/characterinformation.html",
+        "supports": "十勝平野は日高山脈の東に広がる。",
+        "quote": "日高山脈の東に広がる十勝平野"
+      },
+      {
+        "title": "石狩平野",
+        "edition": "日本歴史地名大系",
+        "loc": "https://kotobank.jp/word/%E7%9F%B3%E7%8B%A9%E5%B9%B3%E9%87%8E",
+        "supports": "石狩平野は石狩川の流域に広がる平野である。",
+        "quote": "北海道中央部南西寄りに位置し、石狩川下流域の広大な平原"
+      },
+      {
+        "title": "釧路平野",
+        "edition": "日本歴史地名大系",
+        "loc": "https://kotobank.jp/word/%E9%87%A7%E8%B7%AF%E5%B9%B3%E9%87%8E",
+        "supports": "釧路平野は釧路川と阿寒川に由来する沖積平野である。",
+        "quote": "釧路川と  阿寒  （  あかん  ）  川に由来する沖積平野。"
+      },
+      {
+        "title": "勇払平野",
+        "edition": "日本歴史地名大系",
+        "loc": "https://kotobank.jp/word/%E5%8B%87%E6%89%95%E5%B9%B3%E9%87%8E",
+        "supports": "勇払平野は苫小牧市などを含み太平洋に面する。",
+        "quote": "太平洋に面する平野。 苫小牧 市・  厚真"
+      }
+    ],
+    "unit": "geo-hokkaido",
+    "subject": "social",
+    "choices": [
+      "石狩平野",
+      "十勝平野",
+      "釧路平野",
+      "勇払平野"
+    ],
+    "why": "十勝平野は日高山脈の東にあり、帯広市が地域の中心となっている。",
+    "distractorNotes": [
+      "石狩平野は石狩川の流域に広がる平野である。",
+      "釧路平野は釧路川の下流に広がる平野である。",
+      "勇払平野は苫小牧市などを含み、太平洋に面する平野である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-30"
+    }
+  },
+  {
+    "id": "soc-geo-hokkaido-0003",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "北海道東部で、釧路川の東から根室海峡にかけて広がる高く平らな地形を何というか。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "根釧台地",
+        "edition": "日本大百科全書(ニッポニカ)",
+        "loc": "https://kotobank.jp/word/根釧台地-67362",
+        "supports": "根釧台地は釧路川の東から根室海峡に至る。",
+        "quote": "北海道東部、釧路(くしろ)川以東から根室(ねむろ)海峡に至る広大な台地。"
+      },
+      {
+        "title": "勇払平野",
+        "edition": "日本歴史地名大系",
+        "loc": "https://kotobank.jp/word/%E5%8B%87%E6%89%95%E5%B9%B3%E9%87%8E",
+        "supports": "柏原台地は北海道の勇払平野の北側にある台地である。",
+        "quote": "北側は  樽前  （  たるまえ  ）  山麓、  支笏  （  しこつ  ）   カルデラ火山 の軽石流台地や 降下軽石 からなる  柏原  （  かしわばら  ）  台地"
+      },
+      {
+        "title": "武蔵野台地",
+        "edition": "日本歴史地名大系",
+        "loc": "https://kotobank.jp/word/%E6%AD%A6%E8%94%B5%E9%87%8E%E5%8F%B0%E5%9C%B0-140408",
+        "supports": "武蔵野台地は東京都と埼玉県にまたがる。",
+        "quote": "東京都と埼玉県にまたがっている"
+      },
+      {
+        "title": "牧之原台地",
+        "edition": "ブリタニカ国際大百科事典 小項目事典",
+        "loc": "https://kotobank.jp/word/%E7%89%A7%E4%B9%8B%E5%8E%9F%E5%8F%B0%E5%9C%B0",
+        "supports": "牧之原台地は静岡県南部にある。",
+        "quote": "静岡県 南部， 大井川 下流と 菊川 との間に位置する"
+      }
+    ],
+    "unit": "geo-hokkaido",
+    "subject": "social",
+    "choices": [
+      "柏原台地",
+      "武蔵野台地",
+      "根釧台地",
+      "牧之原台地"
+    ],
+    "why": "根釧台地は釧路川以東から根室海峡まで広がる台地である。",
+    "distractorNotes": [
+      "柏原台地は北海道の勇払平野の北側にある台地である。",
+      "武蔵野台地は東京都と埼玉県にまたがる台地である。",
+      "牧之原台地は静岡県南部にある台地である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-30"
+    }
+  },
+  {
+    "id": "soc-geo-hokkaido-0004",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "北海道の低湿地などで、枯れた植物が十分に分解されずに積もった土が厚くおおう土地を何というか。",
+    "answer": 3,
+    "source": [
+      {
+        "title": "泥炭",
+        "edition": "最新地学事典",
+        "loc": "https://kotobank.jp/word/泥炭-100225",
+        "supports": "厚い泥炭層で覆われた土地を泥炭地と呼ぶ。",
+        "quote": "厚い泥炭層で被覆された土地を農学の分野では泥炭地と呼び"
+      },
+      {
+        "title": "泥炭",
+        "edition": "最新地学事典",
+        "loc": "https://kotobank.jp/word/泥炭-100225",
+        "supports": "泥炭は排水不良地に生育する植物の遺体が堆積した未分解の有機物である。",
+        "quote": "湖沼，河川の後背湿地など排水不良地に生育する草本・樹木類およびコケ類などの遺体が，還元状態で堆積した未分解の有機物質。"
+      },
+      {
+        "title": "砂丘",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/%E7%A0%82%E4%B8%98",
+        "supports": "砂丘は風の運んだ砂が堆積してできる。",
+        "quote": "風の運搬した砂が  堆積  たいせき  してできた小さな丘。"
+      },
+      {
+        "title": "干拓",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/%E5%B9%B2%E6%8B%93",
+        "supports": "干拓は堤防で仕切り内部の水を排除して陸地にする。",
+        "quote": "海岸・河口・湖沼などを堤防で仕切り、内部の水を排除して陸地にすること。"
+      },
+      {
+        "title": "埋立て",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/%E5%9F%8B%E7%AB%8B%E3%81%A6",
+        "supports": "埋立ては土砂などで陸地を造成することで、できた土地も指す。",
+        "quote": "海底 などに  浚渫  しゅんせつ   土砂 などを積み上げ、新しく 陸地 を造成すること。また、それによってできた 土地"
+      }
+    ],
+    "unit": "geo-hokkaido",
+    "subject": "social",
+    "choices": [
+      "砂丘地",
+      "干拓地",
+      "埋立地",
+      "泥炭地"
+    ],
+    "why": "泥炭地は、植物の遺体が十分に分解されず堆積した泥炭の層に厚くおおわれた土地である。",
+    "distractorNotes": [
+      "砂丘地は風で運ばれた砂が堆積してできた土地である。",
+      "干拓地は水面を堤防で囲み排水してできた土地である。",
+      "埋立地は水面を土砂などで埋めてできた土地である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-30"
+    }
+  },
+  {
+    "id": "soc-geo-hokkaido-0005",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "農地の土質を改良するため、別の場所から性質の異なる土を運び入れることを何というか。",
+    "answer": 0,
+    "source": [
+      {
+        "title": "客土",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/客土-43741",
+        "supports": "客土は農地に他から性質の異なる土を運び混ぜる土壌改良である。",
+        "quote": "耕地 の 土壌改良 のため、他から 性質 の異なる土を運んで混入すること。"
+      },
+      {
+        "title": "盛土",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/%E7%9B%9B%E5%9C%9F",
+        "supports": "盛土は土を盛り上げて地面を高くする工事である。",
+        "quote": "土を盛って 地面 を高くすること"
+      },
+      {
+        "title": "切土",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/%E5%88%87%E5%9C%9F",
+        "supports": "切土は地山を切り取る工事である。",
+        "quote": "斜面 や 土地 の高い 部分 を削り取って"
+      },
+      {
+        "title": "耕起",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/%E8%80%95%E8%B5%B7",
+        "supports": "耕起は土を掘り起こして反転・攪拌する作業である。",
+        "quote": "作土 を掘り起し、 土壌 を 反転 ・攪拌すること。"
+      }
+    ],
+    "unit": "geo-hokkaido",
+    "subject": "social",
+    "choices": [
+      "客土",
+      "盛土",
+      "切土",
+      "耕起"
+    ],
+    "why": "客土は土質を改良するため、別の場所から性質の異なる土を運び入れる方法である。",
+    "distractorNotes": [
+      "盛土は土を盛り上げて地面を高くする工事である。",
+      "切土は地山を切り取る工事である。",
+      "耕起は土を耕して砕きほぐす作業である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-30"
+    }
+  },
+  {
+    "id": "soc-geo-hokkaido-0006",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "同じ畑で複数の種類の作物を、一定の順序で繰り返し栽培する方法を何というか。",
+    "answer": 3,
+    "source": [
+      {
+        "title": "輪作",
+        "edition": "改訂新版 世界大百科事典",
+        "loc": "https://kotobank.jp/word/輪作-150340",
+        "supports": "輪作は異なる作物を一定の順序で同じ場所に繰り返し栽培する方法である。",
+        "quote": "作物を一定の順序で組み合わせ，同じ場所で繰り返し循環して栽培すること。"
+      },
+      {
+        "title": "混作",
+        "edition": "改訂新版 世界大百科事典",
+        "loc": "https://kotobank.jp/word/%E6%B7%B7%E4%BD%9C-506090",
+        "supports": "混作は同じ畑で複数の作物を同時に栽培する方法である。",
+        "quote": "同じ畑に2種類以上の作物を同時期に栽植して"
+      },
+      {
+        "title": "間作",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/%E9%96%93%E4%BD%9C-48777",
+        "supports": "間作は畝や株の間に別の作物を栽培する。",
+        "quote": "畑の  畝  うね  と畝との間、または株と株との間に別の 作物 を栽培すること"
+      },
+      {
+        "title": "連作",
+        "edition": "精選版 日本国語大辞典",
+        "loc": "https://kotobank.jp/word/%E9%80%A3%E4%BD%9C",
+        "supports": "連作は同じ土地で同じ作物を連続して栽培する。",
+        "quote": "毎年、同じ土地に同じ作物を連続して栽培すること"
+      }
+    ],
+    "unit": "geo-hokkaido",
+    "subject": "social",
+    "choices": [
+      "混作",
+      "間作",
+      "連作",
+      "輪作"
+    ],
+    "why": "輪作では作物を順に組み合わせて、同じ土地で循環させながら栽培する。",
+    "distractorNotes": [
+      "混作は同じ畑で複数の作物を同時に栽培する方法である。",
+      "間作は主な作物の間に別の作物を栽培する方法である。",
+      "連作は同じ土地で同じ作物を続けて栽培する方法である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-30"
+    }
+  },
+  {
+    "id": "soc-geo-hokkaido-0007",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "北海道の東部などで盛んな、乳牛を育てて生乳を生産する農業を何というか。",
+    "answer": 0,
+    "source": [
+      {
+        "title": "酪農",
+        "edition": "百科事典マイペディア",
+        "loc": "https://kotobank.jp/word/酪農-147032",
+        "supports": "酪農は乳牛を飼育し牛乳などを生産する農業経営である。",
+        "quote": "乳牛を飼育して牛乳および乳製品の生産を行う農業経営。"
+      },
+      {
+        "title": "養豚",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/%E9%A4%8A%E8%B1%9A",
+        "supports": "養豚は豚を飼育する畜産である。",
+        "quote": "肉などを得るために、豚を飼育すること"
+      },
+      {
+        "title": "養鶏",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/%E9%A4%8A%E9%B6%8F",
+        "supports": "養鶏は鶏を飼育することである。",
+        "quote": "採卵用または肉用のために鶏を飼育すること"
+      },
+      {
+        "title": "養蚕",
+        "edition": "旺文社世界史事典 三訂版",
+        "loc": "https://kotobank.jp/word/%E9%A4%8A%E8%9A%95",
+        "supports": "養蚕は蚕を飼育して繭を作ることである。",
+        "quote": "蚕 (かいこ) を飼育して，絹糸の原料となるまゆをつくること"
+      },
+      {
+        "title": "18年6月号 文字情報",
+        "edition": "農林水産省",
+        "loc": "https://www.maff.go.jp/j/pr/aff/1806/characterinformation.html",
+        "supports": "道東の別海町では酪農が盛んである。",
+        "quote": "別海町は、根室半島と知床の中間に位置する道東にあり、東京23区の2倍以上も広い面積を有する町です。冷涼な気候と広大な土地、さらには摩周湖を源とする豊かな水を生かした酪農が盛んで"
+      }
+    ],
+    "unit": "geo-hokkaido",
+    "subject": "social",
+    "choices": [
+      "酪農",
+      "養豚",
+      "養鶏",
+      "養蚕"
+    ],
+    "why": "酪農は乳牛を飼育し、牛乳や乳製品を生産する農業経営である。",
+    "distractorNotes": [
+      "養豚は豚を飼育する畜産である。",
+      "養鶏は鶏を飼育する畜産である。",
+      "養蚕は蚕を飼育して繭を生産することである。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-30"
+    }
+  },
+  {
+    "id": "soc-geo-hokkaido-0008",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "北海道で栽培され、砂糖大根とも呼ばれる砂糖の原料となる作物は何か。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "8月上旬の“玉ねぎ”と“てんさい”",
+        "edition": "北海道農政事務所",
+        "loc": "https://www.maff.go.jp/hokkaido/kitami/photorepo/huukei/0807_tamanegi_tensai.html",
+        "supports": "てんさいは北海道で生産され砂糖の原料となる。",
+        "quote": "てんさいは北海道のみで生産されており、砂糖の原料となります。"
+      },
+      {
+        "title": "テンサイ",
+        "edition": "百科事典マイペディア",
+        "loc": "https://kotobank.jp/word/てんさい-2850807",
+        "supports": "テンサイはサトウダイコンとも呼ばれる。",
+        "quote": "サトウダイコンとも。地中海沿岸から中央アジア原産のアカザ科の二年草。"
+      },
+      {
+        "title": "違いを知って料理をおいしく！砂糖の種類と製造方法",
+        "edition": "農林水産省",
+        "loc": "https://www.maff.go.jp/j/pr/aff/2111/spe1_01.html",
+        "supports": "さとうきびは砂糖の原料になる作物である。",
+        "quote": "砂糖の原料は主に「さとうきび」と「てん菜」の2種類です"
+      },
+      {
+        "title": "ジャガイモ",
+        "edition": "ブリタニカ国際大百科事典 小項目事典",
+        "loc": "https://kotobank.jp/word/%E3%81%98%E3%82%83%E3%81%8C%E3%81%84%E3%82%82-3155450",
+        "supports": "ジャガイモは地下茎の先が肥大して塊茎になる。",
+        "quote": "地下に多数の 地下茎 を伸ばし，その先がしだいに肥大して 芋 （ 塊茎 ）となる"
+      },
+      {
+        "title": "サツマイモ",
+        "edition": "日本大百科全書(ニッポニカ)",
+        "loc": "https://kotobank.jp/word/%E3%81%95%E3%81%A4%E3%81%BE%E3%81%84%E3%82%82-3152980",
+        "supports": "かんしょは地下の根を食用にする作物である。",
+        "quote": "いも（塊根）を食用とする重要な畑作物の一つである"
+      }
+    ],
+    "unit": "geo-hokkaido",
+    "subject": "social",
+    "choices": [
+      "さとうきび",
+      "ばれいしょ",
+      "てんさい",
+      "かんしょ"
+    ],
+    "why": "てんさいは砂糖の原料となる作物で、サトウダイコンとも呼ばれる。",
+    "distractorNotes": [
+      "さとうきびは砂糖の原料になる作物である。",
+      "ばれいしょは地下の茎を食用にする作物である。",
+      "かんしょは地下の根を食用にする作物である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-30"
+    }
+  },
+  {
+    "id": "soc-geo-hokkaido-0009",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "北海道を中心に古くから暮らし、独自の言語や文化を受け継いできた先住民族を何というか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "アイヌ",
+        "edition": "国土交通省",
+        "loc": "https://www.mlit.go.jp/tagengo-db/R6-00256.html",
+        "supports": "北海道などに先住する民族はアイヌである。",
+        "quote": "アイヌは、先住民族で、その伝統的な居住地には日本列島の北海道と本州北部"
+      },
+      {
+        "title": "ウイルタ",
+        "edition": "精選版 日本国語大辞典",
+        "loc": "https://kotobank.jp/word/%E3%81%86%E3%81%84%E3%82%8B%E3%81%9F-3144059",
+        "supports": "ウィルタは樺太に居住してきた民族である。",
+        "quote": "サハリン（樺太）の北東部と南部に居住する少数民族"
+      },
+      {
+        "title": "ニブヒ",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/%E3%81%AB%E3%81%B6%E3%81%B2-3162389",
+        "supports": "ニブフはアムール川下流域から樺太にかけて居住する。",
+        "quote": "ロシア連邦 の 極東 、 アムール川 下流域から サハリン （  樺太  からふと  ）にかけて居住する 民族 。"
+      },
+      {
+        "title": "ウリチ",
+        "edition": "改訂新版 世界大百科事典",
+        "loc": "https://kotobank.jp/word/%E3%81%86%E3%82%8A%E3%81%A1-1148707",
+        "supports": "ウリチはアムール川下流域に居住する。",
+        "quote": "居住地はアムール川の下 流域 にあたり"
+      },
+      {
+        "title": "アイヌ文化について",
+        "edition": "国立アイヌ民族博物館",
+        "loc": "https://ainu-upopoy.go.jp/ainu-culture/",
+        "supports": "アイヌ語はかつて口頭で使われ、現在も表記される。",
+        "quote": "かつては口頭でのみ使われてきましたが、現在は、従来のカタカナにはない文字（ト゚、ㇰ、ㇷ゚、ㇵなど）も使いながら工夫して表記されています。"
+      }
+    ],
+    "unit": "geo-hokkaido",
+    "subject": "social",
+    "choices": [
+      "ウィルタ",
+      "アイヌ",
+      "ニブフ",
+      "ウリチ"
+    ],
+    "why": "アイヌは北海道などを伝統的な居住地とする先住民族である。",
+    "distractorNotes": [
+      "ウィルタは樺太に居住してきた民族である。",
+      "ニブフは樺太やアムール川下流域に居住してきた民族である。",
+      "ウリチはアムール川下流域に居住してきた民族である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-30"
+    }
+  },
+  {
+    "id": "soc-geo-hokkaido-0010",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "北海道庁の本庁舎が置かれている市はどこか。",
+    "answer": 3,
+    "source": [
+      {
+        "title": "所在地／庁舎のご案内",
+        "edition": "北海道",
+        "loc": "https://www.pref.hokkaido.lg.jp/chosha/index.html",
+        "supports": "北海道庁本庁の所在地は札幌市である。",
+        "quote": "札幌市中央区北3条西6丁目"
+      },
+      {
+        "title": "函館市",
+        "edition": "日本歴史地名大系",
+        "loc": "https://kotobank.jp/word/%E5%87%BD%E9%A4%A8%E5%B8%82",
+        "supports": "函館市は北海道南部の渡島半島にある都市である。",
+        "quote": "渡島半島の中央部南端東寄りに位置し"
+      },
+      {
+        "title": "旭川市",
+        "edition": "日本歴史地名大系",
+        "loc": "https://kotobank.jp/word/%E6%97%AD%E5%B7%9D%E5%B8%82",
+        "supports": "旭川市は北海道の上川地方にある都市である。",
+        "quote": "上川支庁管内の中央部西寄りに位置する"
+      },
+      {
+        "title": "釧路市",
+        "edition": "日本歴史地名大系",
+        "loc": "https://kotobank.jp/word/%E9%87%A7%E8%B7%AF%E5%B8%82",
+        "supports": "釧路市は釧路地方の南に位置し太平洋に面する。",
+        "quote": "釧路支庁 の南に位置し、南部は太平洋に臨む"
+      }
+    ],
+    "unit": "geo-hokkaido",
+    "subject": "social",
+    "choices": [
+      "函館市",
+      "旭川市",
+      "釧路市",
+      "札幌市"
+    ],
+    "why": "北海道庁の本庁舎は札幌市中央区に所在する。",
+    "distractorNotes": [
+      "函館市は北海道南部の渡島半島にある都市である。",
+      "旭川市は北海道の上川地方にある都市である。",
+      "釧路市は北海道東部の太平洋に面する都市である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-30"
+    }
+  },
+  {
+    "id": "soc-geo-hokkaido-0011",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "冬にオホーツク海の北部で海水が凍り、北海道沿岸まで南下してくる氷を何というか。",
+    "answer": 0,
+    "source": [
+      {
+        "title": "オホーツク海の海氷の平年値・極値",
+        "edition": "気象庁",
+        "loc": "https://www.data.jma.go.jp/kaiyou/db/seaice/okhotsk/okhotsk_normal.html",
+        "supports": "オホーツク海でできた流氷は北海道沿岸に到来する。",
+        "quote": "その後次第に南方に広がり、流氷となって南下し、1月中旬には北海道沿岸に到来します。"
+      },
+      {
+        "title": "氷山",
+        "edition": "最新 地学事典",
+        "loc": "https://kotobank.jp/word/%E6%B0%B7%E5%B1%B1",
+        "supports": "氷山は氷河などから分離して海に浮かぶ氷の塊である。",
+        "quote": "氷河の末端が海に入って分離し，海上を漂流するもの"
+      },
+      {
+        "title": "氷河",
+        "edition": "最新 地学事典",
+        "loc": "https://kotobank.jp/word/%E6%B0%B7%E6%B2%B3",
+        "supports": "氷河は地表で継続して流動する氷体である。",
+        "quote": "地球表面に存在し，継続して流動する氷体"
+      },
+      {
+        "title": "氷床",
+        "edition": "ブリタニカ国際大百科事典 小項目事典",
+        "loc": "https://kotobank.jp/word/%E6%B0%B7%E5%BA%8A",
+        "supports": "氷床は広い陸地を覆う氷河である。",
+        "quote": "基盤に起伏があっても広地域にわたって陸地全体をおおう 氷河"
+      }
+    ],
+    "unit": "geo-hokkaido",
+    "subject": "social",
+    "choices": [
+      "流氷",
+      "氷山",
+      "氷河",
+      "氷床"
+    ],
+    "why": "流氷はオホーツク海を南下し、冬に北海道沿岸に到来する。",
+    "distractorNotes": [
+      "氷山は氷河などから分離して海に浮かぶ氷の塊である。",
+      "氷河は地球表面で流動し続ける氷のかたまりである。",
+      "氷床は大陸などを広く覆う厚い氷の塊である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-30"
+    }
+  },
+  {
+    "id": "soc-geo-hokkaido-0012",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "夏に北海道東部の太平洋沿岸で多く発生し、日光をさえぎって気温が上がりにくくなる原因となるものは何か。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "北海道太平洋側の霧",
+        "edition": "気象庁",
+        "loc": "https://www.data.jma.go.jp/cpd/j_climate/hokkaido/column_fog.html",
+        "supports": "北海道東部の釧路では霧が多く観測される。",
+        "quote": "北海道太平洋側の東部に位置する釧路市は、年間の霧日数が96.9日"
+      },
+      {
+        "title": "釧路地方の夏",
+        "edition": "釧路地方気象台",
+        "loc": "https://www.data.jma.go.jp/kushiro/bosai/season/KushiroSummer.html",
+        "supports": "釧路地方は夏に海霧の日が多く気温が上がりにくい。",
+        "quote": "海霧の日が多くなり、\n\t\t気温は上がらず、夏らしさを感じられる日は少なくなります。"
+      },
+      {
+        "title": "流氷",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/流氷",
+        "supports": "流氷は海水が凍った氷塊が漂流するものである。",
+        "quote": "寒帯地方で氷結した 海水 が風や波のために砕かれて 氷塊 となり、凍っていない海へ漂流してくるもの。"
+      },
+      {
+        "title": "吹雪",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/吹雪",
+        "supports": "吹雪は雪が激しい風に吹かれ降る現象である。",
+        "quote": "雪が激しい風に吹かれて乱れ飛びながら降ること。"
+      },
+      {
+        "title": "黄砂",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/黄砂",
+        "supports": "黄砂は砂じんが風で運ばれ降下する現象である。",
+        "quote": "砂塵  さじん  が 強風 に舞い上げられて空を覆い、風に運ばれながら徐々に降下する 現象"
+      },
+      {
+        "title": "釧路地方の夏",
+        "edition": "釧路地方気象台",
+        "loc": "https://www.data.jma.go.jp/kushiro/bosai/season/KushiroSummer.html",
+        "supports": "釧路地方の夏は霧に覆われ日照時間が少なく涼しい。",
+        "quote": "霧に覆われることが多く、日照時間が少ないため、涼しく過ごせます。"
+      }
+    ],
+    "unit": "geo-hokkaido",
+    "subject": "social",
+    "choices": [
+      "流氷",
+      "吹雪",
+      "海霧",
+      "黄砂"
+    ],
+    "why": "海霧は夏の北海道東部の太平洋沿岸で多く発生し、日光をさえぎって気温が上がりにくくなる。",
+    "distractorNotes": [
+      "流氷は海を漂流する氷のかたまりである。",
+      "吹雪は雪が激しい風に吹かれて降る現象である。",
+      "黄砂は砂じんが風で運ばれ降下する現象である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-30"
+    }
+  },
+  {
+    "id": "soc-geo-hokkaido-0013",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "北海道にある半島のうち、一部と周辺の海が世界自然遺産に登録されたのはどこか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "世界遺産地域の紹介",
+        "edition": "環境省",
+        "loc": "https://www.env.go.jp/nature/isan/worldheritage/shiretoko/area/index.html",
+        "supports": "知床の世界遺産登録区域は半島の一部と周辺の海を含む。",
+        "quote": "世界遺産登録区域はこの知床半島の中央部から先端の知床岬にかけての陸地と、その周辺の海を含む"
+      },
+      {
+        "title": "積丹半島",
+        "edition": "日本歴史地名大系",
+        "loc": "https://kotobank.jp/word/%E7%A9%8D%E4%B8%B9%E5%8D%8A%E5%B3%B6",
+        "supports": "積丹半島は日本海に北西方向へ突出する。",
+        "quote": "日本海に北西方向に突き出す半島"
+      },
+      {
+        "title": "渡島半島",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/%E6%B8%A1%E5%B3%B6%E5%8D%8A%E5%B3%B6-40280",
+        "supports": "渡島半島は北海道南西部の半島である。",
+        "quote": "北海道南西部の半島。"
+      },
+      {
+        "title": "根室半島",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/%E6%A0%B9%E5%AE%A4%E5%8D%8A%E5%B3%B6",
+        "supports": "根室半島は北海道東端の半島である。",
+        "quote": "北海道  東端 の 半島 。"
+      }
+    ],
+    "unit": "geo-hokkaido",
+    "subject": "social",
+    "choices": [
+      "積丹",
+      "知床",
+      "渡島",
+      "根室"
+    ],
+    "why": "知床の世界自然遺産登録区域には半島の陸地と周辺の海が含まれる。",
+    "distractorNotes": [
+      "積丹は北海道西部の日本海に突出した半島である。",
+      "渡島は北海道南西部の半島である。",
+      "根室は北海道東端の半島である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-30"
+    }
+  },
+  {
+    "id": "soc-geo-hokkaido-0014",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "地域の自然や文化を守りながら、それらを体験して学ぶ観光を何というか。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "エコツーリズムのススメ。",
+        "edition": "環境省",
+        "loc": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/index.html",
+        "supports": "エコツーリズムは地域の自然環境や歴史・文化の保全に責任を持つ観光のありかたである。",
+        "quote": "地域の自然環境や歴史・文化の保全に責任を持つ観光のありかたです。"
+      },
+      {
+        "title": "スポーツツーリズムの推進",
+        "edition": "観光庁",
+        "loc": "https://www.mlit.go.jp/kankocho/seisaku_seido/inbound_balance/sports-tourism.html",
+        "supports": "スポーツへの参加や観戦を目的とした地域の訪問",
+        "quote": "スポーツへの参加や観戦を目的とした地域の訪問"
+      },
+      {
+        "title": "ISO、医療機器製造業者向けの規格をウェブで紹介(世界、スイス)",
+        "edition": "ジェトロ",
+        "loc": "https://www.jetro.go.jp/biznews/2020/07/fc3b777a901bc8fa.html",
+        "supports": "ヘルスツーリズムとは、健康回復・増進を目的とした観光",
+        "quote": "ヘルスツーリズムとは、健康回復・増進を目的とした観光"
+      },
+      {
+        "title": "人類の「負の遺産」を訪ね、悼み、祈る旅",
+        "edition": "立命館大学",
+        "loc": "https://www.ritsumei.ac.jp/research/radiant/article/?id=13",
+        "supports": "災害や戦争など死や苦しみと結びついた場所を旅する行為",
+        "quote": "災害や戦争など死や苦しみと結びついた場所を旅する行為"
+      }
+    ],
+    "unit": "geo-hokkaido",
+    "subject": "social",
+    "choices": [
+      "スポーツツーリズム",
+      "ヘルスツーリズム",
+      "エコツーリズム",
+      "ダークツーリズム"
+    ],
+    "why": "エコツーリズムは地域の自然や文化を体験して学び、それらの保全に責任を持つ観光である。",
+    "distractorNotes": [
+      "スポーツツーリズムはスポーツへの参加や観戦を目的とする観光である。",
+      "ヘルスツーリズムは健康の回復や増進を目的とする観光である。",
+      "ダークツーリズムは戦争や災害など悲しみの記憶に関わる場所を訪ねる旅である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-30"
+    }
+  },
+  {
+    "id": "soc-geo-hokkaido-0015",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "北太平洋の北部やオホーツク海などで、日本がかつて盛んに行った、サケ・マスなどをとる漁業を何というか。",
+    "answer": 3,
+    "source": [
+      {
+        "title": "北洋漁業",
+        "edition": "日本大百科全書(ニッポニカ)",
+        "loc": "https://kotobank.jp/word/%E5%8C%97%E6%B4%8B%E6%BC%81%E6%A5%AD-132789",
+        "supports": "北洋漁業は北太平洋北部やベーリング海、オホーツク海などで操業される漁業である。",
+        "quote": "おおむね北緯45度以北の太平洋、ベーリング海、オホーツク海等の北洋海域で操業される漁業の総称。"
+      },
+      {
+        "title": "北洋漁業",
+        "edition": "日本大百科全書(ニッポニカ)",
+        "loc": "https://kotobank.jp/word/%E5%8C%97%E6%B4%8B%E6%BC%81%E6%A5%AD-132789",
+        "supports": "北洋海域はサケ・マスなどの漁場である。",
+        "quote": "経済価値の高いサケ・マス、カニ、タラ、"
+      },
+      {
+        "title": "第96回国会　衆議院　農林水産委員会　第13号　昭和57年4月13日",
+        "edition": "国立国会図書館",
+        "loc": "https://kokkai.ndl.go.jp/simple/detail?minId=109605007X01319820413",
+        "supports": "1982年の国会発言で、以西底びき漁業は東シナ海と黄海で操業すると説明された。",
+        "quote": "以西底びき漁業は東シナ海並びに黄海で操業しているものでございまして、この以西漁業"
+      },
+      {
+        "title": "内水面漁業",
+        "edition": "改訂新版 世界大百科事典",
+        "loc": "https://kotobank.jp/word/%E5%86%85%E6%B0%B4%E9%9D%A2%E6%BC%81%E6%A5%AD-107335",
+        "supports": "内水面漁業は河川や湖沼などで行われる漁業である。",
+        "quote": "河川，湖沼，池，用水路などの内水面で営まれる漁業"
+      },
+      {
+        "title": "第63回国会　参議院　外務委員会　第11号　昭和45年5月9日",
+        "edition": "国立国会図書館",
+        "loc": "https://kokkai.ndl.go.jp/simple/detail?minId=106313968X01119700509&spkNum=89",
+        "supports": "1970年の国会発言で、北西大西洋漁業条約の水域ではタラなどが多く漁獲されると説明された。",
+        "quote": "まず、北西大西洋漁業条約でございますが、これは、いまから約二十年ほど前、すなわち一九四九年に作成された条約でございます。その条約水域は、昔から世界三大漁場の一つとして名高いところでございまして、タラ、ニシン、ヒラメ、カレイ等が最も多く漁獲されております"
+      }
+    ],
+    "unit": "geo-hokkaido",
+    "subject": "social",
+    "choices": [
+      "以西漁業",
+      "北西大西洋漁業",
+      "内水面漁業",
+      "北洋漁業"
+    ],
+    "why": "北洋漁業は北太平洋北部やオホーツク海などを漁場とし、サケ・マスを対象とする。",
+    "distractorNotes": [
+      "以西漁業は、1982年には東シナ海や黄海で底びき網を使って行われた。",
+      "北西大西洋漁業の条約水域では、1970年当時タラなどが多くとられた。",
+      "内水面漁業は河川や湖沼などで行われる漁業である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-30"
+    }
+  }
+]
