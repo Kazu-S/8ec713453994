@@ -706,11 +706,11 @@
     "answer": 1,
     "source": [
       {
-        "title": "４年生　算数　1平方メートルつくり",
-        "edition": "京都市立宇多野小学校、発行年不明",
-        "loc": "https://cms.edu.city.kyoto.jp/111102/weblog/132120583",
-        "supports": "1 m²＝10000 cm²なので、240÷10000＝0.024 m²。検算：0.024×10000＝240 cm²。",
-        "quote": "1平方メートル＝１００００平方センチメートル"
+        "title": "単位-平方メートル",
+        "edition": "山形大学、確認日：2026-12-31",
+        "loc": "https://a.yamagata-u.ac.jp/amenity/Electrochem/Unit/UnitWeb.aspx?nUnitID=63",
+        "supports": "1平方メートルは10000平方センチメートルである。",
+        "quote": "10000   cm 2   (  平方センチメートル  )"
       }
     ],
     "subject": "science",

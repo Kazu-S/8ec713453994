@@ -684,17 +684,24 @@
   "source": [
    {
     "title": "Meaning of to in English",
-    "edition": "確認日：2026-12-16",
+    "edition": "確認日：2026-12-31",
     "loc": "https://dictionary.cambridge.org/dictionary/english/to",
-    "supports": "名詞の後に to 不定詞を置ける。",
-    "quote": "used after some nouns"
+    "supports": "名詞の後にto不定詞を置ける。",
+    "quote": "used after some  nouns"
    },
    {
-    "title": "'to'-infinitives",
-    "edition": "確認日：2026-12-16",
-    "loc": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/infinitives",
-    "supports": "前の語を説明する to 不定詞では、前置詞が最後に残る形がある",
-    "quote": "I was all alone. I had no one to talk to."
+    "title": "Infinitive: active or passive?",
+    "edition": "Cambridge Grammar、確認日：2026-12-31",
+    "loc": "https://dictionary.cambridge.org/us/grammar/british-grammar/infinitive-active-or-passive",
+    "supports": "名詞の後のto不定詞で前置詞が末尾に残る例。",
+    "quote": "She brought a portable chair  to sit  on"
+   },
+   {
+    "title": "Infinitives with and without to",
+    "edition": "Cambridge Grammar、確認日：2026-12-31",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/infinitives-with-and-without-to",
+    "supports": "to不定詞はtoと動詞の原形からなる。",
+    "quote": "consists of  to  plus the base form of the verb"
    }
   ],
   "unit": "eng-g2",

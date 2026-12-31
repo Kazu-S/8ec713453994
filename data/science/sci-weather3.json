@@ -1,0 +1,899 @@
+[
+  {
+    "id": "sci-weather3-0001",
+    "unit": "sci-weather3",
+    "subject": "science",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "日本付近の上空で、地球規模でおおむね大陸側から太平洋側へ吹く帯状の風を何というか。",
+    "choices": [
+      "貿易風",
+      "偏西風",
+      "季節風",
+      "海陸風"
+    ],
+    "answer": 1,
+    "why": "偏西風は西から東へ吹く地球規模の風で、中緯度の高気圧や低気圧の移動に関わる。",
+    "distractorNotes": [
+      "貿易風は熱帯地方で東寄りから吹く風である。",
+      "季節風は季節によって卓越する向きが変わる風である。",
+      "海陸風は海岸地方で昼夜に風向が変わる局地風である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-31"
+    },
+    "source": [
+      {
+        "title": "気圧配置　大気の流れ・エルニーニョ・予報手法に関する用語",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi4.html?worker=ee2e653a",
+        "supports": "偏西風は西から東へ吹く地球規模の帯状風",
+        "quote": "極を中心にして西から東に向かって吹く地球規模の帯状風。"
+      },
+      {
+        "title": "風",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kaze.html?worker=ee2e653a",
+        "supports": "季節風は季節によって特有な風向を持つ",
+        "quote": "季節によって特有な風向を持つ風で、一般には大循環規模など空間スケールの大きなものをいう。"
+      },
+      {
+        "title": "風",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kaze.html?worker=ee2e653a",
+        "supports": "海陸風は日中と夜間に海と陸の間を反対方向に吹く",
+        "quote": "海陸の温度差により日中は海から陸に、夜間は陸から海に向かって吹く風。"
+      },
+      {
+        "title": "貿易風",
+        "edition": "世界大百科事典（旧版）",
+        "loc": "https://kotobank.jp/word/%E8%B2%BF%E6%98%93%E9%A2%A8-131787?worker=ee2e653a",
+        "supports": "貿易風は低緯度で北東風または南東風となる",
+        "quote": "北半球ではハワイ諸島，南半球ではイースター島のある東太平洋上の亜熱帯高圧帯から赤道沿いの無風帯へ向けて吹き出す貿易風は，地球の自転により北半球では北東風，南半球では南東風となる。"
+      },
+      {
+        "title": "大気の構造と流れ",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/whitep/1-1-1.html?worker=ee2e653a",
+        "supports": "中緯度の高気圧や低気圧は西風により西から東へ移動することが多い",
+        "quote": "この西風により、中緯度の高・低気圧は西から東へ移動することが多いです。"
+      }
+    ]
+  },
+  {
+    "id": "sci-weather3-0002",
+    "unit": "sci-weather3",
+    "subject": "science",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "日本付近では一般に、冬は大陸から海洋へ、夏は海洋から大陸へ向かって吹く、大規模な風を何というか。",
+    "answer": 1,
+    "rev": 1,
+    "tags": [],
+    "choices": [
+      "貿易風",
+      "季節風",
+      "偏西風",
+      "海陸風"
+    ],
+    "why": "季節風は季節によって主な風向きが変わる。",
+    "distractorNotes": [
+      "貿易風は低緯度で一定した方向に吹く風である。",
+      "偏西風は中緯度の上空で西から東に吹く風である。",
+      "海陸風は海岸付近で昼と夜に向きが変わる風である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-31"
+    },
+    "source": [
+      {
+        "title": "風",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kaze.html?vm=r&trial=1",
+        "supports": "日本付近では冬と夏で一般に大陸と海洋の間を吹く向きが変わる季節風がある。",
+        "quote": "日本付近では、冬期には大陸から海洋に向かって一般には北西の風が吹き、夏期には海洋から大陸に向かって一般には南東または南西の風が吹く。"
+      },
+      {
+        "title": "気圧配置　大気の流れ・エルニーニョ・予報手法に関する用語",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi4.html?trial=1",
+        "supports": "貿易風は赤道付近で定常的に吹く偏東風である",
+        "quote": "赤道付近で定常的に吹いている対流圏下層の偏東風。"
+      },
+      {
+        "title": "風",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kaze.html?vm=r&trial=1",
+        "supports": "海陸風は昼と夜で向きが変わる",
+        "quote": "海陸の温度差により日中は海から陸に、夜間は陸から海に向かって吹く風。"
+      },
+      {
+        "title": "気圧配置　大気の流れ・エルニーニョ・予報手法に関する用語",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi4.html?trial=1",
+        "supports": "偏西風は極を中心に西から東へ吹く帯状風である",
+        "quote": "極を中心にして西から東に向かって吹く地球規模の帯状風。"
+      }
+    ]
+  },
+  {
+    "id": "sci-weather3-0003",
+    "unit": "sci-weather3",
+    "subject": "science",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "昼、陸が海より早く暖まるとき、沿岸で地表付近を海から陸に向かって吹く風を何というか。",
+    "choices": [
+      "陸風",
+      "季節風",
+      "海風",
+      "偏西風"
+    ],
+    "answer": 2,
+    "why": "海風は昼に陸が海より早く暖まり、海から陸へ向かって吹く。",
+    "distractorNotes": [
+      "陸風は夜に陸から海へ向かって吹く風である。",
+      "季節風は季節によって卓越する向きが変わる風である。",
+      "偏西風は地球規模で西から東へ吹く帯状の風である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-31"
+    },
+    "source": [
+      {
+        "title": "羽田空港 WEATHER TOPICS 第40号-第21号",
+        "edition": "気象庁",
+        "loc": "https://www.data.jma.go.jp/haneda-airport/weather_topics/wt_21-40.html?worker=ee2e653a",
+        "supports": "昼は陸が早く暖まり海風が吹き、夜は陸が早く冷え陸風が吹く",
+        "quote": "海岸地域で穏やかに晴れた日に、日中は陸地の方が海面より早く暖まるので、海から陸に向かう海風となります。一方、夜間は陸地の方が海面より早く冷えるので、陸から海へと向かう陸風となります。"
+      },
+      {
+        "title": "気圧配置　大気の流れ・エルニーニョ・予報手法に関する用語",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi4.html?worker=ee2e653a",
+        "supports": "偏西風は西から東へ吹く地球規模の帯状風",
+        "quote": "極を中心にして西から東に向かって吹く地球規模の帯状風。"
+      },
+      {
+        "title": "風",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kaze.html?worker=ee2e653a",
+        "supports": "季節風は季節によって特有な風向を持つ",
+        "quote": "季節によって特有な風向を持つ風で、一般には大循環規模など空間スケールの大きなものをいう。"
+      }
+    ]
+  },
+  {
+    "id": "sci-weather3-0004",
+    "unit": "sci-weather3",
+    "subject": "science",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "夜、陸が海より早く冷えることで、沿岸の地表付近を陸から海に向かって吹く風を何というか。",
+    "answer": 3,
+    "rev": 1,
+    "tags": [],
+    "choices": [
+      "海風",
+      "谷風",
+      "山風",
+      "陸風"
+    ],
+    "why": "陸風は夜に陸が海より冷えやすいために生じる。",
+    "distractorNotes": [
+      "海風は昼に海から陸へ吹く風である。",
+      "谷風は昼に谷から山の斜面を上がる風である。",
+      "山風は夜に山の斜面を下る風である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-31"
+    },
+    "source": [
+      {
+        "title": "海陸風",
+        "edition": "精選版 日本国語大辞典",
+        "loc": "https://kotobank.jp/word/%E6%B5%B7%E9%99%B8%E9%A2%A8-43043?trial=1",
+        "supports": "海岸地方で夜に陸から海へ吹く風を陸風という。",
+        "quote": "海岸地方で、昼に海から陸に向かって吹く 海風 と、夜に陸から海に向かって吹く 陸風 とをいう。"
+      },
+      {
+        "title": "風",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kaze.html?vm=r&trial=1",
+        "supports": "海陸風は昼に海から陸へ吹く",
+        "quote": "海陸の温度差により日中は海から陸に、夜間は陸から海に向かって吹く風。"
+      },
+      {
+        "title": "山風",
+        "edition": "最新 地学事典",
+        "loc": "https://kotobank.jp/word/%E5%B1%B1%E9%A2%A8-649153",
+        "supports": "山風は夜間に山地から谷や平野に吹き下ろす",
+        "quote": "山地から谷や平野に向かって吹き下ろす風で，夜間に現れる。"
+      },
+      {
+        "title": "長野県の気候",
+        "edition": "長野地方気象台",
+        "loc": "https://www.data.jma.go.jp/nagano/shosai/kikou/kikou.html",
+        "supports": "日中に谷の斜面を上がる流れが谷風である",
+        "quote": "日中に谷の斜面が暖められると、その同じ高さの周りの空気よりも暖かくなって軽くなるので、斜面の空気は上昇し、そこの空気を補うように、斜面をはい上がる空気の流れが生じて吹く風です。"
+      },
+      {
+        "title": "羽田空港 WEATHER TOPICS 第40号-第21号",
+        "edition": "東京航空地方気象台",
+        "loc": "https://www.data.jma.go.jp/haneda-airport/weather_topics/wt_21-40.html",
+        "supports": "穏やかに晴れた夜間は陸地が海面より早く冷えるため陸から海へ陸風が吹く",
+        "quote": "夜間は陸地の方が海面より早く冷えるので、陸から海へと向かう陸風となります。"
+      }
+    ]
+  },
+  {
+    "id": "sci-weather3-0005",
+    "unit": "sci-weather3",
+    "subject": "science",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "日本付近に現れる空気の大きなかたまりのうち、一般に冬に冷たい風と日本海側の大雪をもたらす大陸性のものを何というか。",
+    "choices": [
+      "シベリア気団",
+      "小笠原気団",
+      "オホーツク海気団",
+      "赤道気団"
+    ],
+    "answer": 0,
+    "why": "シベリア気団は冬の大陸上で発達し、冷たい季節風をもたらす。",
+    "distractorNotes": [
+      "小笠原気団は夏に蒸し暑い晴天をもたらす。",
+      "オホーツク海気団は梅雨時に低温多湿をもたらす。",
+      "赤道気団は低緯度の海上でできる、上層まで高温多湿の気団である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-31"
+    },
+    "source": [
+      {
+        "title": "気団",
+        "edition": "ブリタニカ国際大百科事典 小項目事典",
+        "loc": "https://kotobank.jp/word/%E6%B0%97%E5%9B%A3-50997?worker=ee2e653a",
+        "supports": "シベリア・オホーツク海・小笠原の各気団の特徴",
+        "quote": "冬に冷たい季節風と日本海側へ大雪をもたらす大陸性寒帯気団である シベリア気団 ，おもに梅雨時期に低温多湿と やませ による冷害をもたらす海洋性寒帯気団の オホーツク海気団 ，春と秋にさわやかな晴天をもたらす大陸性熱帯気団の 長江気団 ，夏に蒸し暑い晴天をもたらす海洋性熱帯気団の 小笠原気団"
+      },
+      {
+        "title": "気団",
+        "edition": "日本大百科全書(ニッポニカ)",
+        "loc": "https://kotobank.jp/word/%E6%B0%97%E5%9B%A3-50997?source=r11c&trial=1",
+        "supports": "赤道気団は低緯度の海上で発生し、上層まで高温多湿である。",
+        "quote": "赤道気団は、夏季、冬季ともに北緯20度以南の海洋上で発生し、下層の特徴は海洋性熱帯気団と似ているが、上層まで高温多湿でかなり不安定である。"
+      }
+    ]
+  },
+  {
+    "id": "sci-weather3-0006",
+    "unit": "sci-weather3",
+    "subject": "science",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "日本付近に現れる空気の大きなかたまりのうち、一般に夏に蒸し暑い晴天をもたらす海洋性のものを何というか。",
+    "choices": [
+      "オホーツク海気団",
+      "赤道気団",
+      "シベリア気団",
+      "小笠原気団"
+    ],
+    "answer": 3,
+    "why": "小笠原気団は海洋性の暖かく湿った空気で、夏の蒸し暑い晴天をもたらす。",
+    "distractorNotes": [
+      "オホーツク海気団は梅雨時に低温多湿をもたらす。",
+      "赤道気団は低緯度の海上でできる、上層まで高温多湿の気団である。",
+      "シベリア気団は冬に冷たい季節風をもたらす。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-31"
+    },
+    "source": [
+      {
+        "title": "気団",
+        "edition": "ブリタニカ国際大百科事典 小項目事典",
+        "loc": "https://kotobank.jp/word/%E6%B0%97%E5%9B%A3-50997?worker=ee2e653a",
+        "supports": "シベリア・オホーツク海・小笠原の各気団の特徴",
+        "quote": "冬に冷たい季節風と日本海側へ大雪をもたらす大陸性寒帯気団である シベリア気団 ，おもに梅雨時期に低温多湿と やませ による冷害をもたらす海洋性寒帯気団の オホーツク海気団 ，春と秋にさわやかな晴天をもたらす大陸性熱帯気団の 長江気団 ，夏に蒸し暑い晴天をもたらす海洋性熱帯気団の 小笠原気団"
+      },
+      {
+        "title": "気団",
+        "edition": "日本大百科全書(ニッポニカ)",
+        "loc": "https://kotobank.jp/word/%E6%B0%97%E5%9B%A3-50997?source=r11c&trial=1",
+        "supports": "赤道気団は低緯度の海上で発生し、上層まで高温多湿である。",
+        "quote": "赤道気団は、夏季、冬季ともに北緯20度以南の海洋上で発生し、下層の特徴は海洋性熱帯気団と似ているが、上層まで高温多湿でかなり不安定である。"
+      }
+    ]
+  },
+  {
+    "id": "sci-weather3-0007",
+    "unit": "sci-weather3",
+    "subject": "science",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "梅雨のころに冷たく湿った空気を送り、東北地方ではやませによる冷害の原因にもなる空気の大きなかたまりを何というか。",
+    "answer": 2,
+    "rev": 1,
+    "tags": [],
+    "choices": [
+      "小笠原気団",
+      "シベリア気団",
+      "オホーツク海気団",
+      "赤道気団"
+    ],
+    "why": "オホーツク海気団は冷たく湿っており、やませによる冷害をもたらす。",
+    "distractorNotes": [
+      "小笠原気団は夏に蒸し暑い晴天をもたらす気団である。",
+      "シベリア気団は冬に冷たい季節風をもたらす気団である。",
+      "赤道気団は上層まで高温多湿の気団である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-31"
+    },
+    "source": [
+      {
+        "title": "気団",
+        "edition": "ブリタニカ国際大百科事典 小項目事典",
+        "loc": "https://kotobank.jp/word/%E6%B0%97%E5%9B%A3-50997?source=r11c&trial=1",
+        "supports": "オホーツク海気団は主に梅雨時に低温多湿とやませによる冷害をもたらす海洋性寒帯気団である。",
+        "quote": "おもに梅雨時期に低温多湿と やませ による冷害をもたらす海洋性寒帯気団の オホーツク海気団"
+      },
+      {
+        "title": "気団",
+        "edition": "ブリタニカ国際大百科事典 小項目事典",
+        "loc": "https://kotobank.jp/word/%E6%B0%97%E5%9B%A3-50997?source=r11c&trial=1",
+        "supports": "小笠原気団は夏に蒸し暑い晴天をもたらす",
+        "quote": "夏に蒸し暑い晴天をもたらす海洋性熱帯気団の 小笠原気団"
+      },
+      {
+        "title": "気団",
+        "edition": "ブリタニカ国際大百科事典 小項目事典",
+        "loc": "https://kotobank.jp/word/%E6%B0%97%E5%9B%A3-50997?source=r11c&trial=1",
+        "supports": "シベリア気団は冬に冷たい季節風をもたらす",
+        "quote": "冬に冷たい季節風と日本海側へ大雪をもたらす大陸性寒帯気団である シベリア気団"
+      },
+      {
+        "title": "気団",
+        "edition": "日本大百科全書(ニッポニカ)",
+        "loc": "https://kotobank.jp/word/%E6%B0%97%E5%9B%A3-50997?source=r11c&trial=1",
+        "supports": "赤道気団は上層まで高温多湿である",
+        "quote": "赤道気団は、夏季、冬季ともに北緯20度以南の海洋上で発生し、下層の特徴は海洋性熱帯気団と似ているが、上層まで高温多湿でかなり不安定である。"
+      },
+      {
+        "title": "東北地方の夏の天候の特徴",
+        "edition": "気象庁",
+        "loc": "https://www.data.jma.go.jp/cpd/j_climate/tohoku/summer.html",
+        "supports": "東北地方ではやませの影響が長期に及ぶと冷害となることがある。",
+        "quote": "東北地方ではこの東よりの風のことをやませと呼んでいます。 \n 　長期にわたってやませの影響を受けると冷害となることがあり"
+      }
+    ]
+  },
+  {
+    "id": "sci-weather3-0008",
+    "unit": "sci-weather3",
+    "subject": "science",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "日本付近で、一般に冬に見られ、大陸側に高気圧、太平洋側に低気圧がある気圧配置を何というか。",
+    "choices": [
+      "南高北低",
+      "東高西低",
+      "西高東低",
+      "北高南低"
+    ],
+    "answer": 2,
+    "why": "西高東低は大陸側の高気圧から冷たい季節風が吹きやすい冬型の配置である。",
+    "distractorNotes": [
+      "南高北低は日本の南の海上に高気圧がある夏に多い配置である。",
+      "東高西低は日本の東方の気圧が高く大陸方面の気圧が低い配置である。",
+      "北高南低は日本の北に高気圧があり南に前線ができる配置である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-31"
+    },
+    "source": [
+      {
+        "title": "気圧配置",
+        "edition": "日本大百科全書(ニッポニカ)",
+        "loc": "https://kotobank.jp/word/%E6%B0%97%E5%9C%A7%E9%85%8D%E7%BD%AE-155559?worker=ee2e653a",
+        "supports": "西高東低は冬型で大陸から北西季節風が吹く",
+        "quote": "代表的な冬型気圧配置で、大陸からの 寒気団 が北西季節風となって日本列島を吹き抜け、日本海側の地方は雪や雨、太平洋側の地方は晴れの天気が卓越する。"
+      },
+      {
+        "title": "南高北低",
+        "edition": "精選版 日本国語大辞典",
+        "loc": "https://kotobank.jp/word/%E5%8D%97%E9%AB%98%E5%8C%97%E4%BD%8E-637628?worker=ee2e653b",
+        "supports": "南高北低は夏に多く、日本の南方洋上の気圧が高い配置",
+        "quote": "気象上、夏に多い 気圧 配置。 日本 の南方洋上に 北太平洋高気圧 があって気圧が高く、日本海北部から大陸方面の気圧が低いときをいう。"
+      },
+      {
+        "title": "東高西低",
+        "edition": "精選版 日本国語大辞典",
+        "loc": "https://kotobank.jp/word/%E6%9D%B1%E9%AB%98%E8%A5%BF%E4%BD%8E?worker=ee2e653b",
+        "supports": "東高西低は本州東方の気圧が高く大陸方面の気圧が低い配置",
+        "quote": "本州東方の 気圧 が高く、大陸方面の気圧が低い気圧配置の型をいう。"
+      },
+      {
+        "title": "飯島町誌 上巻 自然編 第六章 気象 第一節 概説",
+        "edition": "飯島町",
+        "loc": "https://www.town.iijima.lg.jp/Introduction/?content=1457&worker=ee2e653a",
+        "supports": "北高南低型では北の高気圧の縁に前線が生じる",
+        "quote": "気圧配置が、逆に北高南低型になると、北の高気圧の縁（へり）に生ずる前線が南下して、低温でじめじめした雨を降らせる。"
+      }
+    ]
+  },
+  {
+    "id": "sci-weather3-0009",
+    "unit": "sci-weather3",
+    "subject": "science",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "春や秋に、低気圧と交互に日本付近を西から東へ通り、晴れをもたらすものを何というか。",
+    "answer": 0,
+    "rev": 1,
+    "tags": [],
+    "choices": [
+      "移動性高気圧",
+      "太平洋高気圧",
+      "シベリア高気圧",
+      "オホーツク海高気圧"
+    ],
+    "why": "移動性高気圧におおわれると晴れやすく、その後に低気圧が続いて天気が変わりやすい。",
+    "distractorNotes": [
+      "太平洋高気圧は夏の日本付近に晴天をもたらす高気圧である。",
+      "シベリア高気圧は冬に大陸上に発達する高気圧である。",
+      "オホーツク海高気圧は6月から7月ごろにオホーツク海付近に現れることが多い。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-31"
+    },
+    "source": [
+      {
+        "title": "日本の天候の概説",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/kisetsu_riyou/tenkou/gaisetu.html?trial=1",
+        "supports": "春に日本付近を覆い晴れをもたらす例がある。",
+        "quote": "移動性高気圧が日本付近を覆っています。このため、北日本から西日本にかけては晴れの天気となっています。"
+      },
+      {
+        "title": "日本の天候の概説",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/kisetsu_riyou/tenkou/gaisetu.html?trial=1",
+        "supports": "春は高気圧と低気圧が交互に西から東に通過する。",
+        "quote": "春は、日本付近を高気圧と低気圧が交互に西から東へと通過し、天気は数日の周期で変わります。"
+      },
+      {
+        "title": "日本の天候の概説",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/kisetsu_riyou/tenkou/gaisetu.html?trial=1",
+        "supports": "太平洋高気圧に覆われる夏の後半は晴れて気温が高くなる",
+        "quote": "夏の後半は、太平洋高気圧に覆われて、全国的に晴れて気温が高くなります。"
+      },
+      {
+        "title": "日本の天候の概説",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/kisetsu_riyou/tenkou/gaisetu.html?trial=1",
+        "supports": "冬はシベリア高気圧が強まる",
+        "quote": "冬は、シベリア高気圧とアリューシャン低気圧がともに強まります。"
+      },
+      {
+        "title": "東北地方の夏の天候の特徴",
+        "edition": "気象庁",
+        "loc": "https://www.data.jma.go.jp/cpd/j_climate/tohoku/summer.html",
+        "supports": "オホーツク海高気圧はオホーツク海付近に中心を持ち6〜7月に現れることが多い",
+        "quote": "オホーツク海高気圧は、オホーツク海付近に中心を持つ高気圧で、6～7月に現れることが多く、下層に寒気を伴っています。"
+      },
+      {
+        "title": "移動性高気圧",
+        "edition": "ブリタニカ国際大百科事典 小項目事典",
+        "loc": "https://kotobank.jp/word/%E7%A7%BB%E5%8B%95%E6%80%A7%E9%AB%98%E6%B0%97%E5%9C%A7-31687",
+        "supports": "移動性高気圧の後には低気圧が続く",
+        "quote": "移動性高気圧のあとには低気圧が続き，そのあとまた高気圧が現れる。"
+      }
+    ]
+  },
+  {
+    "id": "sci-weather3-0010",
+    "unit": "sci-weather3",
+    "subject": "science",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "春から夏に移るころ、日本付近にほぼとどまって雨やくもりの日を多くする、暖かい空気と冷たい空気の境界を何というか。",
+    "choices": [
+      "秋雨前線",
+      "梅雨前線",
+      "寒冷前線",
+      "温暖前線"
+    ],
+    "answer": 1,
+    "why": "梅雨前線は春から盛夏への移り変わりに現れ、南北に動きながら北上する。",
+    "distractorNotes": [
+      "秋雨前線は夏から秋への移行期に長雨をもたらす前線である。",
+      "寒冷前線は暖気団側へ移動し、通過後には通常気温が下がる。",
+      "温暖前線は寒気団側へ移動し、通過後には通常気温が上がる。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-31"
+    },
+    "source": [
+      {
+        "title": "気圧配置　気団・前線・気圧配置・天気図・気圧系の発達、移動に関する用語",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi3.html?worker=ee2e653a",
+        "supports": "梅雨前線は春から盛夏への移行期に現れ南北振動しながら北上する",
+        "quote": "春から盛夏への季節の移行期に、日本から中国大陸付近に出現する停滞前線で、一般的には、南北振動を繰り返しながら沖縄地方から東北地方へゆっくり北上する。"
+      },
+      {
+        "title": "気圧配置　気団・前線・気圧配置・天気図・気圧系の発達、移動に関する用語",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi3.html?worker=ee2e653a",
+        "supports": "秋雨前線は夏から秋への移行期に現れ長雨をもたらす",
+        "quote": "夏から秋への季節の移行期に、日本付近に出現して、長雨をもたらす停滞前線。"
+      },
+      {
+        "title": "気圧配置　気団・前線・気圧配置・天気図・気圧系の発達、移動に関する用語",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi3.html?worker=ee2e653a",
+        "supports": "寒冷前線は暖気団側へ移動する",
+        "quote": "暖気団側へ移動する前線。通常、前線の通過後に気温が下がる。"
+      },
+      {
+        "title": "気圧配置　気団・前線・気圧配置・天気図・気圧系の発達、移動に関する用語",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi3.html?worker=ee2e653a",
+        "supports": "温暖前線は寒気団側へ移動する",
+        "quote": "寒気団側へ移動する前線。通常、前線の通過後に気温が上がる。"
+      },
+      {
+        "title": "梅雨について",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/faq/faq33.html?worker=ee2e653b",
+        "supports": "梅雨の時期は梅雨前線と呼ばれる停滞前線が現れることが多い",
+        "quote": "梅雨の時期になると、日本付近の天気図には東西にのびる梅雨前線と呼ばれる停滞前線が描かれることが多くなり"
+      },
+      {
+        "title": "梅雨について",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/faq/faq33.html?worker=ee2e653b",
+        "supports": "梅雨は晩春から夏に雨や曇りの日が多く現れる現象または期間である",
+        "quote": "気象庁では梅雨を「晩春から夏にかけて雨や曇りの日が多く現れる現象、またはその期間」と定義しています。"
+      },
+      {
+        "title": "梅雨前線",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/梅雨前線",
+        "supports": "梅雨前線は梅雨のころに日本付近に停滞する前線である。",
+        "quote": "梅雨 の ころ 、 日本 の 南岸 付近にほぼ 東西 に延びて停滞する 前線 。"
+      }
+    ]
+  },
+  {
+    "id": "sci-weather3-0011",
+    "unit": "sci-weather3",
+    "subject": "science",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "夏から次の季節に移るころ、日本付近にほぼとどまって長雨をもたらす、暖かい空気と冷たい空気の境界を何というか。",
+    "choices": [
+      "温暖前線",
+      "寒冷前線",
+      "梅雨前線",
+      "秋雨前線"
+    ],
+    "answer": 3,
+    "why": "秋雨前線は夏から秋への移行期に日本付近に現れ、長雨をもたらす。",
+    "distractorNotes": [
+      "温暖前線は寒気団側へ移動し、通過後には通常気温が上がる。",
+      "寒冷前線は暖気団側へ移動し、通過後には通常気温が下がる。",
+      "梅雨前線は春から盛夏への移行期に現れる前線である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-31"
+    },
+    "source": [
+      {
+        "title": "気圧配置　気団・前線・気圧配置・天気図・気圧系の発達、移動に関する用語",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi3.html?worker=ee2e653a",
+        "supports": "梅雨前線は春から盛夏への移行期に現れ南北振動しながら北上する",
+        "quote": "春から盛夏への季節の移行期に、日本から中国大陸付近に出現する停滞前線で、一般的には、南北振動を繰り返しながら沖縄地方から東北地方へゆっくり北上する。"
+      },
+      {
+        "title": "気圧配置　気団・前線・気圧配置・天気図・気圧系の発達、移動に関する用語",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi3.html?worker=ee2e653a",
+        "supports": "秋雨前線は夏から秋への移行期に現れ長雨をもたらす",
+        "quote": "夏から秋への季節の移行期に、日本付近に出現して、長雨をもたらす停滞前線。"
+      },
+      {
+        "title": "気圧配置　気団・前線・気圧配置・天気図・気圧系の発達、移動に関する用語",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi3.html?worker=ee2e653a",
+        "supports": "寒冷前線は暖気団側へ移動する",
+        "quote": "暖気団側へ移動する前線。通常、前線の通過後に気温が下がる。"
+      },
+      {
+        "title": "気圧配置　気団・前線・気圧配置・天気図・気圧系の発達、移動に関する用語",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi3.html?worker=ee2e653a",
+        "supports": "温暖前線は寒気団側へ移動する",
+        "quote": "寒気団側へ移動する前線。通常、前線の通過後に気温が上がる。"
+      }
+    ]
+  },
+  {
+    "id": "sci-weather3-0012",
+    "unit": "sci-weather3",
+    "subject": "science",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "北西太平洋や南シナ海にある熱帯低気圧は、低気圧域内の最大風速がおよそ何m/sに達すると台風と呼ばれ始めるか。",
+    "answer": 1,
+    "rev": 1,
+    "tags": [],
+    "choices": [
+      "約10m/s",
+      "約17m/s",
+      "約25m/s",
+      "約33m/s"
+    ],
+    "why": "約17m/s以上なら台風となり、最大風速が約33m/sに達すると「強い」の階級になる。",
+    "distractorNotes": [
+      "約10m/sの風は、気象庁の用語では「やや強い風」にあたる。",
+      "約25m/sは、台風周辺の暴風域を定める平均風速の目安である。",
+      "約33m/sは、気象庁が「強い」と表現する台風の最大風速の下限である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-31"
+    },
+    "source": [
+      {
+        "title": "台風とは",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/typhoon/1-1.html?trial=1",
+        "supports": "北西太平洋または南シナ海の熱帯低気圧で最大風速がおよそ17m/s以上のものを台風と呼ぶ",
+        "quote": "熱帯の海上で発生する低気圧を「熱帯低気圧」と呼びますが、このうち北西太平洋（赤道より北で東経180度より西の領域）または南シナ海に存在し、なおかつ低気圧域内の最大風速（10分間平均）がおよそ17 m/s（34ノット、風力8）以上のものを「台風」と呼びます。"
+      },
+      {
+        "title": "風",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kaze.html?vm=r&trial=1",
+        "supports": "風速10m/s以上15m/s未満をやや強い風という",
+        "quote": "風速が10m/s以上15m/s未満の風。"
+      },
+      {
+        "title": "気圧配置 台風に関する用語",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi2.html",
+        "supports": "台風の暴風域は平均風速25m/s以上の風が吹くか吹く可能性のある領域である",
+        "quote": "台風の周辺で、平均風速が25m/s以上の風が吹いているか、地形の影響などがない場合に、吹く可能性のある領域。"
+      },
+      {
+        "title": "気圧配置 台風に関する用語",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi2.html",
+        "supports": "「強い」台風は最大風速33m/s以上44m/s未満",
+        "quote": "強い\n\n \n\n     \n        33m/s(64ノット)以上　44m/s(85ノット)未満"
+      }
+    ]
+  },
+  {
+    "id": "sci-weather3-0013",
+    "unit": "sci-weather3",
+    "subject": "science",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "夏に日本の南の海上から張り出して日本付近をおおい、晴れて暑い天気をもたらすものを何というか。",
+    "choices": [
+      "太平洋高気圧",
+      "シベリア高気圧",
+      "オホーツク海高気圧",
+      "移動性高気圧"
+    ],
+    "answer": 0,
+    "why": "太平洋高気圧におおわれる夏の後半は、全国的に晴れて気温が高くなる。",
+    "distractorNotes": [
+      "シベリア高気圧は冬に大陸上で発達する高気圧である。",
+      "オホーツク海高気圧は梅雨期に現れることが多い停滞性の高気圧である。",
+      "移動性高気圧は西から東へ移動する高気圧である。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-31"
+    },
+    "source": [
+      {
+        "title": "日本の天候の概説",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/kisetsu_riyou/tenkou/gaisetu.html?worker=ee2e653a",
+        "supports": "夏の後半は太平洋高気圧に覆われ晴れて気温が高い",
+        "quote": "夏の後半は、太平洋高気圧に覆われて、全国的に晴れて気温が高くなります。"
+      },
+      {
+        "title": "気圧配置　気圧・高気圧・低気圧に関する用語",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi1.html?worker=ee2e653a",
+        "supports": "オホーツク海高気圧は梅雨期に現れることが多い",
+        "quote": "オホーツク海や千島付近で勢力を強める下層に寒気を伴った停滞性の高気圧。梅雨期に現れることが多い。"
+      },
+      {
+        "title": "移動性高気圧",
+        "edition": "日本大百科全書(ニッポニカ)",
+        "loc": "https://kotobank.jp/word/%E7%A7%BB%E5%8B%95%E6%80%A7%E9%AB%98%E6%B0%97%E5%9C%A7-31687?worker=ee2e653a",
+        "supports": "移動性高気圧は春秋に温帯を東進することが多い",
+        "quote": "春秋に温帯を東進することが多く、先行と後続の高気圧の間に低気圧（気圧の谷）があって、ともに上空の偏西風波動の東進に対応して動くので、これらが通ると、天気に3～4日の周期変化が現れる。"
+      },
+      {
+        "title": "気圧配置　気圧・高気圧・低気圧に関する用語",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi1.html?worker=ee2e653a",
+        "supports": "シベリア高気圧は主として寒候期に大陸にある高気圧に含まれる",
+        "quote": "主として寒候期に大陸に存在する高気圧。シベリア高気圧もこれに含まれる。"
+      },
+      {
+        "title": "気圧配置　気団・前線・気圧配置・天気図・気圧系の発達、移動に関する用語",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi3.html?worker=ee2e653a",
+        "supports": "夏型の気圧配置では太平洋高気圧が日本の南または南東海上にあり日本付近を覆う",
+        "quote": "日本の南または南東海上に太平洋高気圧があって日本付近を覆い、大陸が低気圧となっている気圧配置。"
+      }
+    ]
+  },
+  {
+    "id": "sci-weather3-0014",
+    "unit": "sci-weather3",
+    "subject": "science",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "地球規模の大気の大きな循環を引き起こす、おおもとになるものは何か。",
+    "choices": [
+      "地球内部の熱",
+      "月の引力のはたらき",
+      "地球の自転のはたらき",
+      "太陽のエネルギー"
+    ],
+    "answer": 3,
+    "why": "太陽のエネルギーで地表近くの大気が暖まり、対流が起こる。",
+    "distractorNotes": [
+      "地球内部の熱は地下水を温め、温泉を生むことがある。",
+      "月の引力のはたらきは、海水の移動による潮汐を起こす。",
+      "地球の自転のはたらきは、偏西風の吹き方に影響する。"
+    ],
+    "rev": 1,
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-31"
+    },
+    "source": [
+      {
+        "title": "大気の構造と流れ",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/whitep/1-1-1.html?worker=ee2e653a",
+        "supports": "太陽エネルギーは地表で吸収され、大気が地表近くから暖まり対流が起こる",
+        "quote": "地球に降りそそぐ太陽エネルギーは、大気よりも地表面で吸収される量がはるかに多い。このため、大気は地表面に近い層から暖められ、上層と下層の大気の交換すなわち対流が起こります。"
+      },
+      {
+        "title": "水循環について",
+        "edition": "内閣官房水循環政策本部事務局",
+        "loc": "https://www.cas.go.jp/jp/seisaku/mizu_junkan/about/index.html?worker=ee2e653b",
+        "supports": "太陽のエネルギーで海水や地表の水が蒸発し、水が循環する",
+        "quote": "太陽のエネルギーによって海水や地表面の水が蒸発し、上空で雲になり、やがて雨や雪になって地表面に降り、それが次第に集まり川となって海に至るというように、絶えず循環しています。"
+      },
+      {
+        "title": "火山とは？ 火山の魅力",
+        "edition": "気象庁",
+        "loc": "https://www.data.jma.go.jp/vois/data/filing/kazanbosai/11_kazan_toha.html?worker=ee2e653b",
+        "supports": "マグマだまりの熱や火山ガスで温められた地下水が温泉として地上に湧く",
+        "quote": "マグマだまりの熱や火山ガスで温められた地下水が、断層などの自然の地下構造（割れ目）や人工的なボーリング（地面に穴をあけること）などによって、温泉として地上にわき出てきます。"
+      },
+      {
+        "title": "起潮力",
+        "edition": "日本大百科全書(ニッポニカ)",
+        "loc": "https://kotobank.jp/word/%E8%B5%B7%E6%BD%AE%E5%8A%9B-51025?worker=ee2e653a",
+        "supports": "月や太陽の引力によって海水が移動し潮汐が起こる",
+        "quote": "月や太陽の引力の方向と大きさが 地球 上の各 地点 で少しずつ異なるため、 海水 の移動や地球の 変形 が生じ、潮汐(ちょうせき)がおこる。"
+      },
+      {
+        "title": "偏西風（へんせいふう）、偏東風（へんとうふう）って何？",
+        "edition": "気象庁 はれるんランド",
+        "loc": "https://www.jma.go.jp/jma/kids/kids/faq/a3_03.html?worker=ee2e653b",
+        "supports": "偏西風は温度差と地球の自転によって吹く",
+        "quote": "地球の北極・南極に近づくほど寒く、赤道付近に近づくほど暖かいために起こる「温度差」と「地球の自転」という2つの原因でふきます。"
+      }
+    ]
+  },
+  {
+    "id": "sci-weather3-0015",
+    "unit": "sci-weather3",
+    "subject": "science",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "大雨や大雪などで重大な災害が起こるおそれがあるとき、警戒を呼びかけて発表する区分を何というか。",
+    "answer": 2,
+    "rev": 1,
+    "tags": [],
+    "choices": [
+      "気象通報",
+      "天気予報",
+      "気象警報",
+      "気象注意報"
+    ],
+    "why": "気象警報には、大雪による重大な災害への警戒を呼びかける種類がある。",
+    "distractorNotes": [
+      "気象通報は、観測の解析結果や予報などをラジオや無線で知らせるものである。",
+      "天気予報は、ある地域の天気の変化を予測して知らせるものである。",
+      "気象注意報は、災害のおそれがあるときに注意を呼びかけるものである。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-31"
+    },
+    "source": [
+      {
+        "title": "気象警報・注意報の種類",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/bosai/warning_kind.html?trial=1",
+        "supports": "重大な災害のおそれがあるときに警戒を呼びかける。",
+        "quote": "警報とは、重大な災害が起こるおそれのあるときに警戒を呼びかけて行う予報です。"
+      },
+      {
+        "title": "気象警報・注意報の種類",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/bosai/warning_kind.html?trial=1",
+        "supports": "注意報は災害のおそれがあるとき注意を呼びかける",
+        "quote": "注意報とは、災害が起こるおそれのあるときに注意を呼びかけて行う予報です。"
+      },
+      {
+        "title": "気象警報・注意報の種類",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/bosai/warning_kind.html?trial=1",
+        "supports": "大雪警報は大雪による重大な災害のおそれが予想されるときに発表する",
+        "quote": "大雪警報は、降雪や積雪による住家等の被害や交通障害など、大雪により重大な災害が発生するおそれがあると予想したときに発表します。"
+      },
+      {
+        "title": "気象通報",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/気象通報",
+        "supports": "気象通報は観測の解析結果や予報などをラジオなどで知らせるものである。",
+        "quote": "気象庁 ・ 管区気象台 から 気象観測 の解析結果・ 予報 ・ 警報 などを一般の人や 特定 の 機関 ・ 団体 などに知らせること。"
+      },
+      {
+        "title": "天気予報",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/天気予報",
+        "supports": "天気予報はある地域の天気の変化を予測して知らせるものである。",
+        "quote": "ある地域の天気の変化を予測し、知らせること。"
+      }
+    ]
+  }
+]

@@ -1,0 +1,941 @@
+[
+  {
+    "id": "sci-weather2-0001",
+    "unit": "sci-weather2",
+    "subject": "science",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "空気が周囲から受ける圧力が小さくなり、体積が大きくなることを何というか。",
+    "answer": 1,
+    "rev": 1,
+    "tags": [],
+    "choices": [
+      "圧縮",
+      "膨張",
+      "凝結",
+      "蒸発"
+    ],
+    "why": "上空へ動く空気は、まわりの圧力が低くなると膨張し、温度が下がる。",
+    "distractorNotes": [
+      "圧縮は物体の体積が小さくなることである。",
+      "凝結は水蒸気が水に変わることである。",
+      "蒸発は液体が気体になることである。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-31"
+    },
+    "source": [
+      {
+        "title": "膨張",
+        "edition": "日本大百科全書(ニッポニカ)",
+        "loc": "https://kotobank.jp/word/%E8%86%A8%E5%BC%B5-628218?trial=1",
+        "supports": "物体の体積が条件変化によって増加することを膨張という",
+        "quote": "物体の体積が条件変化によって増加すること。"
+      },
+      {
+        "title": "凝結",
+        "edition": "日本大百科全書(ニッポニカ)",
+        "loc": "https://kotobank.jp/word/%E5%87%9D%E7%B5%90-52577?trial=2",
+        "supports": "大気中の水蒸気が水に変わることを凝結という",
+        "quote": "大気現象としては、大気中の 水蒸気 が水に変わることで"
+      },
+      {
+        "title": "蒸発",
+        "edition": "日本大百科全書(ニッポニカ)",
+        "loc": "https://kotobank.jp/word/%E8%92%B8%E7%99%BA-79719?trial=2",
+        "supports": "液体の表面からの気化を蒸発という",
+        "quote": "気化が液体の表面からおこる場合が蒸発であり"
+      },
+      {
+        "title": "圧縮",
+        "edition": "精選版 日本国語大辞典",
+        "loc": "https://kotobank.jp/word/%E5%9C%A7%E7%B8%AE-392",
+        "supports": "圧縮は圧力を加えて物体を押し縮めることである",
+        "quote": "圧力を加えて、 物体 を押し縮めること。"
+      },
+      {
+        "title": "新潟県の気象の特徴",
+        "edition": "新潟地方気象台",
+        "loc": "https://www.data.jma.go.jp/niigata/menu/bousai/met_character.html",
+        "supports": "上昇した空気は上空ほど気圧が低いため膨張し温度が下がる",
+        "quote": "上空ほど気圧が低いため、上昇した空気は膨張し、温度が下がります"
+      }
+    ]
+  },
+  {
+    "id": "sci-weather2-0002",
+    "unit": "sci-weather2",
+    "subject": "science",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "雲のでき方に関して、大気中の水蒸気が水に変わることを何というか。",
+    "rev": 1,
+    "tags": [],
+    "choices": [
+      "蒸発",
+      "凝結",
+      "融解",
+      "凝固"
+    ],
+    "answer": 1,
+    "why": "凝結は、水蒸気が冷やされて水滴になる変化で、雲ができるもとになる。",
+    "distractorNotes": [
+      "蒸発は、液体が気体になる変化である。",
+      "融解は、固体が液体になる変化である。",
+      "凝固は、液体が固体になる変化である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-31"
+    },
+    "source": [
+      {
+        "title": "凝結",
+        "edition": "日本大百科全書(ニッポニカ)",
+        "loc": "https://kotobank.jp/word/%E5%87%9D%E7%B5%90-52577?task=task_d43d14f41655",
+        "supports": "大気中の水蒸気が水に変わることを凝結といい、雲になる。",
+        "quote": "大気現象としては、大気中の 水蒸気 が水に変わることで、地物の表面で凝結して露となり、空間で凝結して霧や雲となる。"
+      },
+      {
+        "title": "蒸発",
+        "edition": "化学辞典 第2版",
+        "loc": "https://kotobank.jp/word/%E8%92%B8%E7%99%BA?task=task_d43d14f41655",
+        "supports": "蒸発は液体の表面で液体が蒸気になる変化である。",
+        "quote": "液体の表面で液体が蒸気に変化すること"
+      },
+      {
+        "title": "融解",
+        "edition": "百科事典マイペディア",
+        "loc": "https://kotobank.jp/word/%E8%9E%8D%E8%A7%A3?task=task_d43d14f41655",
+        "supports": "融解は固体が液体になる現象である。",
+        "quote": "固体が熱せられて液体になる現象。"
+      },
+      {
+        "title": "凝固",
+        "edition": "化学辞典 第2版",
+        "loc": "https://kotobank.jp/word/%E5%87%9D%E5%9B%BA?task=task_d43d14f41655",
+        "supports": "凝固は液相から固相への変化である。",
+        "quote": "液相から固相に変化する 相転移 をいう"
+      }
+    ]
+  },
+  {
+    "id": "sci-weather2-0003",
+    "unit": "sci-weather2",
+    "subject": "science",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "地面が強く熱せられ、その上の空気が暖まって浮力を受けるとき、生じやすい流れを何というか。",
+    "rev": 1,
+    "tags": [],
+    "choices": [
+      "下降気流",
+      "上層風",
+      "上昇気流",
+      "季節風"
+    ],
+    "answer": 2,
+    "why": "上昇気流は、たとえば暖められた空気のかたまりが浮力によって上がるときに生じる。",
+    "distractorNotes": [
+      "下降気流は、空気が下方に向かう流れである。",
+      "上層風は、地表から約1000 m以上の大気の上層を吹く風である。",
+      "季節風は、季節が変わると風向がほぼ反対になる風である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-31"
+    },
+    "source": [
+      {
+        "title": "上昇気流",
+        "edition": "日本大百科全書(ニッポニカ)",
+        "loc": "https://kotobank.jp/word/%E4%B8%8A%E6%98%87%E6%B0%97%E6%B5%81-79346?task=task_d43d14f41655",
+        "supports": "上昇気流は上向き、下降気流は下向きの空気の運動である。",
+        "quote": "上方に向かう空気の運動。下方に向かう運動は下降 気流 という。"
+      },
+      {
+        "title": "上層風",
+        "edition": "精選版 日本国語大辞典",
+        "loc": "https://kotobank.jp/word/%E4%B8%8A%E5%B1%A4%E9%A2%A8-293656?task=task_d43d14f41655",
+        "supports": "上層風は地表から約1000メートル以上を吹く風である。",
+        "quote": "大気 の 上層 、 地表 から約一〇〇〇メートル以上を吹く風。"
+      },
+      {
+        "title": "季節風",
+        "edition": "最新 地学事典",
+        "loc": "https://kotobank.jp/word/%E5%AD%A3%E7%AF%80%E9%A2%A8?task=task_d43d14f41655",
+        "supports": "季節風は季節が変わると風向がほぼ反対になる風である。",
+        "quote": "季節が変わると風向がほぼ反対になるような風のこと。"
+      },
+      {
+        "title": "上昇気流",
+        "edition": "日本大百科全書(ニッポニカ)",
+        "loc": "https://kotobank.jp/word/%E4%B8%8A%E6%98%87%E6%B0%97%E6%B5%81-79346?task=task_d43d14f41655",
+        "supports": "暖められた空気塊が浮力で上昇するとき上昇気流が生じる。",
+        "quote": "暖められた空気塊が浮力で上昇したとき。"
+      }
+    ]
+  },
+  {
+    "id": "sci-weather2-0004",
+    "unit": "sci-weather2",
+    "subject": "science",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "地表付近に細かな水滴が多数浮かび、視界が悪くなる現象のうち、気象観測で視程が1 km未満のものを何というか。",
+    "rev": 1,
+    "tags": [],
+    "choices": [
+      "霧",
+      "霜",
+      "もや",
+      "黄砂"
+    ],
+    "answer": 0,
+    "why": "霧は視程が1 km未満の場合で、1 km以上の場合のもやと区別する。",
+    "distractorNotes": [
+      "霜は、大気中の水蒸気から地面や地物に生じた氷の結晶である。",
+      "もやは、小さな水滴などが浮かび水平視程が1 km以上の現象である。",
+      "黄砂は、大陸から吹き上げられた砂じんが空中に飛ぶ現象である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-31"
+    },
+    "source": [
+      {
+        "title": "霧",
+        "edition": "日本大百科全書(ニッポニカ)",
+        "loc": "https://kotobank.jp/word/%E9%9C%A7-53566?task=task_d43d14f41655",
+        "supports": "霧は地表付近に微水滴が浮かび視程が1 km未満になる現象である。",
+        "quote": "地表付近で大気中に多数の微水滴が浮かんでいて、視界を悪くする現象。気象観測では視程が1キロメートル未満になった場合を霧とよび"
+      },
+      {
+        "title": "気象月表の解説",
+        "edition": "気象庁 福岡管区気象台",
+        "loc": "https://www.data.jma.go.jp/fukuoka/chosa/kaisetsu.html?task=task_d43d14f41655",
+        "supports": "霜は大気中の水蒸気から生じ地面や地物に付着する氷の結晶である。",
+        "quote": "大気中の水蒸気が昇華して、地面または地物に付着した氷の結晶。"
+      },
+      {
+        "title": "気象月表の解説",
+        "edition": "気象庁 福岡管区気象台",
+        "loc": "https://www.data.jma.go.jp/fukuoka/chosa/kaisetsu.html?task=task_d43d14f41655",
+        "supports": "もやは小さな水滴などが浮かび水平視程が1 km以上の現象である。",
+        "quote": "ごく小さい水滴または湿った吸湿性の粒子が大気中に浮遊している現象。水平視程は１ｋｍ以上の場合をいう。"
+      },
+      {
+        "title": "気象月表の解説",
+        "edition": "気象庁 福岡管区気象台",
+        "loc": "https://www.data.jma.go.jp/fukuoka/chosa/kaisetsu.html?task=task_d43d14f41655",
+        "supports": "黄砂は大陸の黄土地帯から吹き上げられた砂じんが空中に飛揚する現象である。",
+        "quote": "主として大陸の黄土地帯で吹き上げられた多量の砂じんが空中に飛揚し、天空一面を覆い、徐々に降下する現象。"
+      }
+    ]
+  },
+  {
+    "id": "sci-weather2-0005",
+    "unit": "sci-weather2",
+    "subject": "science",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "大気中の水蒸気が雨や雪などとなって地上に落ちる現象を何というか。",
+    "rev": 1,
+    "tags": [],
+    "choices": [
+      "蒸発",
+      "蒸散",
+      "凝結",
+      "降水"
+    ],
+    "answer": 3,
+    "why": "降水には雨や雪があり、水蒸気が凝結してできた雲から降るものがある。",
+    "distractorNotes": [
+      "蒸発は、液体が気体になる変化である。",
+      "蒸散は、植物の体から水が水蒸気となって出る現象である。",
+      "凝結は、水蒸気が水になる変化である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-31"
+    },
+    "source": [
+      {
+        "title": "降水",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/%E9%99%8D%E6%B0%B4-62395?task=task_d43d14f41655",
+        "supports": "降水は水蒸気が雨や雪などになって地上に落下する現象である。",
+        "quote": "大気中の 水蒸気 が 雨 や 雪 などになって 地上 に落下する 現象"
+      },
+      {
+        "title": "蒸発",
+        "edition": "化学辞典 第2版",
+        "loc": "https://kotobank.jp/word/%E8%92%B8%E7%99%BA?task=task_d43d14f41655",
+        "supports": "蒸発は液体の表面で液体が蒸気になる変化である。",
+        "quote": "液体の表面で液体が蒸気に変化すること"
+      },
+      {
+        "title": "蒸散",
+        "edition": "日本大百科全書(ニッポニカ)",
+        "loc": "https://kotobank.jp/word/%E8%92%B8%E6%95%A3?task=task_d43d14f41655",
+        "supports": "蒸散は植物中の水が水蒸気となり植物体の表面から大気中に放出される現象である。",
+        "quote": "植物中の水が、水蒸気となって植物体の 表面 から大気中に放出される現象"
+      },
+      {
+        "title": "凝結",
+        "edition": "日本大百科全書(ニッポニカ)",
+        "loc": "https://kotobank.jp/word/%E5%87%9D%E7%B5%90-52577?task=task_d43d14f41655",
+        "supports": "大気中の水蒸気が水に変わることを凝結といい、雲になる。",
+        "quote": "大気現象としては、大気中の 水蒸気 が水に変わることで、地物の表面で凝結して露となり、空間で凝結して霧や雲となる。"
+      },
+      {
+        "title": "水",
+        "edition": "日本大百科全書(ニッポニカ)",
+        "loc": "https://kotobank.jp/word/%E6%B0%B4-138560?task=task_d43d14f41655",
+        "supports": "蒸発した水蒸気は凝結して雲となり雨や雪になる。",
+        "quote": "蒸発した水蒸気は凝結して雲となり、さらに雨や雪となって"
+      }
+    ]
+  },
+  {
+    "id": "sci-weather2-0006",
+    "unit": "sci-weather2",
+    "subject": "science",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "海の水が蒸発して雲になり、雨や雪として降って海へもどる、この一連の動きを何というか。",
+    "rev": 1,
+    "tags": [],
+    "choices": [
+      "水の蒸発",
+      "水の循環",
+      "水の浸透",
+      "水の凝結"
+    ],
+    "answer": 1,
+    "why": "水の循環では、蒸発や降水などを通じて水が海や陸、大気の間を移る。",
+    "distractorNotes": [
+      "水の蒸発は、液体の水が水蒸気になる変化である。",
+      "水の浸透は、地表の水が地中に入りこむ現象である。",
+      "水の凝結は、水蒸気が液体の水になる変化である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-31"
+    },
+    "source": [
+      {
+        "title": "水",
+        "edition": "日本大百科全書(ニッポニカ)",
+        "loc": "https://kotobank.jp/word/%E6%B0%B4-138560?task=task_d43d14f41655",
+        "supports": "地球上の水は様々な存在形態で水循環の一部として関連している。",
+        "quote": "このように水は地球上でさまざまな存在形態をとるが、それらは独立して存在するものではなく、地球上の水循環の一部として、相互に関連している。"
+      },
+      {
+        "title": "水",
+        "edition": "日本大百科全書(ニッポニカ)",
+        "loc": "https://kotobank.jp/word/%E6%B0%B4-138560?task=task_d43d14f41655",
+        "supports": "蒸発した水蒸気は凝結して雲となり雨や雪になる。",
+        "quote": "蒸発した水蒸気は凝結して雲となり、さらに雨や雪となって"
+      },
+      {
+        "title": "蒸発",
+        "edition": "化学辞典 第2版",
+        "loc": "https://kotobank.jp/word/%E8%92%B8%E7%99%BA?task=task_d43d14f41655",
+        "supports": "蒸発は液体の表面で液体が蒸気になる変化である。",
+        "quote": "液体の表面で液体が蒸気に変化すること"
+      },
+      {
+        "title": "浸透",
+        "edition": "最新 地学事典",
+        "loc": "https://kotobank.jp/word/%E6%B5%B8%E9%80%8F-82300?task=task_d43d14f41655",
+        "supports": "浸透は地表水が地中に浸入する現象である。",
+        "quote": "降水や河川水などの 地表水 が地表面から地中に浸入する現象。"
+      },
+      {
+        "title": "凝結",
+        "edition": "日本大百科全書(ニッポニカ)",
+        "loc": "https://kotobank.jp/word/%E5%87%9D%E7%B5%90-52577?task=task_d43d14f41655",
+        "supports": "大気中の水蒸気が水に変わることを凝結といい、雲になる。",
+        "quote": "大気現象としては、大気中の 水蒸気 が水に変わることで、地物の表面で凝結して露となり、空間で凝結して霧や雲となる。"
+      },
+      {
+        "title": "水",
+        "edition": "日本大百科全書(ニッポニカ)",
+        "loc": "https://kotobank.jp/word/%E6%B0%B4-138560?task=task_d43d14f41655",
+        "supports": "海から太陽エネルギーによって水が蒸発する。",
+        "quote": "地球上の水の大部分を貯留している海からは、太陽エネルギーによって絶えず蒸発が行われる。"
+      },
+      {
+        "title": "水",
+        "edition": "日本大百科全書(ニッポニカ)",
+        "loc": "https://kotobank.jp/word/%E6%B0%B4-138560?task=task_d43d14f41655",
+        "supports": "蒸発した水蒸気は雲になり、雨や雪となって海上に落下する。",
+        "quote": "蒸発した水蒸気は凝結して雲となり、さらに雨や雪となって、その90％近くは直接海上へ落下する。"
+      }
+    ]
+  },
+  {
+    "id": "sci-weather2-0007",
+    "unit": "sci-weather2",
+    "subject": "science",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "気温や湿りけなどの性質が水平方向にほぼ一様な、広い範囲にわたる空気のかたまりを何というか。",
+    "rev": 1,
+    "tags": [],
+    "choices": [
+      "気流",
+      "気圧",
+      "気団",
+      "前線"
+    ],
+    "answer": 2,
+    "why": "気団は、広い地表面の上に空気が長くとどまり、熱や水蒸気をやりとりして形成される。",
+    "distractorNotes": [
+      "気流は、大気の流れである。",
+      "気圧は、大気の重さによって生じる圧力である。",
+      "前線は、性質の異なる空気の境界が地表と交わる線である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-31"
+    },
+    "source": [
+      {
+        "title": "気団",
+        "edition": "ブリタニカ国際大百科事典 小項目事典",
+        "loc": "https://kotobank.jp/word/%E6%B0%97%E5%9B%A3-50997?task=task_d43d14f41655",
+        "supports": "気団は気温や湿度などが水平方向にほぼ一様な空気塊である。",
+        "quote": "気温や湿度などの気象要素の性質が水平方向にほぼ一様な空気塊。"
+      },
+      {
+        "title": "気流",
+        "edition": "普及版 字通",
+        "loc": "https://kotobank.jp/word/%E6%B0%97%E6%B5%81-53758?task=task_d43d14f41655",
+        "supports": "気流は大気の流れである。",
+        "quote": "【気流】きりゆう  \n          \n               \n                        大気の流れ。"
+      },
+      {
+        "title": "気圧",
+        "edition": "最新 地学事典",
+        "loc": "https://kotobank.jp/word/%E6%B0%97%E5%9C%A7?task=task_d43d14f41655",
+        "supports": "気圧は大気の重さに対応する圧力である。",
+        "quote": "大気の圧力。単位面積の鉛直コラムに含まれる空気の質量に，重力加速度を乗じたものに等しい。"
+      },
+      {
+        "title": "前線",
+        "edition": "ブリタニカ国際大百科事典 小項目事典",
+        "loc": "https://kotobank.jp/word/%E5%89%8D%E7%B7%9A?task=task_d43d14f41655",
+        "supports": "前線は性質が異なる気団の境界面と地表面の交わる線である。",
+        "quote": "温度，湿度など性質の異なる二つの気団の接触する不連続面と地表面の交わる線。"
+      },
+      {
+        "title": "気団",
+        "edition": "最新 地学事典",
+        "loc": "https://kotobank.jp/word/%E6%B0%97%E5%9B%A3-50997?task=task_d43d14f41655",
+        "supports": "気団はほぼ一様な地表上で長期間滞留する大気と地表との熱や水蒸気の授受で形成される。",
+        "quote": "ほぼ一様な性質の地球表面上に大気が長期間滞留するときに，大気と地球表面との熱・水蒸気などの授受によって形成される。"
+      }
+    ]
+  },
+  {
+    "id": "sci-weather2-0008",
+    "unit": "sci-weather2",
+    "subject": "science",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "冷たい空気と暖かい空気の大きなかたまりが接してできる、2つを分ける境目の面を何というか。",
+    "answer": 2,
+    "rev": 1,
+    "tags": [],
+    "choices": [
+      "等圧面",
+      "地表面",
+      "前線面",
+      "水平面"
+    ],
+    "why": "前線面は、冷たい空気と暖かい空気の大きなかたまりの境目の面である。",
+    "distractorNotes": [
+      "等圧面は気圧の等しい点を通る面である。",
+      "地表面は地球の表面である。",
+      "水平面は鉛直方向と直角な平面である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-31"
+    },
+    "source": [
+      {
+        "title": "前線",
+        "edition": "日本大百科全書(ニッポニカ)",
+        "loc": "https://kotobank.jp/word/%E5%89%8D%E7%B7%9A-88470?trial=1",
+        "supports": "冷たい気団と暖かい気団の境界を前線面という",
+        "quote": "密度の大きい（冷たい）気団と、密度の小さい（暖かい）気団との境界を、前面または前線面とよぶ"
+      },
+      {
+        "title": "高層天気図",
+        "edition": "日本大百科全書(ニッポニカ)",
+        "loc": "https://kotobank.jp/word/%E9%AB%98%E5%B1%A4%E5%A4%A9%E6%B0%97%E5%9B%B3-62597?source=r11revision",
+        "supports": "等圧面は気圧の等しい面である",
+        "quote": "等圧面とは気圧の等しい面をいう。"
+      },
+      {
+        "title": "地表",
+        "edition": "精選版 日本国語大辞典",
+        "loc": "https://kotobank.jp/word/%E5%9C%B0%E8%A1%A8-564471?source=r11fix",
+        "supports": "地表は地球の表面である",
+        "quote": "地球の表面。土地の表面。地面。"
+      },
+      {
+        "title": "水平面",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/%E6%B0%B4%E5%B9%B3%E9%9D%A2-83146?source=r11fix",
+        "supports": "水平面は鉛直方向と直角な平面である",
+        "quote": "鉛直 方向 と 直角 な 平面 。"
+      }
+    ]
+  },
+  {
+    "id": "sci-weather2-0009",
+    "unit": "sci-weather2",
+    "subject": "science",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "性質の異なる、冷たい空気のかたまりと暖かい空気のかたまりが接する面と地表との境界線を何というか。",
+    "rev": 1,
+    "tags": [],
+    "choices": [
+      "等温線",
+      "等圧線",
+      "収束線",
+      "前線"
+    ],
+    "answer": 3,
+    "why": "前線は、性質の異なる空気の境界が地表に交わる線で、降水を伴うことが多い。",
+    "distractorNotes": [
+      "等温線は、気温が等しい地点を結んだ線である。",
+      "等圧線は、気圧が等しい地点を結んだ線である。",
+      "収束線は、風が集まっているところを結んだ線である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-31"
+    },
+    "source": [
+      {
+        "title": "前線",
+        "edition": "ブリタニカ国際大百科事典 小項目事典",
+        "loc": "https://kotobank.jp/word/%E5%89%8D%E7%B7%9A?task=task_d43d14f41655",
+        "supports": "前線は性質が異なる気団の境界面と地表面の交わる線である。",
+        "quote": "温度，湿度など性質の異なる二つの気団の接触する不連続面と地表面の交わる線。"
+      },
+      {
+        "title": "等温線",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/%E7%AD%89%E6%B8%A9%E7%B7%9A-103162?task=task_d43d14f41655",
+        "supports": "等温線は気温が等しい地点を結んだ線である。",
+        "quote": "天気図 上で、 気温 の等しい 地点 を結んだ 曲線 。"
+      },
+      {
+        "title": "等圧線",
+        "edition": "精選版 日本国語大辞典",
+        "loc": "https://kotobank.jp/word/%E7%AD%89%E5%9C%A7%E7%B7%9A-103038?task=task_d43d14f41655",
+        "supports": "等圧線は気圧が等しい地点を連ねた線である。",
+        "quote": "天気図上で、気圧の等しい地点を連ねた線。"
+      },
+      {
+        "title": "気圧配置　気団・前線・気圧配置・天気図・気圧系の発達、移動に関する用語",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi3.html?task=task_d43d14f41655",
+        "supports": "収束線は風が収束しているところを結んだ線である。",
+        "quote": "収束線\n \n\n     \n\n \n\n     \n風が収束しているところを結んだ線。"
+      },
+      {
+        "title": "気圧配置　気団・前線・気圧配置・天気図・気圧系の発達、移動に関する用語",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi3.html?task=task_d43d14f41655",
+        "supports": "前線は寒気団と暖気団の境界線で降水を伴うことが多い。",
+        "quote": "寒気団と暖気団との境界線で、風向、風速の変化や降水を伴っていることが多い。"
+      }
+    ]
+  },
+  {
+    "id": "sci-weather2-0010",
+    "unit": "sci-weather2",
+    "subject": "science",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "冷たい空気が暖かい空気の下にもぐりこみ、暖かい空気をおし上げながら進んでできる前線を何というか。",
+    "answer": 3,
+    "rev": 1,
+    "tags": [],
+    "choices": [
+      "温暖前線",
+      "停滞前線",
+      "閉塞前線",
+      "寒冷前線"
+    ],
+    "why": "寒冷前線は冷たい空気が暖かい空気の下にもぐりこみ、暖かい空気をおし上げながら進む前線である。",
+    "distractorNotes": [
+      "温暖前線は暖かい空気が冷たい空気の側へ進む前線である。",
+      "停滞前線はほとんど移動しない前線である。",
+      "閉塞前線は寒冷前線が温暖前線に追いついてできる前線である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-31"
+    },
+    "source": [
+      {
+        "title": "気圧配置　気団・前線・気圧配置・天気図・気圧系の発達、移動に関する用語",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi3.html?trial=1",
+        "supports": "暖気団側へ移動する前線は寒冷前線である",
+        "quote": "暖気団側へ移動する前線。通常、前線の通過後に気温が下がる。"
+      },
+      {
+        "title": "気圧配置　気団・前線・気圧配置・天気図・気圧系の発達、移動に関する用語",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi3.html?trial=1",
+        "supports": "温暖前線は寒気団側へ移動する",
+        "quote": "寒気団側へ移動する前線。通常、前線の通過後に気温が上がる。"
+      },
+      {
+        "title": "気圧配置　気団・前線・気圧配置・天気図・気圧系の発達、移動に関する用語",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi3.html?trial=1",
+        "supports": "停滞前線はほぼ同じ位置にとどまる",
+        "quote": "ほぼ同じ位置にとどまっている前線。"
+      },
+      {
+        "title": "気圧配置　気団・前線・気圧配置・天気図・気圧系の発達、移動に関する用語",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi3.html?trial=1",
+        "supports": "閉塞前線は寒冷前線が温暖前線に追いついた前線である",
+        "quote": "寒冷前線の移動が速くなり温暖前線に追いついた前線。"
+      },
+      {
+        "title": "長野県の気候",
+        "edition": "長野地方気象台",
+        "loc": "https://www.data.jma.go.jp/nagano/shosai/kikou/kikou.html",
+        "supports": "寒冷前線は冷たい空気が暖かい空気の下にもぐり込み、暖かい空気を押し上げながら移動する前線である",
+        "quote": "寒冷前線 :冷たく重たい空気が、暖かい空気の下にもぐり込み暖かい空気の方へ移動する前線です。暖かい空気は急激に押し上げられる"
+      }
+    ]
+  },
+  {
+    "id": "sci-weather2-0011",
+    "unit": "sci-weather2",
+    "subject": "science",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "暖かい空気が冷たい空気の上にはい上がりながら進んでできる前線を何というか。",
+    "rev": 1,
+    "tags": [],
+    "choices": [
+      "寒冷前線",
+      "温暖前線",
+      "停滞前線",
+      "梅雨前線"
+    ],
+    "answer": 1,
+    "why": "温暖前線は、暖かい空気が冷たい空気の上にはい上がりながら進む前線である。",
+    "distractorNotes": [
+      "寒冷前線は、冷たい空気が暖かい空気の下にもぐりこんで進む前線である。",
+      "停滞前線は、ほとんど動かない前線である。",
+      "梅雨前線は、梅雨のころに日本付近に停滞する前線である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-31"
+    },
+    "source": [
+      {
+        "title": "温暖前線",
+        "edition": "最新 地学事典",
+        "loc": "https://kotobank.jp/word/%E6%B8%A9%E6%9A%96%E5%89%8D%E7%B7%9A?task=task_d43d14f41655",
+        "supports": "温暖前線は温暖な空気が寒冷な空気の上にはい上がる前線である。",
+        "quote": "温帯低気圧の東側で温暖な空気が寒冷な空気の上にはい上がって降水をもたらす前線。"
+      },
+      {
+        "title": "寒冷前線",
+        "edition": "最新 地学事典",
+        "loc": "https://kotobank.jp/word/%E5%AF%92%E5%86%B7%E5%89%8D%E7%B7%9A?task=task_d43d14f41655",
+        "supports": "寒冷前線では寒冷な空気が温暖な空気の下へ進む。",
+        "quote": "温帯低気圧の南西側で寒冷な空気が温暖な空気の下に進入し，暖気を押し上げ降水をもたらす前線。"
+      },
+      {
+        "title": "気圧配置　気団・前線・気圧配置・天気図・気圧系の発達、移動に関する用語",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi3.html?task=task_d43d14f41655",
+        "supports": "停滞前線はほぼ同じ位置にとどまる前線である。",
+        "quote": "停滞前線\n \n\n     \n\n \n\n     \nほぼ同じ位置にとどまっている前線。"
+      },
+      {
+        "title": "気圧配置　気団・前線・気圧配置・天気図・気圧系の発達、移動に関する用語",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi3.html?task=task_d43d14f41655",
+        "supports": "温暖前線の通過後は通常気温が上がる。",
+        "quote": "温暖前線\n \n\n     \n\n \n\n     \n寒気団側へ移動する前線。通常、前線の通過後に気温が上がる。"
+      },
+      {
+        "title": "梅雨前線",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/梅雨前線",
+        "supports": "梅雨前線は梅雨のころに日本付近に停滞する前線である。",
+        "quote": "梅雨 の ころ 、 日本 の 南岸 付近にほぼ 東西 に延びて停滞する 前線 。"
+      }
+    ]
+  },
+  {
+    "id": "sci-weather2-0012",
+    "unit": "sci-weather2",
+    "subject": "science",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "ほとんど移動せず、同じ場所にとどまる前線を何というか。",
+    "rev": 1,
+    "tags": [],
+    "choices": [
+      "閉塞前線",
+      "寒冷前線",
+      "停滞前線",
+      "温暖前線"
+    ],
+    "answer": 2,
+    "why": "停滞前線は、ほぼ同じ位置にとどまる前線である。",
+    "distractorNotes": [
+      "閉塞前線は、寒冷前線が温暖前線に追いついてできる前線である。",
+      "寒冷前線は、冷たい空気が暖かい空気の下にもぐりこんで進む前線である。",
+      "温暖前線は、暖かい空気が冷たい空気の上をはい上がって進む前線である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-31"
+    },
+    "source": [
+      {
+        "title": "気圧配置　気団・前線・気圧配置・天気図・気圧系の発達、移動に関する用語",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi3.html?task=task_d43d14f41655",
+        "supports": "停滞前線はほぼ同じ位置にとどまる前線である。",
+        "quote": "停滞前線\n \n\n     \n\n \n\n     \nほぼ同じ位置にとどまっている前線。"
+      },
+      {
+        "title": "梅雨について",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/faq/faq33.html?task=task_d43d14f41655",
+        "supports": "梅雨の時期に梅雨前線という停滞前線が日本付近に見られることが多い。",
+        "quote": "梅雨の時期になると、日本付近の天気図には東西にのびる梅雨前線と呼ばれる停滞前線が描かれることが多くなり"
+      },
+      {
+        "title": "気圧配置　気団・前線・気圧配置・天気図・気圧系の発達、移動に関する用語",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi3.html?task=task_d43d14f41655",
+        "supports": "閉塞前線は寒冷前線が温暖前線に追いついた前線である。",
+        "quote": "閉塞前線\n \n\n     \n\n \n\n     \n寒冷前線の移動が速くなり温暖前線に追いついた前線。"
+      },
+      {
+        "title": "寒冷前線",
+        "edition": "最新 地学事典",
+        "loc": "https://kotobank.jp/word/%E5%AF%92%E5%86%B7%E5%89%8D%E7%B7%9A?task=task_d43d14f41655",
+        "supports": "寒冷前線では寒冷な空気が温暖な空気の下へ進む。",
+        "quote": "温帯低気圧の南西側で寒冷な空気が温暖な空気の下に進入し，暖気を押し上げ降水をもたらす前線。"
+      },
+      {
+        "title": "温暖前線",
+        "edition": "最新 地学事典",
+        "loc": "https://kotobank.jp/word/%E6%B8%A9%E6%9A%96%E5%89%8D%E7%B7%9A?task=task_d43d14f41655",
+        "supports": "温暖前線は温暖な空気が寒冷な空気の上にはい上がる前線である。",
+        "quote": "温帯低気圧の東側で温暖な空気が寒冷な空気の上にはい上がって降水をもたらす前線。"
+      }
+    ]
+  },
+  {
+    "id": "sci-weather2-0013",
+    "unit": "sci-weather2",
+    "subject": "science",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "冷たい空気が暖かい空気の下にもぐりこんで進む境界が、暖かい空気が冷たい空気の上にはい上がって進む境界に追いついてできるものを何というか。",
+    "rev": 1,
+    "tags": [],
+    "choices": [
+      "停滞前線",
+      "温暖前線",
+      "寒冷前線",
+      "閉塞前線"
+    ],
+    "answer": 3,
+    "why": "閉塞前線は、寒冷前線が先に進む温暖前線に追いつくことでできる。",
+    "distractorNotes": [
+      "停滞前線は、ほとんど動かない前線である。",
+      "温暖前線は、暖かい空気が冷たい空気の上をはい上がって進む前線である。",
+      "寒冷前線は、冷たい空気が暖かい空気の下にもぐりこんで進む前線である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-31"
+    },
+    "source": [
+      {
+        "title": "気圧配置　気団・前線・気圧配置・天気図・気圧系の発達、移動に関する用語",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi3.html?task=task_d43d14f41655",
+        "supports": "閉塞前線は寒冷前線が温暖前線に追いついた前線である。",
+        "quote": "閉塞前線\n \n\n     \n\n \n\n     \n寒冷前線の移動が速くなり温暖前線に追いついた前線。"
+      },
+      {
+        "title": "気圧配置　気団・前線・気圧配置・天気図・気圧系の発達、移動に関する用語",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi3.html?task=task_d43d14f41655",
+        "supports": "停滞前線はほぼ同じ位置にとどまる前線である。",
+        "quote": "停滞前線\n \n\n     \n\n \n\n     \nほぼ同じ位置にとどまっている前線。"
+      },
+      {
+        "title": "温暖前線",
+        "edition": "最新 地学事典",
+        "loc": "https://kotobank.jp/word/%E6%B8%A9%E6%9A%96%E5%89%8D%E7%B7%9A?task=task_d43d14f41655",
+        "supports": "温暖前線は温暖な空気が寒冷な空気の上にはい上がる前線である。",
+        "quote": "温帯低気圧の東側で温暖な空気が寒冷な空気の上にはい上がって降水をもたらす前線。"
+      },
+      {
+        "title": "寒冷前線",
+        "edition": "最新 地学事典",
+        "loc": "https://kotobank.jp/word/%E5%AF%92%E5%86%B7%E5%89%8D%E7%B7%9A?task=task_d43d14f41655",
+        "supports": "寒冷前線では寒冷な空気が温暖な空気の下へ進む。",
+        "quote": "温帯低気圧の南西側で寒冷な空気が温暖な空気の下に進入し，暖気を押し上げ降水をもたらす前線。"
+      }
+    ]
+  },
+  {
+    "id": "sci-weather2-0014",
+    "unit": "sci-weather2",
+    "subject": "science",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "強い上向きの空気の流れによって上下方向に大きく発達し、雷を伴うことがある雲を何というか。",
+    "answer": 0,
+    "rev": 1,
+    "tags": [],
+    "choices": [
+      "積乱雲",
+      "積雲",
+      "巻雲",
+      "層雲"
+    ],
+    "why": "積乱雲は強い上向きの空気の流れによって上下方向に大きく発達し、雷を伴うことがある。",
+    "distractorNotes": [
+      "積雲は晴天のときにも見られる雲である。",
+      "巻雲は上層雲に分類される雲である。",
+      "層雲は下層雲に分類される雲である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-31"
+    },
+    "source": [
+      {
+        "title": "積乱雲って どんな雲？",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/tenki_chuui/tenki_chuui_p2.html?trial=1",
+        "supports": "積乱雲は強い上昇気流によって鉛直方向に著しく発達した雲である",
+        "quote": "積乱雲は、強い上昇気流によって鉛直方向に著しく発達した雲です。"
+      },
+      {
+        "title": "雲の形と天気の移り変わりにはどんな関係があるの？",
+        "edition": "気象庁 はれるんランド",
+        "loc": "https://www.jma.go.jp/jma/kids/kids/faq/a2_14.html?trial=1",
+        "supports": "積乱雲は雷を伴うことがある",
+        "quote": "「積乱雲」は積雲が発達した雲で、雷を伴います。"
+      },
+      {
+        "title": "いろいろな雲",
+        "edition": "気象庁",
+        "loc": "https://www.data.jma.go.jp/sapporo/bosai/bosaikyoiku/tenki/t20_iroironakumo.html",
+        "supports": "巻雲は上層雲、層雲は下層雲に分類される",
+        "quote": "上層雲として「巻雲」「巻層雲」「巻積雲」、中層雲として「高積雲」「高層雲」「乱層雲」、下層雲として「層積雲」「積雲」「層雲」「積乱雲」"
+      },
+      {
+        "title": "雲の形と天気の移り変わりにはどんな関係があるの？",
+        "edition": "気象庁 はれるんランド",
+        "loc": "https://www.jma.go.jp/jma/kids/kids/faq/a2_14.html?trial=1",
+        "supports": "積雲は晴天のときにも見られる",
+        "quote": "「層積雲」や「積雲」は晴天の時にも見られます"
+      }
+    ]
+  },
+  {
+    "id": "sci-weather2-0015",
+    "unit": "sci-weather2",
+    "subject": "science",
+    "type": "choice",
+    "kind": "knowledge",
+    "q": "空一面に広がり、太陽が見えなくなるほど厚く、しとしとと長い時間雨を降らせることが多い雲を何というか。",
+    "rev": 1,
+    "tags": [],
+    "choices": [
+      "積乱雲",
+      "乱層雲",
+      "高積雲",
+      "巻層雲"
+    ],
+    "answer": 1,
+    "why": "乱層雲は、高層雲が厚くなってできることが多く、広がると雨や雪がしばらく続くことが多い。",
+    "distractorNotes": [
+      "積乱雲は、強い上昇気流によって鉛直方向に著しく発達する雲である。",
+      "高積雲は、丸みのある雲のかたまりが規則的に並ぶ雲である。",
+      "巻層雲は、広がって厚くなると天気が崩れることが多い雲である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2026-12-31"
+    },
+    "source": [
+      {
+        "title": "雲の形と天気の移り変わりにはどんな関係があるの？",
+        "edition": "気象庁 はれるんランド",
+        "loc": "https://www.jma.go.jp/jma/kids/kids/faq/a2_14.html?task=task_d43d14f41655",
+        "supports": "乱層雲は高層雲が厚くなってできることが多く、空一面に広がると雨や雪がしばらく続くことが多い。",
+        "quote": "「乱層雲」は高層雲が厚くなってできることがおおく、空一面に広がっている時は雨や雪がしばらく降り続けることがおおいです。"
+      },
+      {
+        "title": "積乱雲って どんな雲？",
+        "edition": "気象庁",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/tenki_chuui/tenki_chuui_p2.html?task=task_d43d14f41655",
+        "supports": "積乱雲は強い上昇気流で鉛直方向に著しく発達する。",
+        "quote": "積乱雲は、強い上昇気流によって鉛直方向に著しく発達した雲です。"
+      },
+      {
+        "title": "雲の形と天気の移り変わりにはどんな関係があるの？",
+        "edition": "気象庁 はれるんランド",
+        "loc": "https://www.jma.go.jp/jma/kids/kids/faq/a2_14.html?task=task_d43d14f41655",
+        "supports": "巻層雲などが広がって厚くなると天気が崩れることが多い。",
+        "quote": "「巻層雲」や「巻積雲」が広がって次第に厚くなってくるようだと次第に天気が崩れることがおおいです。"
+      },
+      {
+        "title": "気象の観測を行う場合に",
+        "edition": "気象庁観測部",
+        "loc": "https://www.jma.go.jp/jma/kishou/know/kansoku_guide/kansoku_doc.pdf?source=r11pdf",
+        "supports": "乱層雲は太陽を隠すほど厚く、全天を覆い雨や雪を降らせることが多い。",
+        "quote": "乱層雲　 ほとんど一様でむらの少い暗灰色の層状の雲で、全天をおおい雨または雪を降らせることが多い。この雲の いずれの部分も太陽をかくしてしまうほど厚い。"
+      },
+      {
+        "title": "高積雲",
+        "edition": "デジタル大辞泉",
+        "loc": "https://kotobank.jp/word/高積雲",
+        "supports": "高積雲は丸みのある雲のかたまりが規則的に並ぶ雲である。",
+        "quote": "白色 または 灰色 をした丸みのある雲塊が規則的に並び、ふつう2～7キロの高さに現れる雲。"
+      },
+      {
+        "title": "乱層雲",
+        "edition": "百科事典マイペディア",
+        "loc": "https://kotobank.jp/word/乱層雲",
+        "supports": "乱層雲は地雨（しとしとと降り続く雨）を伴うことが多い。",
+        "quote": "地雨 （しとしとと降り続く雨）を伴うことが多い。"
+      }
+    ]
+  }
+]

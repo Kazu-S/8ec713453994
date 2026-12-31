@@ -8,20 +8,6 @@
     "answer": 2,
     "source": [
       {
-        "title": "化学変化",
-        "edition": "確認日：2026-12-08",
-        "loc": "https://gakusyu.shizuoka-c.ed.jp/science/chu_2/ryushi/Chemicalchange/25.html",
-        "supports": "鉄と硫黄を加熱すると硫化鉄ができる。",
-        "quote": "鉄と硫黄の化合　　鉄　＋　硫　黄　→　硫化鉄"
-      },
-      {
-        "title": "化学変化",
-        "edition": "確認日：2026-12-08",
-        "loc": "https://gakusyu.shizuoka-c.ed.jp/science/chu_2/ryushi/Chemicalchange/25.html",
-        "supports": "鉄と硫黄から硫化鉄ができる。",
-        "quote": "鉄と硫黄の化合　　鉄　＋　硫　黄　→　硫化鉄"
-      },
-      {
         "title": "銅と硫黄の化合実験",
         "edition": "確認日：2026-12-08",
         "loc": "https://www.toyonaka-osa.ed.jp/cms/jh04/handlers/printcontent.cfm?ContentID=1510&EntryCode=6465&GroupID=1&ThisPageURL=https%3A%2F%2Fwww.toyonaka-osa.ed.jp%2Fcms%2Fjh04%2Findex.cfm%2F1%2C1510%2C32%2Chtml",
@@ -29,11 +15,18 @@
         "quote": "銅　＋　硫黄　&rarr;　硫化銅"
       },
       {
-        "title": "化学変化",
-        "edition": "確認日：2026-12-08",
-        "loc": "https://gakusyu.shizuoka-c.ed.jp/science/chu_2/ryushi/Chemicalchange/38.html",
-        "supports": "銅と酸素から酸化銅ができる。",
-        "quote": "銅と酸素の化合　銅　＋　酸　素　→　酸化銅"
+        "title": "硫化鉄",
+        "edition": "日本大百科全書（ニッポニカ）、確認日：2026-12-31",
+        "loc": "https://kotobank.jp/word/%E7%A1%AB%E5%8C%96%E9%89%84-658603",
+        "supports": "鉄と硫黄の加熱によって硫化鉄が得られる。",
+        "quote": "工業的には鉄粉と硫黄をるつぼ中で融解して製造する。"
+      },
+      {
+        "title": "酸化銅",
+        "edition": "ブリタニカ国際大百科事典 小項目事典、確認日：2026-12-31",
+        "loc": "https://kotobank.jp/word/%E9%85%B8%E5%8C%96%E9%8A%85-70443",
+        "supports": "銅の空気中での加熱で酸化銅が生成する。",
+        "quote": "銅を空気中で赤熱するとき生成する。"
       }
     ],
     "rev": 1,
@@ -75,13 +68,6 @@
         "quote": "銅　＋　硫黄　&rarr;　硫化銅"
       },
       {
-        "title": "化学変化",
-        "edition": "確認日：2026-12-08",
-        "loc": "https://gakusyu.shizuoka-c.ed.jp/science/chu_2/ryushi/Chemicalchange/25.html",
-        "supports": "鉄と硫黄から硫化鉄ができる。",
-        "quote": "鉄と硫黄の化合　　鉄　＋　硫　黄　→　硫化鉄"
-      },
-      {
         "title": "銅と硫黄の化合実験",
         "edition": "確認日：2026-12-08",
         "loc": "https://www.toyonaka-osa.ed.jp/cms/jh04/handlers/printcontent.cfm?ContentID=1510&EntryCode=6465&GroupID=1&ThisPageURL=https%3A%2F%2Fwww.toyonaka-osa.ed.jp%2Fcms%2Fjh04%2Findex.cfm%2F1%2C1510%2C32%2Chtml",
@@ -89,11 +75,18 @@
         "quote": "銅　＋　硫黄　&rarr;　硫化銅"
       },
       {
-        "title": "化学変化",
-        "edition": "確認日：2026-12-08",
-        "loc": "https://gakusyu.shizuoka-c.ed.jp/science/chu_2/ryushi/Chemicalchange/38.html",
-        "supports": "銅と酸素から酸化銅ができる。",
-        "quote": "銅と酸素の化合　銅　＋　酸　素　→　酸化銅"
+        "title": "硫化鉄",
+        "edition": "日本大百科全書（ニッポニカ）、確認日：2026-12-31",
+        "loc": "https://kotobank.jp/word/%E7%A1%AB%E5%8C%96%E9%89%84-658603",
+        "supports": "鉄と硫黄の加熱によって硫化鉄が得られる。",
+        "quote": "工業的には鉄粉と硫黄をるつぼ中で融解して製造する。"
+      },
+      {
+        "title": "酸化銅",
+        "edition": "ブリタニカ国際大百科事典 小項目事典、確認日：2026-12-31",
+        "loc": "https://kotobank.jp/word/%E9%85%B8%E5%8C%96%E9%8A%85-70443",
+        "supports": "銅の空気中での加熱で酸化銅が生成する。",
+        "quote": "銅を空気中で赤熱するとき生成する。"
       }
     ],
     "rev": 1,
@@ -128,18 +121,25 @@
     "answer": 3,
     "source": [
       {
-        "title": "化学変化",
-        "edition": "確認日：2026-12-08",
-        "loc": "https://gakusyu.shizuoka-c.ed.jp/science/chu_2/ryushi/Chemicalchange/23.html",
-        "supports": "鉄と硫黄の加熱後の物質に塩酸を加えると硫化水素が発生する。",
-        "quote": "加熱後の物質からは、卵の腐ったような特有の刺激臭がある気体が発生します。 \nこの気体は、有毒な 硫化水素（H ２ S) です。"
+        "title": "硫化鉄",
+        "edition": "日本大百科全書（ニッポニカ）、確認日：2026-12-31",
+        "loc": "https://kotobank.jp/word/%E7%A1%AB%E5%8C%96%E9%89%84-658603",
+        "supports": "鉄と硫黄の加熱によって硫化鉄が得られる。",
+        "quote": "工業的には鉄粉と硫黄をるつぼ中で融解して製造する。"
       },
       {
-        "title": "化学変化",
-        "edition": "確認日：2026-12-08",
-        "loc": "https://gakusyu.shizuoka-c.ed.jp/science/chu_2/ryushi/Chemicalchange/25.html",
-        "supports": "鉄と硫黄から硫化鉄ができる。",
-        "quote": "鉄と硫黄の化合　　鉄　＋　硫　黄　→　硫化鉄"
+        "title": "硫化鉄",
+        "edition": "日本大百科全書（ニッポニカ）、確認日：2026-12-31",
+        "loc": "https://kotobank.jp/word/%E7%A1%AB%E5%8C%96%E9%89%84-658603",
+        "supports": "硫化鉄(II)は無機酸に溶けて硫化水素を発生する。",
+        "quote": "無機酸には溶けて硫化水素を発生するので、硫化水素発生源に用いられる。"
+      },
+      {
+        "title": "キーワード-硫化水素",
+        "edition": "確認日：2026-12-31",
+        "loc": "https://a.yamagata-u.ac.jp/amenity/Keyword/KeywordWeb.aspx?nKeywordID=1594",
+        "supports": "硫化水素は腐卵臭のある有毒な気体。",
+        "quote": "卵の腐ったようなにおいがする有毒の  気体  で  す  。"
       }
     ],
     "rev": 1,
@@ -174,18 +174,18 @@
     "answer": 1,
     "source": [
       {
-        "title": "化学変化",
-        "edition": "確認日：2026-12-08",
-        "loc": "https://gakusyu.shizuoka-c.ed.jp/science/chu_2/ryushi/Chemicalchange/24.html",
-        "supports": "加熱前後の物質について磁石に引きつけられるかを比較する。",
-        "quote": "磁石 \n 塩酸 \n \n \n 加熱前 \n 　灰色　 \n 引きつけられる"
+        "title": "理科3/3",
+        "edition": "文部科学省、確認日：2026-12-31",
+        "loc": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2012/08/15/1324445_06.pdf",
+        "supports": "鉄と硫黄の混合物を熱する前後の物質を磁石で調べる。",
+        "quote": "6 じゅうぶんに冷えてから，熱する前と熱した後の物質を調べる。 (ア)磁石を近づけたり，アルミニウムはくを開いて，ようすを感光器で比べたり，手で感触を比べたりす"
       },
       {
-        "title": "化学変化",
-        "edition": "確認日：2026-12-08",
-        "loc": "https://gakusyu.shizuoka-c.ed.jp/science/chu_2/ryushi/Chemicalchange/20.html",
-        "supports": "混合物中の鉄は磁石に引きつけられる。",
-        "quote": "混合物中の鉄は、磁石に引きつけられます。"
+        "title": "磁石",
+        "edition": "日本大百科全書（ニッポニカ）、確認日：2026-12-31",
+        "loc": "https://kotobank.jp/word/%E7%A3%81%E7%9F%B3-73268",
+        "supports": "磁石は鉄を引きつける。",
+        "quote": "鉄片が磁石に吸引される現象は、磁石のつくる磁界によって鉄片が磁化し、二つの磁石が力を及ぼし合っているのだと説明される。"
       }
     ],
     "rev": 1,
@@ -220,13 +220,6 @@
     "answer": 1,
     "source": [
       {
-        "title": "いろいろな酸化",
-        "edition": "確認日：2026-12-08",
-        "loc": "https://gakusyu.shizuoka-c.ed.jp/science/chu_2/ryushi/sanka/01.html",
-        "supports": "熱や光を出しながら酸化することを燃焼という。",
-        "quote": "熱や光を出しながら酸化することを燃焼といいます。"
-      },
-      {
         "title": "78期生 冬休みの宿題パワポ ～化学編～",
         "edition": "確認日：2026-12-08",
         "loc": "https://www.sakai.ed.jp/sakai100/download/document/10003575?tm=20251209161736",
@@ -246,6 +239,13 @@
         "loc": "https://kotobank.jp/word/%E8%92%B8%E7%99%BA-79719",
         "supports": "蒸発は液体が表面から気化する現象である。",
         "quote": "液体 がその 表面 から 気化 する 現象"
+      },
+      {
+        "title": "燃焼",
+        "edition": "改訂新版 世界大百科事典、確認日：2026-12-31",
+        "loc": "https://kotobank.jp/word/%E7%87%83%E7%84%BC-111681",
+        "supports": "燃焼は酸素などの酸化剤との化学反応で熱や光のエネルギーを放出する現象。",
+        "quote": "物質が酸素などの酸化剤と化学反応を起こして生成物になると同時に，熱や光の形で エネルギー を放出する現象をいう。"
       }
     ],
     "rev": 1,
@@ -257,7 +257,7 @@
       "分解",
       "蒸発"
     ],
-    "why": "熱や光を出しながら酸化することを燃焼という。",
+    "why": "熱や光を出しながら激しく酸素と結びつくことを燃焼という。",
     "distractorNotes": [
       "還元は酸化物から酸素を奪う変化である。",
       "分解は1種類の物質が2種類以上の物質に分かれる変化である。",
@@ -284,13 +284,6 @@
         "quote": "酸化(酸素と結びつくこと)"
       },
       {
-        "title": "いろいろな酸化",
-        "edition": "確認日：2026-12-08",
-        "loc": "https://gakusyu.shizuoka-c.ed.jp/science/chu_2/ryushi/sanka/01.html",
-        "supports": "熱や光を出しながら酸化することを燃焼という。",
-        "quote": "熱や光を出しながら酸化することを燃焼といいます。"
-      },
-      {
         "title": "78期生 冬休みの宿題パワポ ～化学編～",
         "edition": "確認日：2026-12-08",
         "loc": "https://www.sakai.ed.jp/sakai100/download/document/10003575?tm=20251209161736",
@@ -310,6 +303,13 @@
         "loc": "https://kotobank.jp/word/%E8%92%B8%E7%99%BA-79719",
         "supports": "蒸発は液体が表面から気化する現象である。",
         "quote": "液体 がその 表面 から 気化 する 現象"
+      },
+      {
+        "title": "燃焼",
+        "edition": "改訂新版 世界大百科事典、確認日：2026-12-31",
+        "loc": "https://kotobank.jp/word/%E7%87%83%E7%84%BC-111681",
+        "supports": "燃焼は酸素などの酸化剤との化学反応で熱や光のエネルギーを放出する現象。",
+        "quote": "物質が酸素などの酸化剤と化学反応を起こして生成物になると同時に，熱や光の形で エネルギー を放出する現象をいう。"
       }
     ],
     "rev": 1,
@@ -348,11 +348,11 @@
         "quote": "鉄 ＋ 硫黄 →  硫化鉄 \n  化学反応式としては、 Ｆｅ ＋ Ｓ →  ＦｅＳ"
       },
       {
-        "title": "化学変化",
-        "edition": "確認日：2026-12-08",
-        "loc": "https://gakusyu.shizuoka-c.ed.jp/science/chu_2/ryushi/Chemicalchange/25.html",
-        "supports": "鉄と硫黄から硫化鉄ができる。",
-        "quote": "鉄と硫黄の化合　　鉄　＋　硫　黄　→　硫化鉄"
+        "title": "化学反応式（解答）",
+        "edition": "足立区立第六中学校、確認日：2026-12-31",
+        "loc": "https://www.adachi.ed.jp/adach6-j/pdf/korona3rdgraderika02kagakuhannoshiki.pdf",
+        "supports": "鉄と硫黄の化合は Fe + S → FeS で表される。",
+        "quote": "Fe + S → FeS"
       }
     ],
     "rev": 1,
@@ -387,27 +387,6 @@
     "answer": 3,
     "source": [
       {
-        "title": "酸化と還元",
-        "edition": "確認日：2026-12-08",
-        "loc": "https://gakusyu.shizuoka-c.ed.jp/science/chu_2/ryushi/sanka/05.html",
-        "supports": "鉄の酸化で酸化鉄ができる。",
-        "quote": "酸化鉄ができました。"
-      },
-      {
-        "title": "化学変化",
-        "edition": "確認日：2026-12-08",
-        "loc": "https://gakusyu.shizuoka-c.ed.jp/science/chu_2/ryushi/Chemicalchange/25.html",
-        "supports": "鉄と硫黄から硫化鉄ができる。",
-        "quote": "鉄と硫黄の化合　　鉄　＋　硫　黄　→　硫化鉄"
-      },
-      {
-        "title": "化学変化",
-        "edition": "確認日：2026-12-08",
-        "loc": "https://gakusyu.shizuoka-c.ed.jp/science/chu_2/ryushi/Chemicalchange/38.html",
-        "supports": "銅と酸素から酸化銅ができる。",
-        "quote": "銅と酸素の化合　銅　＋　酸　素　→　酸化銅"
-      },
-      {
         "title": "銅と硫黄の化合実験",
         "edition": "確認日：2026-12-08",
         "loc": "https://www.toyonaka-osa.ed.jp/cms/jh04/handlers/printcontent.cfm?ContentID=1510&EntryCode=6465&GroupID=1&ThisPageURL=https%3A%2F%2Fwww.toyonaka-osa.ed.jp%2Fcms%2Fjh04%2Findex.cfm%2F1%2C1510%2C32%2Chtml",
@@ -420,6 +399,20 @@
         "loc": "https://www.sakai.ed.jp/sakai100/download/document/10003575?tm=20251209161736",
         "supports": "スチールウールを空気中で加熱してできる黒色の物質は酸化鉄である。",
         "quote": "②スチールウールを加熱して\nできた黒色の物質は何という物質ですか。\n酸化鉄"
+      },
+      {
+        "title": "硫化鉄",
+        "edition": "日本大百科全書（ニッポニカ）、確認日：2026-12-31",
+        "loc": "https://kotobank.jp/word/%E7%A1%AB%E5%8C%96%E9%89%84-658603",
+        "supports": "鉄と硫黄の加熱によって硫化鉄が得られる。",
+        "quote": "工業的には鉄粉と硫黄をるつぼ中で融解して製造する。"
+      },
+      {
+        "title": "酸化銅",
+        "edition": "ブリタニカ国際大百科事典 小項目事典、確認日：2026-12-31",
+        "loc": "https://kotobank.jp/word/%E9%85%B8%E5%8C%96%E9%8A%85-70443",
+        "supports": "銅の空気中での加熱で酸化銅が生成する。",
+        "quote": "銅を空気中で赤熱するとき生成する。"
       }
     ],
     "rev": 1,
@@ -451,11 +444,11 @@
     "answer": 1,
     "source": [
       {
-        "title": "化学変化",
-        "edition": "確認日：2026-12-08",
-        "loc": "https://gakusyu.shizuoka-c.ed.jp/science/chu_2/ryushi/Chemicalchange/36.html",
-        "supports": "銅は加熱後、黒っぽくなる。",
-        "quote": "加熱後、銅は酸素と化合して酸化銅に変化し、色も黒っぽくなりました。"
+        "title": "酸化銅",
+        "edition": "ブリタニカ国際大百科事典 小項目事典、確認日：2026-12-31",
+        "loc": "https://kotobank.jp/word/%E9%85%B8%E5%8C%96%E9%8A%85-70443",
+        "supports": "銅を空気中で熱すると黒色の酸化銅（II）ができる。",
+        "quote": "銅を空気中で赤熱するとき生成する。黒色ないし黒褐色無定形粉末。"
       }
     ],
     "rev": 1,
@@ -469,9 +462,9 @@
     ],
     "why": "銅は加熱すると酸素と化合して酸化銅になり、黒色になる。",
     "distractorNotes": [
-      "酸化銅は黒色であり、白色ではない。",
-      "酸化銅は黒色であり、黄色ではない。",
-      "酸化銅は黒色であり、青色ではない。"
+      "この実験でできる酸化銅は黒色であり、白色ではない。",
+      "この実験でできる酸化銅は黒色であり、黄色ではない。",
+      "この実験でできる酸化銅は黒色であり、青色ではない。"
     ],
     "checked": {
       "by": "Claude・Codex独立2系統＋出典全件照合",
@@ -491,11 +484,18 @@
     "answer": 2,
     "source": [
       {
-        "title": "酸化銅の還元",
-        "edition": "確認日：2026-12-08",
-        "loc": "https://gakusyu.shizuoka-c.ed.jp/science/chu_2/ryushi/sanka/25.html",
-        "supports": "この実験で石灰水を白くにごらせた気体は二酸化炭素である。",
-        "quote": "二酸化炭素が発生したことが分かります。"
+        "title": "化学反応式（解答）",
+        "edition": "足立区立第六中学校、確認日：2026-12-31",
+        "loc": "https://www.adachi.ed.jp/adach6-j/pdf/korona3rdgraderika02kagakuhannoshiki.pdf",
+        "supports": "酸化銅と炭素の反応で銅と二酸化炭素が生じる。",
+        "quote": "2CuO + C → 2Cu + CO2"
+      },
+      {
+        "title": "石灰水",
+        "edition": "化学辞典 第2版、確認日：2026-12-31",
+        "loc": "https://kotobank.jp/word/%E7%9F%B3%E7%81%B0%E6%B0%B4-547903",
+        "supports": "二酸化炭素により石灰水は白濁する。",
+        "quote": "二酸化炭素を吸収すると炭酸カルシウムが生成するため白濁するので，その検出に用いられる．"
       }
     ],
     "rev": 1,
@@ -509,7 +509,7 @@
     ],
     "why": "二酸化炭素が発生し、石灰水が白くにごる。",
     "distractorNotes": [
-      "酸化銅と炭素の反応で発生するのは二酸化炭素で、一酸化炭素ではない。",
+      "石灰水を白くにごらせる気体は二酸化炭素で、一酸化炭素ではない。",
       "酸化銅と炭素の反応で発生するのは二酸化炭素で、二酸化硫黄ではない。",
       "酸化銅と炭素の反応で発生するのは二酸化炭素で、硫化水素ではない。"
     ],
@@ -530,13 +530,6 @@
     "answer": 1,
     "source": [
       {
-        "title": "酸化銅の還元",
-        "edition": "確認日：2026-12-08",
-        "loc": "https://gakusyu.shizuoka-c.ed.jp/science/chu_2/ryushi/sanka/28.html",
-        "supports": "物質から酸素を取り去る化学変化を還元という。",
-        "quote": "このように物質から酸素を取り去る化学変化を 還元 といいます。"
-      },
-      {
         "title": "78期生 冬休みの宿題パワポ ～化学編～",
         "edition": "確認日：2026-12-08",
         "loc": "https://www.sakai.ed.jp/sakai100/download/document/10003575?tm=20251209161736",
@@ -549,6 +542,13 @@
         "loc": "https://www.sakai.ed.jp/sakai105/weblog/100171024",
         "supports": "化合は２種類以上の物質が結びついて一つの物質になる化学変化である。",
         "quote": "2種類以上の物質が結びついて一つの物質になる「化合」"
+      },
+      {
+        "title": "還元",
+        "edition": "日本大百科全書（ニッポニカ）、確認日：2026-12-31",
+        "loc": "https://kotobank.jp/word/%E9%82%84%E5%85%83-48669",
+        "supports": "物質から酸素を奪うことは還元の意味として扱われてきた。",
+        "quote": "ある物質から酸素を奪う、あるいはある物質を水素化物にすることが還元であるとされた時代もあったが、原子の電子構造と化学的性質との関係が明らかになるにしたがって、電子を受け取ることを還元、電子を与えることを酸化とする定義が定着した。"
       }
     ],
     "rev": 1,
@@ -583,11 +583,11 @@
     "answer": 1,
     "source": [
       {
-        "title": "酸化銅の還元",
-        "edition": "確認日：2026-12-08",
-        "loc": "https://gakusyu.shizuoka-c.ed.jp/science/chu_2/ryushi/sanka/22.html",
-        "supports": "ガラス管を石灰水に入れたまま火を消すと逆流する。",
-        "quote": "ガラス管を石灰水の中に入れたまま火を消すと、石灰水が逆流して危険です。"
+        "title": "理科3/3",
+        "edition": "文部科学省、確認日：2026-12-31",
+        "loc": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2012/08/15/1324445_06.pdf",
+        "supports": "加熱を止める前に石灰水から導管の先を抜き、液の逆流を防ぐ。",
+        "quote": "ストローを石灰水の中に入れたまま火を消すと，石灰水が熱した試験管に流れ込み，試験管が割れる\nことがあるので，必ずストローを石灰水の中から出した後に，ガスバーナーの火を消す。"
       }
     ],
     "rev": 1,
@@ -601,9 +601,9 @@
     ],
     "why": "ガラス管の先を石灰水から抜いてから火を消すと、石灰水の逆流を防げる。",
     "distractorNotes": [
-      "冷めるまでに石灰水が逆流する。",
-      "管を深く入れたまま火を消すと逆流する。",
-      "火を消した後に管を入れたままにすると逆流する。"
+      "冷めるまでに石灰水が逆流するおそれがある。",
+      "管を深く入れたまま火を消すと逆流するおそれがある。",
+      "火を消した後に管を入れたままにすると逆流するおそれがある。"
     ],
     "checked": {
       "by": "Claude・Codex独立2系統＋出典全件照合",
@@ -619,11 +619,11 @@
     "answer": 1,
     "source": [
       {
-        "title": "酸化銅の還元",
-        "edition": "確認日：2026-12-08",
-        "loc": "https://gakusyu.shizuoka-c.ed.jp/science/chu_2/ryushi/sanka/28.html",
-        "supports": "酸化銅と炭素が反応して銅と二酸化炭素ができる反応式。",
-        "quote": "２ＣｕＯ　＋　Ｃ　→　２Ｃｕ　＋　ＣＯ ２"
+        "title": "化学反応式（解答）",
+        "edition": "足立区立第六中学校、確認日：2026-12-31",
+        "loc": "https://www.adachi.ed.jp/adach6-j/pdf/korona3rdgraderika02kagakuhannoshiki.pdf",
+        "supports": "酸化銅と炭素から銅と二酸化炭素ができる反応式。",
+        "quote": "2CuO + C → 2Cu + CO2"
       }
     ],
     "rev": 1,
