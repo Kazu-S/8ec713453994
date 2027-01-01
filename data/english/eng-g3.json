@@ -1,0 +1,602 @@
+[
+  {
+    "id": "eng-g3-0001",
+    "unit": "eng-g3",
+    "type": "choice",
+    "kind": "normal",
+    "q": "彼はその犬を洗わないでしょう。 He won’t (　) the dog.",
+    "source": [
+      {
+        "title": "Future: will and shall",
+        "edition": "確認日：2027-01-01",
+        "loc": "https://dictionary.cambridge.org/grammar/british-grammar/future-will-and-shall",
+        "supports": "will は動詞の原形と共に使う。",
+        "quote": "They are  used with the base form of the main verb"
+      }
+    ],
+    "rev": 1,
+    "subject": "english",
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2027-01-01"
+    },
+    "choices": [
+      "washing",
+      "washed",
+      "wash",
+      "washes"
+    ],
+    "answer": 2,
+    "why": "won’t の後には動詞の原形 wash を置きます。",
+    "distractorNotes": [
+      "washing はこの文では won’t の後に置く原形ではありません。",
+      "washed はこの文では won’t の後に置く原形ではありません。",
+      "washes はこの文では won’t の後に置く原形ではありません。"
+    ]
+  },
+  {
+    "id": "eng-g3-0002",
+    "unit": "eng-g3",
+    "type": "order",
+    "kind": "normal",
+    "q": "語を並べかえなさい。",
+    "source": [
+      {
+        "title": "Going to",
+        "edition": "確認日：2027-01-01",
+        "loc": "https://dictionary.cambridge.org/grammar/british-grammar/going-to",
+        "supports": "be going to と動詞の原形で未来の予定を表せる。",
+        "quote": "We can use a present form of  be  +  going to  + the base form of a main verb"
+      }
+    ],
+    "rev": 1,
+    "subject": "english",
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2027-01-01"
+    },
+    "ja": "彼は昼食を作る予定ですか。",
+    "words": [
+      "Is",
+      "lunch",
+      "he",
+      "cook",
+      "going",
+      "to"
+    ],
+    "accept": [
+      [
+        "Is",
+        "he",
+        "going",
+        "to",
+        "cook",
+        "lunch"
+      ]
+    ],
+    "why": "Is を主語の前に置き、going to と動詞の原形で予定をたずねます。"
+  },
+  {
+    "id": "eng-g3-0003",
+    "unit": "eng-g3",
+    "type": "order",
+    "kind": "normal",
+    "q": "語を並べかえなさい。",
+    "source": [
+      {
+        "title": "When",
+        "edition": "確認日：2027-01-01",
+        "loc": "https://dictionary.cambridge.org/grammar/british-grammar/when",
+        "supports": "when 節を使い、過去のある時を表せる。",
+        "quote": "Nobody spoke     [SC]    when  she came into the room."
+      }
+    ],
+    "rev": 1,
+    "subject": "english",
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2027-01-01"
+    },
+    "ja": "私が子どものころ、私はその町に住んでいました。",
+    "words": [
+      "I",
+      "was",
+      "child",
+      "a",
+      "I",
+      "lived",
+      "in",
+      "town",
+      "the",
+      "when"
+    ],
+    "accept": [
+      [
+        "I",
+        "lived",
+        "in",
+        "the",
+        "town",
+        "when",
+        "I",
+        "was",
+        "a",
+        "child"
+      ],
+      [
+        "when",
+        "I",
+        "was",
+        "a",
+        "child",
+        "I",
+        "lived",
+        "in",
+        "the",
+        "town"
+      ]
+    ],
+    "why": "when I was a child は、私が子どもだった時を表す節です。"
+  },
+  {
+    "id": "eng-g3-0004",
+    "unit": "eng-g3",
+    "type": "order",
+    "kind": "normal",
+    "q": "語を並べかえなさい。",
+    "source": [
+      {
+        "title": "That-clauses",
+        "edition": "確認日：2027-01-01",
+        "loc": "https://dictionary.cambridge.org/grammar/british-grammar/that-clauses",
+        "supports": "think の後に that 節を置ける。",
+        "quote": "mental process verbs ( believe, think, know, hope , etc.)"
+      }
+    ],
+    "rev": 1,
+    "subject": "english",
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2027-01-01"
+    },
+    "ja": "私は彼女が親切だと思います。",
+    "words": [
+      "I",
+      "she",
+      "think",
+      "kind",
+      "that",
+      "is"
+    ],
+    "accept": [
+      [
+        "I",
+        "think",
+        "that",
+        "she",
+        "is",
+        "kind"
+      ]
+    ],
+    "why": "I think の後に that で始まる節を置き、思う内容を表します。"
+  },
+  {
+    "id": "eng-g3-0005",
+    "unit": "eng-g3",
+    "type": "order",
+    "kind": "normal",
+    "q": "語を並べかえなさい。",
+    "source": [
+      {
+        "title": "That-clauses",
+        "edition": "確認日：2027-01-01",
+        "loc": "https://dictionary.cambridge.org/grammar/british-grammar/that-clauses",
+        "supports": "be sure の後に that 節を置ける。",
+        "quote": "I ’m   sure  ( that ) you’ll know a lot of people there."
+      }
+    ],
+    "rev": 1,
+    "subject": "english",
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2027-01-01"
+    },
+    "ja": "私は彼が正しいと確信しています。",
+    "words": [
+      "I",
+      "right",
+      "sure",
+      "that",
+      "he",
+      "am",
+      "is"
+    ],
+    "accept": [
+      [
+        "I",
+        "am",
+        "sure",
+        "that",
+        "he",
+        "is",
+        "right"
+      ]
+    ],
+    "why": "I am sure の後に that 節を置き、確信している内容を表します。"
+  },
+  {
+    "id": "eng-g3-0006",
+    "unit": "eng-g3",
+    "type": "choice",
+    "kind": "normal",
+    "q": "「あなたはこの箱にさわってはいけません」という意味になるように、空所に入る語を選びなさい。 You must (　) touch this box.",
+    "source": [
+      {
+        "title": "Must",
+        "edition": "確認日：2027-01-01",
+        "loc": "https://dictionary.cambridge.org/grammar/british-grammar/must",
+        "supports": "must not は禁止を示す掲示に使われる。",
+        "quote": "Must  and  must not  often occur in public signs and notices indicating laws, rules and prohibitions"
+      }
+    ],
+    "rev": 1,
+    "subject": "english",
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2027-01-01"
+    },
+    "choices": [
+      "not",
+      "is",
+      "are",
+      "was"
+    ],
+    "answer": 0,
+    "why": "must not は「〜してはいけない」という禁止を表します。",
+    "distractorNotes": [
+      "is は be 動詞で、この文では must の後に置けません。",
+      "are は be 動詞で、この文では must の後に置けません。",
+      "was は be 動詞で、この文では must の後に置けません。"
+    ]
+  },
+  {
+    "id": "eng-g3-0007",
+    "unit": "eng-g3",
+    "type": "choice",
+    "kind": "normal",
+    "q": "「あなたは水を持ってくる必要がありません」という意味になるように、空所に入る語を選びなさい。 You don’t (　) to bring water.",
+    "source": [
+      {
+        "title": "Must",
+        "edition": "確認日：2027-01-01",
+        "loc": "https://dictionary.cambridge.org/grammar/british-grammar/must",
+        "supports": "don’t have to は必要がないことを表す。",
+        "quote": "We use  don’t have to/haven’t got to  when something is not necessary. It is not forbidden."
+      }
+    ],
+    "rev": 1,
+    "subject": "english",
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2027-01-01"
+    },
+    "choices": [
+      "has",
+      "have",
+      "had",
+      "having"
+    ],
+    "answer": 1,
+    "why": "don’t have to は「〜する必要がない」という意味です。",
+    "distractorNotes": [
+      "has は三人称単数現在形で、この文では don’t の後に置けません。",
+      "had は過去形で、この文では don’t の後に置けません。",
+      "having は ing 形で、この文では don’t の後に置けません。"
+    ]
+  },
+  {
+    "id": "eng-g3-0008",
+    "unit": "eng-g3",
+    "type": "choice",
+    "kind": "normal",
+    "q": "「この近くに公園はありません」という意味になるように、空所に入る語を選びなさい。 There (　) any parks near here.",
+    "source": [
+      {
+        "title": "Any",
+        "edition": "確認日：2027-01-01",
+        "loc": "https://dictionary.cambridge.org/grammar/british-grammar/any",
+        "supports": "複数名詞があるものを否定するとき、There aren’t any ... の形を使う例がある。",
+        "quote": "There aren’t any clean knives."
+      }
+    ],
+    "rev": 1,
+    "subject": "english",
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2027-01-01"
+    },
+    "choices": [
+      "am not",
+      "don’t",
+      "aren’t",
+      "doesn’t"
+    ],
+    "answer": 2,
+    "why": "複数のもの（parks）が「ない」ことは There aren’t any ... で表すので、aren’t が入ります。",
+    "distractorNotes": [
+      "am not は主語 I に使う形で、この文では使えません。",
+      "don’t は一般動詞の否定に使う形で、この文では使えません。",
+      "doesn’t は一般動詞の否定に使う形で、この文では使えません。"
+    ]
+  },
+  {
+    "id": "eng-g3-0009",
+    "unit": "eng-g3",
+    "type": "choice",
+    "kind": "normal",
+    "q": "「私はその本を読み終えました」という意味になるように、空所に入る語を選びなさい。 I finished (　) the book.",
+    "source": [
+      {
+        "title": "Meaning of finish in English",
+        "edition": "確認日：2027-01-01",
+        "loc": "https://dictionary.cambridge.org/dictionary/english/finish",
+        "supports": "finished の後に reading を置く例がある。",
+        "quote": "When the researcher finished reading the story to the child"
+      }
+    ],
+    "rev": 1,
+    "subject": "english",
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2027-01-01"
+    },
+    "choices": [
+      "reading",
+      "reads",
+      "read",
+      "reader"
+    ],
+    "answer": 0,
+    "why": "finished の後に動名詞 reading を置いて「読み終えた」と表します。",
+    "distractorNotes": [
+      "reads は三人称単数現在形で、この文では finished の目的語になれません。",
+      "read は原形や過去形で、この文では finished の目的語になれません。",
+      "reader は人を表す名詞で、この文では後ろに the book を直接続けられません。"
+    ]
+  },
+  {
+    "id": "eng-g3-0010",
+    "unit": "eng-g3",
+    "type": "order",
+    "kind": "normal",
+    "q": "語を並べかえなさい。",
+    "source": [
+      {
+        "title": "Meaning of show in English",
+        "edition": "確認日：2027-01-01",
+        "loc": "https://dictionary.cambridge.org/dictionary/english/show",
+        "supports": "show の後に人、物を置く例がある。",
+        "quote": "Let me show you this new  book"
+      }
+    ],
+    "rev": 1,
+    "subject": "english",
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2027-01-01"
+    },
+    "ja": "彼女は彼にその写真を見せます。",
+    "words": [
+      "picture",
+      "him",
+      "shows",
+      "the",
+      "She"
+    ],
+    "accept": [
+      [
+        "She",
+        "shows",
+        "him",
+        "the",
+        "picture"
+      ]
+    ],
+    "why": "shows の後に人を表す him、物を表す the picture の順に置きます。"
+  },
+  {
+    "id": "eng-g3-0011",
+    "unit": "eng-g3",
+    "type": "choice",
+    "kind": "normal",
+    "q": "「それは私を幸せにしました」という意味になるように、空所に入る語を選びなさい。 It made me (　).",
+    "source": [
+      {
+        "title": "Make",
+        "edition": "確認日：2027-01-01",
+        "loc": "https://dictionary.cambridge.org/grammar/british-grammar/make",
+        "supports": "make の後に人、形容詞を置く例がある。",
+        "quote": "Music  makes    [O]  me     [AC]  happy"
+      }
+    ],
+    "rev": 1,
+    "subject": "english",
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2027-01-01"
+    },
+    "choices": [
+      "happiness",
+      "happily",
+      "happy",
+      "happened"
+    ],
+    "answer": 2,
+    "why": "made me happy は「私を幸せにした」という意味で、me の状態を形容詞 happy で表します。",
+    "distractorNotes": [
+      "happiness は名詞なので、この文では me の状態を表す形容詞の位置に使えません。",
+      "happily は副詞なので、この文では me の状態を表す形容詞の位置に使えません。",
+      "happened は動詞の過去形や過去分詞で、この文では me の状態を表す形容詞の位置に使えません。"
+    ]
+  },
+  {
+    "id": "eng-g3-0012",
+    "unit": "eng-g3",
+    "type": "choice",
+    "kind": "normal",
+    "q": "「この本はあの本よりおもしろい」という意味になるように、空所に入る語を選びなさい。 This book is (　) interesting than that one.",
+    "source": [
+      {
+        "title": "Comparison: adjectives (bigger, biggest, more interesting)",
+        "edition": "確認日：2027-01-01",
+        "loc": "https://dictionary.cambridge.org/grammar/british-grammar/comparison-adjectives-bigger-biggest-more-interesting",
+        "supports": "more interesting than で二つを比較する例がある。",
+        "quote": "The second lecture was  more interesting  than the first"
+      }
+    ],
+    "rev": 1,
+    "subject": "english",
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2027-01-01"
+    },
+    "choices": [
+      "most",
+      "more",
+      "much",
+      "many"
+    ],
+    "answer": 1,
+    "why": "more interesting than で「〜よりおもしろい」と比較します。",
+    "distractorNotes": [
+      "most は最上級を作る語で、この文では than を使う比較級になりません。",
+      "much はこの文では interesting と than をつないで比較級を作れません。",
+      "many はこの文では interesting と than をつないで比較級を作れません。"
+    ]
+  },
+  {
+    "id": "eng-g3-0013",
+    "unit": "eng-g3",
+    "type": "choice",
+    "kind": "normal",
+    "q": "「この花はこの庭でいちばん美しい」という意味になるように、空所に入る語を選びなさい。 This is the (　) beautiful flower in this garden.",
+    "source": [
+      {
+        "title": "Comparison: adjectives (bigger, biggest, more interesting)",
+        "edition": "確認日：2027-01-01",
+        "loc": "https://dictionary.cambridge.org/grammar/british-grammar/comparison-adjectives-bigger-biggest-more-interesting",
+        "supports": "the most popular の後に名詞を置く例がある。",
+        "quote": "London is  the most popular  tourist destination in"
+      }
+    ],
+    "rev": 1,
+    "subject": "english",
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2027-01-01"
+    },
+    "choices": [
+      "must",
+      "much",
+      "many",
+      "most"
+    ],
+    "answer": 3,
+    "why": "the most beautiful で「いちばん美しい」という最上級を表します。",
+    "distractorNotes": [
+      "must は助動詞なので、この文では beautiful と組み合わせて最上級を作れません。",
+      "much はこの文では beautiful と組み合わせて最上級を作れません。",
+      "many はこの文では beautiful と組み合わせて最上級を作れません。"
+    ]
+  },
+  {
+    "id": "eng-g3-0014",
+    "unit": "eng-g3",
+    "type": "choice",
+    "kind": "normal",
+    "q": "「このかばんはあのかばんほど重くありません」という意味になるように、空所に入る語を選びなさい。 This bag is not (　) that one.",
+    "source": [
+      {
+        "title": "As ... as",
+        "edition": "確認日：2027-01-01",
+        "loc": "https://dictionary.cambridge.org/grammar/british-grammar/as-as",
+        "supports": "not quite as easy as の例では後者のほうが簡単である。",
+        "quote": "The second race was  not quite as easy as  the first one.  (The second race was easy but the first one was easier.)"
+      }
+    ],
+    "rev": 1,
+    "subject": "english",
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2027-01-01"
+    },
+    "choices": [
+      "as heavy is",
+      "as heavy as",
+      "as heavy be",
+      "as heavy am"
+    ],
+    "answer": 1,
+    "why": "not as heavy as は「〜ほど重くない」という意味です。",
+    "distractorNotes": [
+      "is は be 動詞で、この文では比較の対象を続ける位置に置けません。",
+      "be は be 動詞の原形で、この文では比較の対象を続ける位置に置けません。",
+      "am は be 動詞で、この文では比較の対象を続ける位置に置けません。"
+    ]
+  },
+  {
+    "id": "eng-g3-0015",
+    "unit": "eng-g3",
+    "type": "order",
+    "kind": "normal",
+    "q": "語を並べかえなさい。",
+    "source": [
+      {
+        "title": "Meaning of show in English",
+        "edition": "確認日：2027-01-01",
+        "loc": "https://dictionary.cambridge.org/dictionary/english/show",
+        "supports": "Could you で始めて依頼する例がある。",
+        "quote": "Could you show me the way to the  bus   station"
+      }
+    ],
+    "rev": 1,
+    "subject": "english",
+    "tags": [],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2027-01-01"
+    },
+    "ja": "この窓を開けてくれますか。",
+    "words": [
+      "window",
+      "you",
+      "this",
+      "open",
+      "Could"
+    ],
+    "accept": [
+      [
+        "Could",
+        "you",
+        "open",
+        "this",
+        "window"
+      ]
+    ],
+    "why": "Could you open ...? は「〜を開けてくれますか」と依頼する表現です。"
+  }
+]

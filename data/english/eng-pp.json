@@ -987,5 +987,646 @@
    "tomorrow は未来を表す語で、この現在完了の文には使えません。",
    "yesterday は過去の一時点を表す語で、現在完了には使えません。"
   ]
+ },
+ {
+  "id": "eng-pp-0022",
+  "unit": "eng-pp",
+  "type": "choice",
+  "kind": "normal",
+  "q": "「あなたは今までに奈良へ行ったことがありますか」という経験の質問に、行ったことがあると答えます。 Yes, I (　).",
+  "source": [
+   {
+    "title": "Meaning of have in English",
+    "edition": "確認日：2027-01-01",
+    "loc": "https://dictionary.cambridge.org/dictionary/english/have",
+    "supports": "Have で始まる現在完了の疑問文に Yes, we have. と答える例。",
+    "quote": "\"Have we been invited ?\" \"Yes, we have.\""
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2027-01-01"
+  },
+  "choices": [
+   "has",
+   "have",
+   "had",
+   "having"
+  ],
+  "answer": 1,
+  "distractorNotes": [
+   "has は三人称単数に使う形なので、この文では I と合いません。",
+   "had は過去の形なので、この文では現在完了の返答に合いません。",
+   "having は -ing 形なので、この文では短い答えの助動詞として使えません。"
+  ],
+  "why": "Have you ...? には Yes, I have. と答えます。"
+ },
+ {
+  "id": "eng-pp-0023",
+  "unit": "eng-pp",
+  "type": "choice",
+  "kind": "normal",
+  "q": "彼女は一度もその歌を歌ったことがありません。 She (　) never sung the song.",
+  "source": [
+   {
+    "title": "Present perfect simple (I have worked)",
+    "edition": "確認日：2027-01-01",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+    "supports": "現在完了は have または has と過去分詞を使う。",
+    "quote": "We use have/has + the -ed form of the verb."
+   },
+   {
+    "title": "Present perfect simple (I have worked)",
+    "edition": "確認日：2027-01-01",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+    "supports": "経験を述べるとき ever や never を使う。",
+    "quote": "We often use ever, not … ever and never when we talk about experiences:"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2027-01-01"
+  },
+  "choices": [
+   "have",
+   "having",
+   "has",
+   "was"
+  ],
+  "answer": 2,
+  "distractorNotes": [
+   "have はこの文では三人称単数の She と合いません。",
+   "having はこの文では現在完了の助動詞として使えません。",
+   "was はこの文では過去分詞 sung と組み合わせて現在完了を作れません。"
+  ],
+  "why": "主語が She の現在完了では has を使い、has never sung とします。"
+ },
+ {
+  "id": "eng-pp-0024",
+  "unit": "eng-pp",
+  "type": "order",
+  "kind": "normal",
+  "q": "語を並べかえなさい。",
+  "source": [
+   {
+    "title": "Present perfect simple (I have worked)",
+    "edition": "確認日：2027-01-01",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+    "supports": "現在までの経験を現在完了で表せる。",
+    "quote": "We use the present perfect simple to talk about our experiences up to now."
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2027-01-01"
+  },
+  "ja": "私はその公園を3回訪れたことがあります。",
+  "words": [
+   "I",
+   "have",
+   "visited",
+   "the",
+   "park",
+   "three",
+   "times"
+  ],
+  "accept": [
+   [
+    "I",
+    "have",
+    "visited",
+    "the",
+    "park",
+    "three",
+    "times"
+   ],
+   [
+    "I",
+    "have",
+    "three",
+    "times",
+    "visited",
+    "the",
+    "park"
+   ]
+  ],
+  "why": "have visited で経験を表し、three times で回数を表します。"
+ },
+ {
+  "id": "eng-pp-0025",
+  "unit": "eng-pp",
+  "type": "choice",
+  "kind": "normal",
+  "q": "あなたは今までに英語で手紙を書いたことがありますか。 Have you ever (　) a letter in English?",
+  "source": [
+   {
+    "title": "Present perfect simple (I have worked)",
+    "edition": "確認日：2027-01-01",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+    "supports": "現在完了は have または has と過去分詞を使う。",
+    "quote": "We use have/has + the -ed form of the verb."
+   },
+   {
+    "title": "Meaning of write in English",
+    "edition": "確認日：2027-01-01",
+    "loc": "https://dictionary.cambridge.org/dictionary/english/write",
+    "supports": "write の過去分詞は written。",
+    "quote": "wrote | written or old use writ"
+   },
+   {
+    "title": "Present perfect simple (I have worked)",
+    "edition": "確認日：2027-01-01",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+    "supports": "経験を述べるとき ever や never を使う。",
+    "quote": "We often use ever, not … ever and never when we talk about experiences:"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2027-01-01"
+  },
+  "choices": [
+   "writing",
+   "wrote",
+   "writes",
+   "written"
+  ],
+  "answer": 3,
+  "distractorNotes": [
+   "writing は -ing 形なので、この文では have の後に置けません。",
+   "wrote は過去形なので、この文では have の後に置けません。",
+   "writes は現在形なので、この文では have の後に置けません。"
+  ],
+  "why": "write の過去分詞 written を have とともに使います。"
+ },
+ {
+  "id": "eng-pp-0026",
+  "unit": "eng-pp",
+  "type": "order",
+  "kind": "normal",
+  "q": "語を並べかえなさい。",
+  "source": [
+   {
+    "title": "Meaning of how many in English",
+    "edition": "確認日：2027-01-01",
+    "loc": "https://dictionary.cambridge.org/us/dictionary/english/how-many",
+    "supports": "How many times を用いて経験の回数を尋ねる例。",
+    "quote": "How many times have you been to her house ?"
+   },
+   {
+    "title": "Present perfect simple (I have worked)",
+    "edition": "確認日：2027-01-01",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+    "supports": "現在までの経験を現在完了で表せる。",
+    "quote": "We use the present perfect simple to talk about our experiences up to now."
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2027-01-01"
+  },
+  "ja": "あなたはその博物館を何回訪れたことがありますか。",
+  "words": [
+   "How",
+   "many",
+   "times",
+   "have",
+   "you",
+   "visited",
+   "the",
+   "museum"
+  ],
+  "accept": [
+   [
+    "How",
+    "many",
+    "times",
+    "have",
+    "you",
+    "visited",
+    "the",
+    "museum"
+   ]
+  ],
+  "why": "How many times で回数を尋ね、have visited で経験を表します。"
+ },
+ {
+  "id": "eng-pp-0027",
+  "unit": "eng-pp",
+  "type": "order",
+  "kind": "normal",
+  "q": "語を並べかえなさい。",
+  "source": [
+   {
+    "title": "Present perfect simple (I have worked)",
+    "edition": "確認日：2027-01-01",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+    "supports": "already と現在完了で完了を強調する。",
+    "quote": "We use already + the present perfect simple when we want to emphasise that something is done or achieved"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2027-01-01"
+  },
+  "ja": "私はすでにその窓を閉めました。",
+  "words": [
+   "I",
+   "have",
+   "already",
+   "closed",
+   "the",
+   "window"
+  ],
+  "accept": [
+   [
+    "I",
+    "have",
+    "already",
+    "closed",
+    "the",
+    "window"
+   ],
+   [
+    "I",
+    "have",
+    "closed",
+    "the",
+    "window",
+    "already"
+   ],
+   [
+    "I",
+    "already",
+    "have",
+    "closed",
+    "the",
+    "window"
+   ]
+  ],
+  "why": "have already closed は、すでに閉めたことを表します。"
+ },
+ {
+  "id": "eng-pp-0028",
+  "unit": "eng-pp",
+  "type": "choice",
+  "kind": "normal",
+  "q": "次の英文の yet の意味を選びましょう。 Have you finished your lunch yet?",
+  "source": [
+   {
+    "title": "Meaning of yet – Learner’s Dictionary",
+    "edition": "確認日：2027-01-01",
+    "loc": "https://dictionary.cambridge.org/dictionary/learner-english/yet",
+    "supports": "yet は今までにという意味で使う。",
+    "quote": "before now or before that time :"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2027-01-01"
+  },
+  "choices": [
+   "いつ",
+   "もう",
+   "ずっと",
+   "一度"
+  ],
+  "answer": 1,
+  "distractorNotes": [
+   "「いつ」は when の意味で、この文の yet の意味に合いません。",
+   "「ずっと」はこの文では yet の意味に合いません。",
+   "「一度」はこの文では yet の意味に合いません。"
+  ],
+  "why": "疑問文の yet は「もう」という意味で、完了したかを尋ねます。"
+ },
+ {
+  "id": "eng-pp-0029",
+  "unit": "eng-pp",
+  "type": "choice",
+  "kind": "normal",
+  "q": "彼はまだその箱を開けていません。 He (　) opened the box yet.",
+  "source": [
+   {
+    "title": "Present perfect simple (I have worked)",
+    "edition": "確認日：2027-01-01",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+    "supports": "現在完了は have または has と過去分詞を使う。",
+    "quote": "We use have/has + the -ed form of the verb."
+   },
+   {
+    "title": "Yet",
+    "edition": "確認日：2027-01-01",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/yet",
+    "supports": "現在完了の否定文の文末に yet を置く例。",
+    "quote": "I haven’t finished my breakfast yet ."
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2027-01-01"
+  },
+  "choices": [
+   "haven’t",
+   "isn’t",
+   "hasn’t",
+   "aren’t"
+  ],
+  "answer": 2,
+  "distractorNotes": [
+   "haven’t はこの文では三人称単数の He と合いません。",
+   "isn’t はこの文では opened と組み合わせて現在完了の否定を作れません。",
+   "aren’t はこの文では He と合わず、現在完了の助動詞にもなりません。"
+  ],
+  "why": "主語が He の現在完了の否定は hasn’t を使い、文末に yet を置きます。"
+ },
+ {
+  "id": "eng-pp-0030",
+  "unit": "eng-pp",
+  "type": "order",
+  "kind": "normal",
+  "q": "語を並べかえなさい。",
+  "source": [
+   {
+    "title": "Present perfect simple (I have worked)",
+    "edition": "確認日：2027-01-01",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+    "supports": "ごく最近の出来事に just を使う。",
+    "quote": "We often use words like just or recently for events taking place a very short time before now:"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2027-01-01"
+  },
+  "ja": "彼はちょうどそのドアを開けたところです。",
+  "words": [
+   "He",
+   "has",
+   "just",
+   "opened",
+   "the",
+   "door"
+  ],
+  "accept": [
+   [
+    "He",
+    "has",
+    "just",
+    "opened",
+    "the",
+    "door"
+   ]
+  ],
+  "why": "has just opened で、ちょうど開けたところだと表します。"
+ },
+ {
+  "id": "eng-pp-0031",
+  "unit": "eng-pp",
+  "type": "choice",
+  "kind": "normal",
+  "q": "あなたはもう夕食を作りましたか。まだ作っていないと答えます。 Have you cooked dinner yet? — (　), not yet.",
+  "source": [
+   {
+    "title": "Meaning of yet – Learner’s Dictionary",
+    "edition": "確認日：2027-01-01",
+    "loc": "https://dictionary.cambridge.org/dictionary/learner-english/yet",
+    "supports": "現在完了の疑問文に No, not yet. と答える例。",
+    "quote": "\"Has he called?\" \"No, not yet.\""
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2027-01-01"
+  },
+  "choices": [
+   "Yes",
+   "Does",
+   "No",
+   "Are"
+  ],
+  "answer": 2,
+  "distractorNotes": [
+   "Yes はこの文ではまだ作っていないという否定の答えに合いません。",
+   "Does はこの文では否定の答えとして使えません。",
+   "Are はこの文では否定の答えとして使えません。"
+  ],
+  "why": "No, not yet. は、まだ完了していないという答えです。"
+ },
+ {
+  "id": "eng-pp-0032",
+  "unit": "eng-pp",
+  "type": "choice",
+  "kind": "normal",
+  "q": "A: How long have you played tennis? B: (　) three years.（3年間です。）",
+  "source": [
+   {
+    "title": "Present perfect simple (I have worked)",
+    "edition": "確認日：2027-01-01",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+    "supports": "for は期間を表す。",
+    "quote": "For  refers to periods of time"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2027-01-01"
+  },
+  "choices": [
+   "Since",
+   "For",
+   "Has",
+   "Have"
+  ],
+  "answer": 1,
+  "why": "For three years は3年間という期間を表します。",
+  "distractorNotes": [
+   "Since はこの文では期間 three years の前に使えません。",
+   "Has はこの文では期間を表す前置詞として使えません。",
+   "Have はこの文では期間を表す前置詞として使えません。"
+  ]
+ },
+ {
+  "id": "eng-pp-0033",
+  "unit": "eng-pp",
+  "type": "choice",
+  "kind": "normal",
+  "q": "A: How long have you known Ken? B: (　) Monday.（月曜日からです。）",
+  "source": [
+   {
+    "title": "Present perfect simple (I have worked)",
+    "edition": "確認日：2027-01-01",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+    "supports": "since は過去のある時点を表す。",
+    "quote": "Since  refers to a previous point in time"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2027-01-01"
+  },
+  "choices": [
+   "For",
+   "Have",
+   "Since",
+   "Has"
+  ],
+  "answer": 2,
+  "why": "Since Monday は月曜日という開始時点から続くことを表します。",
+  "distractorNotes": [
+   "For はこの文では開始時点 Monday の前に使えません。",
+   "Have はこの文では開始時点を表す前置詞として使えません。",
+   "Has はこの文では開始時点を表す前置詞として使えません。"
+  ]
+ },
+ {
+  "id": "eng-pp-0034",
+  "unit": "eng-pp",
+  "type": "choice",
+  "kind": "normal",
+  "q": "彼女は3年間その公園の近くに住んでいます。 She (　) near the park for three years.",
+  "source": [
+   {
+    "title": "Present perfect simple (I have worked)",
+    "edition": "確認日：2027-01-01",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+    "supports": "現在完了は have または has と動詞の -ed 形を用いる。",
+    "quote": "We use  have/has  + the  -ed  form of the verb."
+   },
+   {
+    "title": "Present perfect simple (I have worked)",
+    "edition": "確認日：2027-01-01",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+    "supports": "for は期間を表す。",
+    "quote": "For  refers to periods of time"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2027-01-01"
+  },
+  "choices": [
+   "have lived",
+   "has living",
+   "has lives",
+   "has lived"
+  ],
+  "answer": 3,
+  "why": "主語が She の現在完了は has lived のように has と過去分詞を使います。",
+  "distractorNotes": [
+   "have lived はこの文では主語 She と一致しません。",
+   "has living はこの文では has の後が過去分詞ではありません。",
+   "has lives はこの文では has の後が過去分詞ではありません。"
+  ]
+ },
+ {
+  "id": "eng-pp-0035",
+  "unit": "eng-pp",
+  "type": "choice",
+  "kind": "normal",
+  "q": "私は昨日その窓を開けました。 I (　) the window yesterday.",
+  "source": [
+   {
+    "title": "Past simple or present perfect?",
+    "edition": "確認日：2027-01-01",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/past-simple-or-present-perfect",
+    "supports": "過去の特定の時には過去形を使い、yesterday などと共に用いる。",
+    "quote": "We use the past simple to refer to definite time in the past"
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2027-01-01"
+  },
+  "choices": [
+   "to open",
+   "opening",
+   "opened",
+   "opens"
+  ],
+  "answer": 2,
+  "why": "yesterday で示す過去の出来事なので、過去形 opened を使います。",
+  "distractorNotes": [
+   "to open はこの文では単独で述語動詞になれません。",
+   "opening はこの文では単独で述語動詞になれません。",
+   "opens はこの文では主語 I と一致しません。"
+  ]
+ },
+ {
+  "id": "eng-pp-0036",
+  "unit": "eng-pp",
+  "type": "choice",
+  "kind": "normal",
+  "q": "私たちは4月からずっとこの町に住んでいて、今も住んでいます。 We (　) in this town since April.",
+  "source": [
+   {
+    "title": "Present perfect simple (I have worked)",
+    "edition": "確認日：2027-01-01",
+    "loc": "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-i-have-worked",
+    "supports": "since と現在完了で過去に始まり今も続く状態を表す。",
+    "quote": "We use the present perfect simple with  for  and  since  to talk about a present situation that began at a specific point in the past and is still going on in the present."
+   }
+  ],
+  "rev": 1,
+  "subject": "english",
+  "tags": [],
+  "checked": {
+   "by": "Claude・Codex独立2系統＋出典全件照合",
+   "date": "2027-01-01"
+  },
+  "choices": [
+   "have lived",
+   "are lived",
+   "have lives",
+   "has lived"
+  ],
+  "answer": 0,
+  "why": "過去に始まり今も続く状態は、since と現在完了 have lived で表します。",
+  "distractorNotes": [
+   "are lived はこの文では住むという意味の現在完了を作れません。",
+   "have lives はこの文では have の後が過去分詞ではありません。",
+   "has lived はこの文では主語 We と一致しません。"
+  ]
  }
 ]
