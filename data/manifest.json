@@ -40,5 +40,8 @@
     "data/social/his-rikken.json",
     "data/social/his-nisshin.json",
     "data/social/his-sangyo.json",
-    "data/english/eng-g3.json"
+    "data/english/eng-g3.json",
+    "data/science/sci-elec1.json",
+    "data/science/sci-elec2.json",
+    "data/science/sci-elec3.json"
 ]

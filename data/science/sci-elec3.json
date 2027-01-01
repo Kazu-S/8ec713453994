@@ -1,0 +1,404 @@
+[
+  {
+    "id": "sci-elec3-0001",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-elec3",
+    "q": "磁界の向きを定める方位磁針の極と、磁石の外側の磁力線の向きの組み合わせはどれか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "2. なぜN極は北を指すの？",
+        "edition": "確認日：2027-01-01",
+        "loc": "https://www.isee.nagoya-u.ac.jp/50naze/chijiki/2.html",
+        "supports": "磁石のN極は磁場の方向に力を受ける。",
+        "quote": "磁場の中に置かれた磁石には、N極を磁場の方向に、S極を反対の方向に動かすような力が働きます。"
+      },
+      {
+        "title": "磁石",
+        "edition": "日本大百科全書(ニッポニカ)",
+        "loc": "https://kotobank.jp/word/%E7%A3%81%E7%9F%B3-73268",
+        "quote": "ここでN極のさす向きを磁界の方向と定める。これは磁石のN極から出てS極へ入る向きである。",
+        "supports": "磁針のN極がさす向きが磁界の方向で、磁石のN極から出てS極に入る。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "S極・N極からS極",
+      "N極・N極からS極",
+      "N極・S極からN極",
+      "S極・S極からN極"
+    ],
+    "why": "方位磁針のN極が指す向きが磁界の向きで、磁石の外側の磁力線はN極からS極へ向かう。",
+    "distractorNotes": [
+      "磁力線の向きは正しいが、磁界の向きを示すのはN極である。",
+      "N極が指す向きは正しいが、磁力線は外側ではN極からS極へ向かう。",
+      "磁界の向きを示す極と磁力線の向きが両方逆である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2027-01-01"
+    }
+  },
+  {
+    "id": "sci-elec3-0002",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-elec3",
+    "q": "長いまっすぐな導線に電流を流したとき、その周囲にできる磁力線はどのような形か。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "アンペールの法則",
+        "edition": "法則の辞典",
+        "loc": "https://kotobank.jp/word/%E3%81%82%E3%82%93%E3%81%BA%E3%83%BC%E3%82%8B%E3%81%AE%E6%B3%95%E5%89%87-3142564",
+        "supports": "電流のまわりの磁界は同心円状になる。",
+        "quote": "磁界は電流のまわりに同心円上に生じ，電流の向きを右ネジの進行方向としたとき，磁界の向きはその回転方向と一致する．"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "平行な直線",
+      "放射状の直線",
+      "同心円",
+      "らせん"
+    ],
+    "why": "導線の周囲の磁力線は、導線を中心とする同心円になる。",
+    "distractorNotes": [
+      "磁力線は導線と平行に伸びない。",
+      "磁力線は導線から放射状には伸びない。",
+      "磁力線は導線に沿って進むらせんにはならない。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2027-01-01"
+    }
+  },
+  {
+    "id": "sci-elec3-0003",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-elec3",
+    "q": "長さと形が同じコイルで、内側の磁界を必ず強くできる操作の組み合わせはどれか。ほかの条件は変えない。",
+    "answer": 0,
+    "source": [
+      {
+        "title": "中学２年理科・第１分野 11 電流と磁界① 解答プリント（大阪府）",
+        "edition": "確認日：2027-01-01",
+        "loc": "https://www.pref.osaka.lg.jp/documents/25642/rika_2nen_11_1kaku1_kai.pdf",
+        "supports": "コイルにできる磁界を強くする方法の一つは、電流を強くすること。",
+        "quote": "・電流を強くする。"
+      },
+      {
+        "title": "中学２年理科・第１分野 11 電流と磁界① 解答プリント（大阪府）",
+        "edition": "確認日：2027-01-01",
+        "loc": "https://www.pref.osaka.lg.jp/documents/25642/rika_2nen_11_1kaku1_kai.pdf",
+        "supports": "コイルにできる磁界を強くする方法の一つは、巻く回数を多くすること。",
+        "quote": "・コイルを巻く回数を多くする。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "巻数を増やし、電流を大きくする",
+      "巻数を減らし、電流を大きくする",
+      "巻数を増やし、電流を小さくする",
+      "巻数を減らし、電流を小さくする"
+    ],
+    "why": "同じ長さのコイルでは、巻数を増やし、電流を大きくすると磁界は強くなる。",
+    "distractorNotes": [
+      "巻数を減らすとその分、磁界は弱くなる。",
+      "電流を小さくするとその分、磁界は弱くなる。",
+      "巻数を減らし電流も小さくすると磁界は弱くなる。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2027-01-01"
+    }
+  },
+  {
+    "id": "sci-elec3-0004",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-elec3",
+    "q": "磁界に垂直な導線に電流を流すと力を受けた。磁界はそのままで、電流を流す向きだけを反対にすると、力の向きはどうなるか。",
+    "answer": 3,
+    "source": [
+      {
+        "title": "中学２年理科・第１分野 11 電流と磁界① 解答プリント（大阪府）",
+        "edition": "確認日：2027-01-01",
+        "loc": "https://www.pref.osaka.lg.jp/documents/25642/rika_2nen_11_1kaku1_kai.pdf",
+        "supports": "電流が磁界から受ける力は、電流の向きを逆にすると向きが逆になる。",
+        "quote": "電流の向きを逆にすると，力の向きは逆になる"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "変わらない",
+      "ゼロになる",
+      "90度回る",
+      "逆になる"
+    ],
+    "why": "電流の向きだけを反対にすると、受ける力の向きは逆になる。",
+    "distractorNotes": [
+      "電流の向きを反対にしたので、力の向きも同じままではない。",
+      "電流は流れ続けているので、磁界から力を受ける。",
+      "向きは直角に変わるのではなく、正反対になる。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2027-01-01"
+    }
+  },
+  {
+    "id": "sci-elec3-0005",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-elec3",
+    "q": "磁界の中で電流が受ける力を回転運動に利用する装置はどれか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "フレミングの左手の法則",
+        "edition": "確認日：2027-01-01",
+        "loc": "https://www.cdh.or.jp/info/electric/foundation2/02.html",
+        "supports": "電動機は磁界中の電流に働く力を回転力として取り出す。",
+        "quote": "電動機(でんどうき)は磁界(磁石)を回転させ、導体(コイル)に流れる電流に働く力を回転力として取り出しています。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "変圧器",
+      "モーター",
+      "発電機",
+      "電熱器"
+    ],
+    "why": "モーターは磁界中の電流が受ける力を回転運動に利用する。",
+    "distractorNotes": [
+      "変圧器は交流の電圧を変える装置である。",
+      "発電機は運動を利用して電気を生み出す装置である。",
+      "電熱器は電流による発熱を利用する装置である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2027-01-01"
+    }
+  },
+  {
+    "id": "sci-elec3-0006",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-elec3",
+    "q": "閉じた回路のコイルに磁石を近づけ、中の磁界を変化させると電流が流れた。この現象を何というか。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "電磁誘導",
+        "edition": "確認日：2027-01-01",
+        "loc": "https://w3e.kanazawa-it.ac.jp/math/physics/high-school_index/electricity_and_magnetism/electric_current_and_magnetic_field/henkan-tex.cgi?pcview=2&target=%2Fmath%2Fphysics%2Fhigh-school_index%2Felectricity_and_magnetism%2Felectric_current_and_magnetic_field%2Felectoromagnetic_induction.html",
+        "supports": "コイルの内部の磁界の変化によって起電力が発生する。",
+        "quote": "コイルに磁石を近づけたり遠ざけたりして，コイルの内部の磁場（磁界）を変化させると，コイルに起電力が発生する．"
+      },
+      {
+        "title": "電磁誘導",
+        "edition": "確認日：2027-01-01",
+        "loc": "https://w3e.kanazawa-it.ac.jp/math/physics/high-school_index/electricity_and_magnetism/electric_current_and_magnetic_field/henkan-tex.cgi?pcview=2&target=%2Fmath%2Fphysics%2Fhigh-school_index%2Felectricity_and_magnetism%2Felectric_current_and_magnetic_field%2Felectoromagnetic_induction.html",
+        "supports": "この現象は電磁誘導という。",
+        "quote": "電磁誘導   (electromagnetic induction) という"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "電流の磁気作用",
+      "静電誘導",
+      "電磁誘導",
+      "電流の発熱作用"
+    ],
+    "why": "磁界の変化によって回路に電流が生じる現象を電磁誘導という。",
+    "distractorNotes": [
+      "電流の磁気作用は電流が周囲に磁界をつくる作用である。",
+      "静電誘導は電荷の移動によって物体内の電荷が偏る現象である。",
+      "電流の発熱作用は電流によって物体が熱を生じる作用である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2027-01-01"
+    }
+  },
+  {
+    "id": "sci-elec3-0007",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-elec3",
+    "q": "電磁誘導の実験を、条件を1つだけ変えてもう一度行う。はじめより大きい誘導電流が流れる操作はどれか。回路の抵抗は変わらないものとする。",
+    "answer": 0,
+    "source": [
+      {
+        "title": "中学２年理科・第１分野 11 電流と磁界② 解答プリント（大阪府）",
+        "edition": "確認日：2027-01-01",
+        "loc": "https://www.pref.osaka.lg.jp/documents/25642/rika_2nen_11_1kaku2_kai.pdf",
+        "supports": "誘導電流を強くする方法の一つは、磁石を速く動かすこと。",
+        "quote": "・磁石を速く動かす。"
+      },
+      {
+        "title": "中学２年理科・第１分野 11 電流と磁界② 解答プリント（大阪府）",
+        "edition": "確認日：2027-01-01",
+        "loc": "https://www.pref.osaka.lg.jp/documents/25642/rika_2nen_11_1kaku2_kai.pdf",
+        "supports": "磁力の強い磁石にすると誘導電流が強くなる。",
+        "quote": "・磁力の強い磁石にする。"
+      },
+      {
+        "title": "中学２年理科・第１分野 11 電流と磁界② 解答プリント（大阪府）",
+        "edition": "確認日：2027-01-01",
+        "loc": "https://www.pref.osaka.lg.jp/documents/25642/rika_2nen_11_1kaku2_kai.pdf",
+        "supports": "コイルの巻数を増やすと誘導電流が強くなる。",
+        "quote": "・コイルの巻数を増やす。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "磁石を速く動かす",
+      "磁石をゆっくり動かす",
+      "磁力の弱い磁石に替える",
+      "巻数の少ないコイルに替える"
+    ],
+    "why": "磁石を速く動かすと、コイルの中の磁界が速く変化し、誘導電流が大きくなる。",
+    "distractorNotes": [
+      "ゆっくり動かすと磁界の変化がおそくなり、電流は小さくなる。",
+      "磁力が弱いと磁界の変化の量が小さく、電流は小さくなる。",
+      "巻数が少ないと生じる電圧が小さく、電流は大きくならない。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2027-01-01"
+    }
+  },
+  {
+    "id": "sci-elec3-0008",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-elec3",
+    "q": "棒磁石は、北を指す側の端がコイルに向いている。差し込むと電流が流れた。向きが反対の電流が流れるのはどれか。",
+    "answer": 3,
+    "source": [
+      {
+        "title": "中学２年理科・第１分野 11 電流と磁界② 解答プリント（大阪府）",
+        "edition": "確認日：2027-01-01",
+        "loc": "https://www.pref.osaka.lg.jp/documents/25642/rika_2nen_11_1kaku2_kai.pdf",
+        "supports": "磁石を動かす向きを変えると、誘導電流の向きが変わる。",
+        "quote": "磁石を動かす向き（近づける・遠ざける）を変える。"
+      },
+      {
+        "title": "中学２年理科・第１分野 11 電流と磁界② 解答プリント（大阪府）",
+        "edition": "確認日：2027-01-01",
+        "loc": "https://www.pref.osaka.lg.jp/documents/25642/rika_2nen_11_1kaku2_kai.pdf",
+        "supports": "磁石の極の向きを変えると、誘導電流の向きが変わる。",
+        "quote": "磁石の極の向きを変える。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "向ける極をS極にして遠ざける",
+      "N極をもっと速く近づける",
+      "N極をコイルの中で静止させる",
+      "N極を遠ざける"
+    ],
+    "why": "同じ極でも、近づけるときと遠ざけるときでは、誘導電流の向きが逆になる。",
+    "distractorNotes": [
+      "極と動かす向きの両方を逆にすると、電流の向きは初めと同じになる。",
+      "速さを変えると電流の大きさは変わるが、向きは変わらない。",
+      "静止させると磁界が変化せず、電流は流れない。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2027-01-01"
+    }
+  },
+  {
+    "id": "sci-elec3-0009",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-elec3",
+    "q": "直流と交流について、この順に電流の流れ方を表したものはどれか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "電気を安定して送るために",
+        "edition": "確認日：2027-01-01",
+        "loc": "https://www.denken.or.jp/koho/denki/index01.html",
+        "supports": "直流の向きは一定で、交流の向きは一定時間ごとに入れ替わる。",
+        "quote": "「直流」は電気回路の中を電気が流れる向きが一定方向ですが、「交流」は一定の時間ごとに電気の流れる向き、プラスとマイナスが入れ替わっています。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "一定方向、一定方向",
+      "一定方向、交互に逆向き",
+      "交互に逆向き、一定方向",
+      "交互に逆向き、交互に逆向き"
+    ],
+    "why": "直流は一定の向きに流れ、交流は流れる向きが周期的に入れ替わる。",
+    "distractorNotes": [
+      "交流の向きは一定ではない。",
+      "直流の向きは周期的に入れ替わらない。",
+      "直流の向きは一定である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2027-01-01"
+    }
+  },
+  {
+    "id": "sci-elec3-0010",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-elec3",
+    "q": "交流の周波数を表す単位はどれか。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "電気を安定して送るために",
+        "edition": "確認日：2027-01-01",
+        "loc": "https://www.denken.or.jp/koho/denki/index01.html",
+        "supports": "周波数の単位はヘルツ。",
+        "quote": "単位はヘルツ(Hz)です。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "ボルト",
+      "アンペア",
+      "ヘルツ",
+      "オーム"
+    ],
+    "why": "周波数の単位はヘルツである。",
+    "distractorNotes": [
+      "ボルトは電圧の単位である。",
+      "アンペアは電流の単位である。",
+      "オームは電気抵抗の単位である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2027-01-01"
+    }
+  }
+]

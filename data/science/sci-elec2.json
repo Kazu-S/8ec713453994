@@ -1,0 +1,771 @@
+[
+  {
+    "id": "sci-elec2-0001",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-elec2",
+    "q": "直流電源と抵抗器をつないだ回路で、抵抗器を流れる電流をはかる。0の目盛りが左端にある針式の電流計の接続と、その＋端子の向きの組み合わせはどれか。",
+    "answer": 0,
+    "source": [
+      {
+        "title": "電流計と電圧計",
+        "edition": "確認日：2027-01-01",
+        "loc": "https://edu.yz.yamagata-u.ac.jp/developer/Asp/Youzan/%40Lecture.asp?nLectureID=4351",
+        "supports": "電流計は回路に直列に入れる。",
+        "quote": "電流計  は回路に直列に入れます"
+      },
+      {
+        "title": "器具名 電流計（宮城県総合教育センター）",
+        "edition": "確認日：2027-01-01",
+        "loc": "https://www.edu-c.pref.miyagi.jp/midori/science/jugyo-sien/jugyouan/2015/keitouhyou/ammeter.pdf",
+        "supports": "電源の＋側は電流計の＋端子につなぐ。",
+        "quote": "電源の＋側を電流計の＋端子に"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "直列・＋極側",
+      "並列・＋極側",
+      "直列・−極側",
+      "並列・−極側"
+    ],
+    "why": "電流計は直列につなぎ、＋端子を電源の＋極側に向ける。",
+    "distractorNotes": [
+      "並列では別の枝に電流が分かれてしまう。",
+      "直流用の計器は端子の向きが逆である。",
+      "接続の仕方と端子の向きが両方違う。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2027-01-01"
+    }
+  },
+  {
+    "id": "sci-elec2-0002",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-elec2",
+    "q": "直流電源と抵抗器をつないだ回路で、抵抗器の両端の電圧をはかる。0の目盛りが左端にある針式の電圧計の接続と、その＋端子の向きの組み合わせはどれか。",
+    "answer": 3,
+    "source": [
+      {
+        "title": "電流計と電圧計",
+        "edition": "確認日：2027-01-01",
+        "loc": "https://edu.yz.yamagata-u.ac.jp/developer/Asp/Youzan/%40Lecture.asp?nLectureID=4351",
+        "supports": "電圧計は回路に並列に入れる。",
+        "quote": "電圧計  は  回路  に  並列  に  入れます"
+      },
+      {
+        "title": "器具名 電圧計（宮城県総合教育センター）",
+        "edition": "確認日：2027-01-01",
+        "loc": "https://www.edu-c.pref.miyagi.jp/midori/science/jugyo-sien/jugyouan/2015/keitouhyou/voltmeter.pdf",
+        "supports": "測定したい部分の＋側を電圧計の＋側につなぐ。",
+        "quote": "電圧を測定したい部分の＋側を電圧計の＋側に"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "直列・−極側",
+      "直列・＋極側",
+      "並列・−極側",
+      "並列・＋極側"
+    ],
+    "why": "電圧計は抵抗器と並列につなぎ、＋端子を電源の＋極側に向ける。",
+    "distractorNotes": [
+      "接続の仕方と端子の向きが両方違う。",
+      "直列では抵抗器の両端の電圧をはかれない。",
+      "直流用の計器は端子の向きが逆である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2027-01-01"
+    }
+  },
+  {
+    "id": "sci-elec2-0003",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-elec2",
+    "q": "流れる電流の大きさが予想できない回路をはかる。電流計の3つの−端子のうち、はじめに導線をつなぐのはどれか。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "器具名 電流計（宮城県総合教育センター）",
+        "edition": "確認日：2027-01-01",
+        "loc": "https://www.edu-c.pref.miyagi.jp/midori/science/jugyo-sien/jugyouan/2015/keitouhyou/ammeter.pdf",
+        "supports": "電流計を使うときは、はじめに5Aの−端子につなぐ。",
+        "quote": "－側を５Aの－端子に導線でつなぐ"
+      },
+      {
+        "title": "器具名 電流計（宮城県総合教育センター）",
+        "edition": "確認日：2027-01-01",
+        "loc": "https://www.edu-c.pref.miyagi.jp/midori/science/jugyo-sien/jugyouan/2015/keitouhyou/ammeter.pdf",
+        "supports": "5Aの端子で針のふれが小さいときは、小さい範囲の端子につなぎかえる。",
+        "quote": "５A の端子で電流計の針のふれが小さいときには"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "50 mA",
+      "500 mA",
+      "5 A",
+      "どれでもよい"
+    ],
+    "why": "電流が予想できないときは、測定できる最大値が最も大きい5 Aの端子から使う。",
+    "distractorNotes": [
+      "50 mAを超える電流が流れるおそれがある。",
+      "500 mAを超える電流が流れるおそれがある。",
+      "小さい端子を選ぶと測定の上限を超えるおそれがある。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2027-01-01"
+    }
+  },
+  {
+    "id": "sci-elec2-0004",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-elec2",
+    "q": "電源と抵抗器A、抵抗器Bを直列につないだ回路で、Aを流れる電流は0.3 Aだった。Bを流れる電流は何Aか。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "電気回路",
+        "edition": "改訂新版　世界大百科事典",
+        "loc": "https://kotobank.jp/word/%E9%9B%BB%E6%B0%97%E5%9B%9E%E8%B7%AF-577675",
+        "supports": "節点では流入電流と流出電流の大きさが等しく、閉路では電圧上昇分と下降分の大きさが等しい。 検算：0.3 A＝0.3 A。",
+        "quote": "（1）回路中の任意の閉路に沿った電圧上昇の総和は0である（上昇分と下降分は大きさが等しい），（2）任意の分岐，合流点（これを節点という）での流入電流の総和は0である（流入分と流出分は大きさが等しい）。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "0.1 A",
+      "0.2 A",
+      "0.3 A",
+      "0.6 A"
+    ],
+    "why": "直列回路では電流は等しいので、0.3 Aである。",
+    "distractorNotes": [
+      "0.3 Aを3等分している。",
+      "0.3 Aより小さくなる理由はない。",
+      "0.3 Aを2倍している。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2027-01-01"
+    }
+  },
+  {
+    "id": "sci-elec2-0005",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-elec2",
+    "q": "電源につないだ回路を二つに枝分かれさせ、各枝に抵抗器を一つずつつないだ。二つの枝を流れる電流がそれぞれ0.2 Aと0.3 Aのとき、分岐前の電流は何Aか。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "電気回路",
+        "edition": "改訂新版　世界大百科事典",
+        "loc": "https://kotobank.jp/word/%E9%9B%BB%E6%B0%97%E5%9B%9E%E8%B7%AF-577675",
+        "supports": "節点では流入電流と流出電流の大きさが等しく、閉路では電圧上昇分と下降分の大きさが等しい。 検算：0.5−0.2＝0.3 A。",
+        "quote": "（1）回路中の任意の閉路に沿った電圧上昇の総和は0である（上昇分と下降分は大きさが等しい），（2）任意の分岐，合流点（これを節点という）での流入電流の総和は0である（流入分と流出分は大きさが等しい）。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "0.1 A",
+      "0.3 A",
+      "0.5 A",
+      "0.6 A"
+    ],
+    "why": "分岐前の電流は枝の電流の和なので、0.2＋0.3＝0.5 Aである。",
+    "distractorNotes": [
+      "枝の電流の差を求めている。",
+      "一方の枝の電流だけを取っている。",
+      "0.3 Aを2倍している。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2027-01-01"
+    }
+  },
+  {
+    "id": "sci-elec2-0006",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-elec2",
+    "q": "電圧が6 Vの電源と抵抗器A、Bを直列につないだ。Aの両端の電圧が2 Vのとき、Bの両端の電圧は何Vか。導線の抵抗は無視する。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "電気回路",
+        "edition": "改訂新版　世界大百科事典",
+        "loc": "https://kotobank.jp/word/%E9%9B%BB%E6%B0%97%E5%9B%9E%E8%B7%AF-577675",
+        "supports": "節点では流入電流と流出電流の大きさが等しく、閉路では電圧上昇分と下降分の大きさが等しい。 検算：2＋4＝6 V。",
+        "quote": "（1）回路中の任意の閉路に沿った電圧上昇の総和は0である（上昇分と下降分は大きさが等しい），（2）任意の分岐，合流点（これを節点という）での流入電流の総和は0である（流入分と流出分は大きさが等しい）。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "2 V",
+      "3 V",
+      "4 V",
+      "8 V"
+    ],
+    "why": "直列につないだ抵抗器の電圧の和が電源の電圧に等しいので、6−2＝4 Vである。",
+    "distractorNotes": [
+      "Aの電圧をそのまま使っている。",
+      "電源の電圧を等分している。",
+      "電源とAの電圧を足している。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2027-01-01"
+    }
+  },
+  {
+    "id": "sci-elec2-0007",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-elec2",
+    "q": "電圧が6 Vの電源に抵抗器A、Bを並列につないだ。抵抗器Bの両端の電圧は何Vか。導線の抵抗は無視する。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "並列接続",
+        "edition": "日本大百科全書(ニッポニカ)",
+        "loc": "https://kotobank.jp/word/%E4%B8%A6%E5%88%97%E6%8E%A5%E7%B6%9A-624344",
+        "supports": "並列接続された素子の両端の電圧は等しい。検算：6 V＝6 V。",
+        "quote": "この場合、すべての 素子 の 両端 の 電圧 が等しくなる。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "1 V",
+      "3 V",
+      "6 V",
+      "12 V"
+    ],
+    "why": "並列につないだ抵抗器の両端の電圧は電源と等しいので、6 Vである。",
+    "distractorNotes": [
+      "電源の電圧を6等分している。",
+      "電源の電圧を2等分している。",
+      "電源の電圧を2倍している。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2027-01-01"
+    }
+  },
+  {
+    "id": "sci-elec2-0008",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-elec2",
+    "q": "同じ金属線の温度を一定に保つとき、流れる電流の大きさは、両端に加える何に比例するか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "オームの法則",
+        "edition": "改訂新版　世界大百科事典",
+        "loc": "https://kotobank.jp/word/%E3%81%8A%E3%83%BC%E3%82%80%E3%81%AE%E6%B3%95%E5%89%87-3147019",
+        "supports": "針金に流れる電流は電圧に比例し、I＝V / Rである。",
+        "quote": "針金の両端に電圧（電位差）をかけると，針金には電圧に比例する電流が流れる。すなわち電流 I と電圧 V の間には I ＝ V / R の関係がある。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "抵抗の値",
+      "電圧の値",
+      "通電時間",
+      "導線の長さ"
+    ],
+    "why": "オームの法則が成り立つ金属線では、電流は電圧に比例する。",
+    "distractorNotes": [
+      "抵抗が一定の線についての関係を問うている。",
+      "通電時間を変えても、一定の電圧では電流は比例して増えない。",
+      "同じ金属線の長さを変えずに電圧を変えるときの関係である。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2027-01-01"
+    }
+  },
+  {
+    "id": "sci-elec2-0009",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-elec2",
+    "q": "オームの法則が成り立つ抵抗器に6 Vの電圧を加えると、300 mAの電流が流れた。抵抗は何Ωか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "オームの法則",
+        "edition": "改訂新版　世界大百科事典",
+        "loc": "https://kotobank.jp/word/%E3%81%8A%E3%83%BC%E3%82%80%E3%81%AE%E6%B3%95%E5%89%87-3147019",
+        "supports": "針金に流れる電流は電圧に比例し、I＝V / Rである。 検算：20×0.3＝6 V。",
+        "quote": "針金の両端に電圧（電位差）をかけると，針金には電圧に比例する電流が流れる。すなわち電流 I と電圧 V の間には I ＝ V / R の関係がある。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "2 Ω",
+      "20 Ω",
+      "200 Ω",
+      "2000 Ω"
+    ],
+    "why": "300 mA＝0.3 Aなので、抵抗は6÷0.3＝20 Ωである。",
+    "distractorNotes": [
+      "単位換算を誤り、0.3 Aを3 Aとしている。",
+      "300 mAを0.03 Aとして計算している。",
+      "300 mAを0.003 Aとして計算している。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2027-01-01"
+    }
+  },
+  {
+    "id": "sci-elec2-0010",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-elec2",
+    "q": "抵抗が20 Ωの抵抗器に、4 Vの電圧を加えた。オームの法則が成り立つとき、流れる電流はどれか。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "オームの法則",
+        "edition": "改訂新版　世界大百科事典",
+        "loc": "https://kotobank.jp/word/%E3%81%8A%E3%83%BC%E3%82%80%E3%81%AE%E6%B3%95%E5%89%87-3147019",
+        "supports": "針金に流れる電流は電圧に比例し、I＝V / Rである。 検算：20×0.2＝4 V。",
+        "quote": "針金の両端に電圧（電位差）をかけると，針金には電圧に比例する電流が流れる。すなわち電流 I と電圧 V の間には I ＝ V / R の関係がある。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "0.02 A",
+      "5 A",
+      "0.2 A",
+      "80 A"
+    ],
+    "why": "電流は電圧÷抵抗より、4÷20＝0.2 Aである。",
+    "distractorNotes": [
+      "4÷20＝0.2の小数点の位置を取り違えている。",
+      "抵抗を電圧で割ると20÷4＝5になる。",
+      "電圧と抵抗を掛けると4×20＝80になる。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2027-01-01"
+    }
+  },
+  {
+    "id": "sci-elec2-0011",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-elec2",
+    "q": "4 Ωと6 Ωの抵抗を直列につないだ。全体の抵抗は何Ωか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "電気・電子回路の基礎",
+        "edition": "確認日：2027-01-01",
+        "loc": "https://rde.fwex.tohoku-gakuin.ac.jp/rde/contents/course/mechatronicsB/basis_s.html",
+        "quote": "R＝R1＋R2 (２本)",
+        "supports": "2本の抵抗の直列接続では合成抵抗は各抵抗の和。 検算：4＋6＝10 Ω。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "2.4 Ω",
+      "10 Ω",
+      "24 Ω",
+      "12 Ω"
+    ],
+    "why": "直列では抵抗を足すので、4＋6＝10 Ωである。",
+    "distractorNotes": [
+      "2.4 Ωは並列接続の場合の値である。",
+      "4×6と計算しており、直列の抵抗は足す。",
+      "4と6の和を12と取り違えている。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2027-01-01"
+    }
+  },
+  {
+    "id": "sci-elec2-0012",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-elec2",
+    "q": "正の値をもつ2つの抵抗を並列につないだとき、全体の抵抗を2つの抵抗それぞれと比べるとどうなるか。",
+    "answer": 3,
+    "source": [
+      {
+        "title": "電気・電子回路の基礎",
+        "edition": "確認日：2027-01-01",
+        "loc": "https://rde.fwex.tohoku-gakuin.ac.jp/rde/contents/course/mechatronicsB/basis_s.html",
+        "quote": "(1/R)＝(1/R1)＋(1/R2) (２本)",
+        "supports": "2本の抵抗の並列接続では合成抵抗の逆数は各抵抗の逆数の和。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "小さい方と等しい",
+      "大きい方と等しい",
+      "両方より大きい",
+      "両方より小さい"
+    ],
+    "why": "並列では全体の抵抗の逆数が各抵抗の逆数の和になり、全体の抵抗は両方より小さい。",
+    "distractorNotes": [
+      "もう一方の抵抗にも電流が流れるので、全体の抵抗は小さい方より小さくなる。",
+      "もう一方の抵抗にも電流が流れるので、全体の抵抗は大きい方より小さくなる。",
+      "並列では電流の通り道が増え、全体の抵抗は両方より小さくなる。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2027-01-01"
+    }
+  },
+  {
+    "id": "sci-elec2-0013",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-elec2",
+    "q": "電圧12 Vの電源に、2 Ωと4 Ωの抵抗を直列につないだ。回路を流れる電流は何Aか。",
+    "answer": 0,
+    "source": [
+      {
+        "title": "電気・電子回路の基礎",
+        "edition": "確認日：2027-01-01",
+        "loc": "https://rde.fwex.tohoku-gakuin.ac.jp/rde/contents/course/mechatronicsB/basis_s.html",
+        "quote": "R＝R1＋R2 (２本)",
+        "supports": "2本の抵抗の直列接続では合成抵抗は各抵抗の和。 検算：12÷(2＋4)＝2 A。"
+      },
+      {
+        "title": "電気・電子回路の基礎",
+        "edition": "確認日：2027-01-01",
+        "loc": "https://rde.fwex.tohoku-gakuin.ac.jp/rde/contents/course/mechatronicsB/basis_s.html",
+        "quote": "E=RI=R1I1=R2I2です。",
+        "supports": "並列接続の両端の電圧は各枝の電圧と等しく、電圧は抵抗と電流の積。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "2 A",
+      "3 A",
+      "6 A",
+      "9 A"
+    ],
+    "why": "全体の抵抗は2＋4＝6 Ωなので、電流は12÷6＝2 Aである。",
+    "distractorNotes": [
+      "12÷4として、一方の抵抗だけを使っている。",
+      "12÷2として、もう一方の抵抗を含めていない。",
+      "抵抗を並列につないだ場合の全体の電流（6 A＋3 A）を求めている。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2027-01-01"
+    }
+  },
+  {
+    "id": "sci-elec2-0014",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-elec2",
+    "q": "電圧12 Vの電源に、6 Ωと12 Ωの抵抗を並列につないだ。電源から流れる全体の電流は何Aか。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "電気・電子回路の基礎",
+        "edition": "確認日：2027-01-01",
+        "loc": "https://rde.fwex.tohoku-gakuin.ac.jp/rde/contents/course/mechatronicsB/basis_s.html",
+        "quote": "E=RI=R1I1=R2I2です。",
+        "supports": "並列接続の両端の電圧は各枝の電圧と等しく、電圧は抵抗と電流の積。 検算：12÷6＋12÷12＝3 A。"
+      },
+      {
+        "title": "電気・電子回路の基礎",
+        "edition": "確認日：2027-01-01",
+        "loc": "https://rde.fwex.tohoku-gakuin.ac.jp/rde/contents/course/mechatronicsB/basis_s.html",
+        "quote": "I=I1+I2となります。",
+        "supports": "並列接続の全電流は各枝の電流の和。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "1 A",
+      "2 A",
+      "3 A",
+      "4 A"
+    ],
+    "why": "各枝の電流は12÷6＝2 Aと12÷12＝1 Aなので、全体では2＋1＝3 Aである。",
+    "distractorNotes": [
+      "12 Ωの枝だけの電流である。",
+      "6 Ωの枝だけの電流である。",
+      "6 Ωの枝の電流2 Aを2倍している。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2027-01-01"
+    }
+  },
+  {
+    "id": "sci-elec2-0015",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-elec2",
+    "q": "常温で、「導体」と「不導体」の順に並べた組はどれか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "絶縁体",
+        "edition": "百科事典マイペディア",
+        "loc": "https://kotobank.jp/word/%E7%B5%B6%E7%B8%81%E4%BD%93-87159",
+        "quote": "紙，布，ガラス， 陶磁器 ，雲母， 石綿 ，ゴム，油，ワニス等多種あり",
+        "supports": "ガラスやゴムは電気の絶縁体の例。"
+      },
+      {
+        "title": "絶縁体",
+        "edition": "世界大百科事典",
+        "loc": "https://kotobank.jp/word/%E7%B5%B6%E7%B8%81%E4%BD%93-87159",
+        "quote": "電気伝導のよい銀，銅の金属物質",
+        "supports": "銀と銅は電気をよく通す。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "ガラスと銅",
+      "銅とガラス",
+      "ゴムと銀",
+      "銀と銅"
+    ],
+    "why": "銅は電流を通しやすく、ガラスは通しにくい。",
+    "distractorNotes": [
+      "ガラスは通しにくく、銅は通しやすい。",
+      "ゴムは通しにくく、銀は通しやすい。",
+      "銀も銅も電流を通しやすい。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2027-01-01"
+    }
+  },
+  {
+    "id": "sci-elec2-0016",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-elec2",
+    "q": "電熱線に直流の電圧6 Vを加えたところ、2 Aの電流が流れた。このときの電力は何Wか。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "電力",
+        "edition": "ブリタニカ国際大百科事典 小項目事典",
+        "loc": "https://kotobank.jp/word/%E9%9B%BB%E5%8A%9B-102871",
+        "quote": "直流では電圧と電流の積である",
+        "supports": "直流の電力は電圧と電流の積。 検算：6×2＝12 W。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "3 W",
+      "8 W",
+      "12 W",
+      "24 W"
+    ],
+    "why": "電力は電圧×電流なので、6×2＝12 Wである。",
+    "distractorNotes": [
+      "6÷2と計算しており、電力は電圧と電流をかける。",
+      "6＋2と計算しており、電力は電圧と電流をかける。",
+      "6×2をさらに2倍している。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2027-01-01"
+    }
+  },
+  {
+    "id": "sci-elec2-0017",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-elec2",
+    "q": "電熱器に「100 V 1200 W」と表示されている。この電熱器に直流100 Vの電圧を加え、表示どおりの電力を消費するとき、流れる電流は何Aか。",
+    "answer": 3,
+    "source": [
+      {
+        "title": "電力",
+        "edition": "ブリタニカ国際大百科事典 小項目事典",
+        "loc": "https://kotobank.jp/word/%E9%9B%BB%E5%8A%9B-102871",
+        "quote": "直流では電圧と電流の積である",
+        "supports": "直流の電力は電圧と電流の積。 検算：1200÷100＝12 A。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "0.083 A",
+      "1.2 A",
+      "120000 A",
+      "12 A"
+    ],
+    "why": "電流は電力÷電圧なので、1200÷100＝12 Aである。",
+    "distractorNotes": [
+      "割る順を逆にすると100÷1200は約0.083になる。",
+      "1200÷100の結果を10分の1にしている。",
+      "電力と電圧を掛けると1200×100＝120000になる。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2027-01-01"
+    }
+  },
+  {
+    "id": "sci-elec2-0018",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-elec2",
+    "q": "電熱線が消費する電力を30 Wに保ち、3分間電流を流した。電熱線が発生する熱量は何Jか。",
+    "answer": 0,
+    "source": [
+      {
+        "title": "ワット",
+        "edition": "改訂新版 世界大百科事典",
+        "loc": "https://kotobank.jp/word/%E3%82%8F%E3%81%A4%E3%81%A8-1610797",
+        "quote": "使われた電力量は500W×600s＝300000Jである。",
+        "supports": "電力量は電力と時間の積で求められる。 検算：3×60＝180秒、30×180＝5400 J。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "5400 J",
+      "90 J",
+      "900 J",
+      "1800 J"
+    ],
+    "why": "3分＝180秒なので、熱量は30×180＝5400 Jである。",
+    "distractorNotes": [
+      "3分を秒に直さず30×3と計算している。",
+      "3分を30秒と取り違えて30×30と計算している。",
+      "3分を60秒と取り違えて30×60と計算している。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2027-01-01"
+    }
+  },
+  {
+    "id": "sci-elec2-0019",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-elec2",
+    "q": "200 Wの電力を一定に消費する電気器具を3時間使った。消費した電力量はどれか。",
+    "answer": 1,
+    "source": [
+      {
+        "title": "電力と電力量",
+        "edition": "確認日：2027-01-01",
+        "loc": "https://www.cdh.or.jp/info/electric/foundation2/06.html",
+        "quote": "電気のエネルギーは、電力に時間を掛けたものになり、これを電力量といい、Wh(ワット時またはワットアワー)で表します。",
+        "supports": "電力量は電力と時間の積で、Whで表す。 検算：200×3＝600 Wh。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "67 Wh",
+      "600 Wh",
+      "203 Wh",
+      "600 kWh"
+    ],
+    "why": "電力量は電力×時間なので、200×3＝600 Whである。",
+    "distractorNotes": [
+      "200÷3は約67であり、掛けるところを割っている。",
+      "200と3を足すと203になる。",
+      "600 WhをkWhに直すと0.6 kWhである。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2027-01-01"
+    }
+  },
+  {
+    "id": "sci-elec2-0020",
+    "type": "choice",
+    "kind": "knowledge",
+    "unit": "sci-elec2",
+    "q": "同じ量で初めの温度も同じ水を、それぞれ電熱線で温める。発生した熱が水だけに伝わるとし、水の状態は変化しない。一定の電力100 Wで2分間温めたときの温度上昇に比べ、一定の電力200 Wで同じ時間温めたときの温度上昇は何倍か。",
+    "answer": 2,
+    "source": [
+      {
+        "title": "ワット",
+        "edition": "改訂新版 世界大百科事典",
+        "loc": "https://kotobank.jp/word/%E3%82%8F%E3%81%A4%E3%81%A8-1610797",
+        "quote": "使われた電力量は500W×600s＝300000Jである。",
+        "supports": "電力量は電力と時間の積で求められる。 検算：200÷100＝2、加熱時間が等しければ温度上昇は2倍。"
+      },
+      {
+        "title": "ワット",
+        "edition": "改訂新版 世界大百科事典",
+        "loc": "https://kotobank.jp/word/%E3%82%8F%E3%81%A4%E3%81%A8-1610797",
+        "quote": "0.001kgの水の温度が1℃あがるのに必要なエネルギーを4.19Jとすれば",
+        "supports": "一定量の水の温度を1℃上げるのに必要なエネルギーを示す。"
+      }
+    ],
+    "subject": "science",
+    "tags": [],
+    "rev": 1,
+    "choices": [
+      "0.5倍",
+      "1倍",
+      "2倍",
+      "4倍"
+    ],
+    "why": "電熱線の熱量は電力×時間で、時間が同じなら2倍になる。同じ量の水に伝わる熱量が2倍なので、温度上昇も2倍になる。",
+    "distractorNotes": [
+      "熱量は電力に比例するので、電力が2倍なら半分にはならない。",
+      "熱量は電力に比例するので、電力が2倍なら変わらないことはない。",
+      "時間は変わらないので、熱量は4倍ではなく2倍になる。"
+    ],
+    "checked": {
+      "by": "Claude・Codex独立2系統＋出典全件照合",
+      "date": "2027-01-01"
+    }
+  }
+]

@@ -33,5 +33,8 @@
   "geo-tohoku": "地理：東北地方",
   "geo-hokkaido": "地理：北海道地方",
   "sci-weather2": "天気：雲と前線",
-  "sci-weather3": "天気：日本の天気"
+  "sci-weather3": "天気：日本の天気",
+  "sci-elec1": "電気：静電気と電流",
+  "sci-elec2": "電気：電流の性質",
+  "sci-elec3": "電気：電流と磁界"
 }
