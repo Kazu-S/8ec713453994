@@ -43,5 +43,8 @@
     "data/english/eng-g3.json",
     "data/science/sci-elec1.json",
     "data/science/sci-elec2.json",
-    "data/science/sci-elec3.json"
+    "data/science/sci-elec3.json",
+    "data/social/geo-sus.json",
+    "data/social/geo-world.json",
+    "data/social/geo-asia.json"
 ]
